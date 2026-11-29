@@ -44,6 +44,17 @@
    "fecha": "2026-11-28",
    "rl": "3-18",
    "rv": "10-10"
+  },
+  {
+   "local": "Houston Rockets",
+   "al": "HOU",
+   "pl": 131,
+   "visitante": "Philadelphia 76ers",
+   "av": "PHI",
+   "pv": 93,
+   "fecha": "2026-11-28",
+   "rl": "15-5",
+   "rv": "16-5"
   }
  ]
 }
