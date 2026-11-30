@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-11-29T07:09:26.700Z",
+ "actualizado": "2026-11-30T07:04:49.301Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -155,7 +155,7 @@
   "BKN": {
    "equipo": "Brooklyn Nets",
    "entrenador": "Jordi Fernández",
-   "revisada": "2026-11-26T02:59:41Z",
+   "revisada": "2026-11-29T15:08:38Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Brooklyn_Nets_roster"
   },
   "CHI": {
@@ -179,7 +179,7 @@
   "WAS": {
    "equipo": "Washington Wizards",
    "entrenador": "Adam Caporn",
-   "revisada": "2026-11-29T06:14:52Z",
+   "revisada": "2026-11-29T19:40:54Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Washington_Wizards_roster"
   }
  },
@@ -1290,7 +1290,7 @@
    "procedencia": "",
    "lesionado": false,
    "doble_via": false,
-   "g_league": true,
+   "g_league": false,
    "pais": "Israel",
    "paises": [
     "Israel",
@@ -15939,8 +15939,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "4",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
+   "pos": "GF",
+   "posicion": "Escolta o alero",
    "altura": 2.06,
    "peso": 95,
    "nacimiento": "2007-01-29",
@@ -15971,8 +15971,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "20",
-   "pos": "C",
-   "posicion": "Pívot",
+   "pos": "FC",
+   "posicion": "Ala-pívot o pívot",
    "altura": 2.13,
    "peso": 93,
    "nacimiento": "2005-04-26",
@@ -16067,8 +16067,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "0",
-   "pos": "G",
-   "posicion": "Base o escolta",
+   "pos": "GF",
+   "posicion": "Escolta o alero",
    "altura": 2.01,
    "peso": 88,
    "nacimiento": "2004-07-26",
@@ -16163,8 +16163,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "34",
-   "pos": "C",
-   "posicion": "Pívot",
+   "pos": "FC",
+   "posicion": "Ala-pívot o pívot",
    "altura": 2.11,
    "peso": 107,
    "nacimiento": "2004-04-20",
@@ -16291,8 +16291,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "18",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
+   "pos": "GF",
+   "posicion": "Escolta o alero",
    "altura": 2.03,
    "peso": 91,
    "nacimiento": "2003-12-12",
@@ -16452,8 +16452,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "00",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
+   "pos": "C",
+   "posicion": "Pívot",
    "altura": 2.13,
    "peso": 100,
    "nacimiento": "2003-03-11",
