@@ -1,60 +1,38 @@
 {
- "fecha": "Jornada NBA del 28 de noviembre de 2026",
+ "fecha": "Jornada NBA del 29 de noviembre de 2026",
  "partidos": [
   {
-   "local": "Washington Wizards",
-   "al": "WAS",
-   "pl": 91,
-   "visitante": "Orlando Magic",
-   "av": "ORL",
-   "pv": 116,
-   "fecha": "2026-11-28",
-   "rl": "7-13",
-   "rv": "8-10"
+   "local": "Memphis Grizzlies",
+   "al": "MEM",
+   "pl": 95,
+   "visitante": "Los Angeles Lakers",
+   "av": "LAL",
+   "pv": 103,
+   "fecha": "2026-11-29",
+   "rl": "15-6",
+   "rv": "16-4"
   },
   {
-   "local": "Charlotte Hornets",
-   "al": "CHA",
-   "pl": 116,
-   "visitante": "Brooklyn Nets",
-   "av": "BKN",
-   "pv": 118,
-   "fecha": "2026-11-28",
-   "rl": "4-14",
-   "rv": "5-14"
+   "local": "San Antonio Spurs",
+   "al": "SAS",
+   "pl": 126,
+   "visitante": "Boston Celtics",
+   "av": "BOS",
+   "pv": 105,
+   "fecha": "2026-11-29",
+   "rl": "17-4",
+   "rv": "12-8"
   },
   {
-   "local": "Chicago Bulls",
-   "al": "CHI",
-   "pl": 108,
-   "visitante": "Indiana Pacers",
-   "av": "IND",
-   "pv": 107,
-   "fecha": "2026-11-28",
-   "rl": "7-12",
-   "rv": "6-14"
-  },
-  {
-   "local": "Milwaukee Bucks",
-   "al": "MIL",
+   "local": "Cleveland Cavaliers",
+   "al": "CLE",
    "pl": 119,
-   "visitante": "Oklahoma City Thunder",
-   "av": "OKC",
-   "pv": 111,
-   "fecha": "2026-11-28",
-   "rl": "3-18",
-   "rv": "10-10"
-  },
-  {
-   "local": "Houston Rockets",
-   "al": "HOU",
-   "pl": 131,
-   "visitante": "Philadelphia 76ers",
-   "av": "PHI",
-   "pv": 93,
-   "fecha": "2026-11-28",
-   "rl": "15-5",
-   "rv": "16-5"
+   "visitante": "Miami Heat",
+   "av": "MIA",
+   "pv": 124,
+   "fecha": "2026-11-29",
+   "rl": "9-11",
+   "rv": "12-7"
   }
  ]
 }

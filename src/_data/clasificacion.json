@@ -1,5 +1,5 @@
 {
- "actualizado": "29 de noviembre de 2026 (automático)",
+ "actualizado": "30 de noviembre de 2026 (automático)",
  "este": [
   {
    "equipo": "Atlanta Hawks",
@@ -9,7 +9,7 @@
   {
    "equipo": "Boston Celtics",
    "v": 12,
-   "d": 7
+   "d": 8
   },
   {
    "equipo": "Brooklyn Nets",
@@ -29,7 +29,7 @@
   {
    "equipo": "Cleveland Cavaliers",
    "v": 9,
-   "d": 10
+   "d": 11
   },
   {
    "equipo": "Detroit Pistons",
@@ -43,7 +43,7 @@
   },
   {
    "equipo": "Miami Heat",
-   "v": 11,
+   "v": 12,
    "d": 7
   },
   {
@@ -105,13 +105,13 @@
   },
   {
    "equipo": "Los Angeles Lakers",
-   "v": 15,
+   "v": 16,
    "d": 4
   },
   {
    "equipo": "Memphis Grizzlies",
    "v": 15,
-   "d": 5
+   "d": 6
   },
   {
    "equipo": "Minnesota Timberwolves",
@@ -145,7 +145,7 @@
   },
   {
    "equipo": "San Antonio Spurs",
-   "v": 16,
+   "v": 17,
    "d": 4
   },
   {
