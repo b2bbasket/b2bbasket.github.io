@@ -24,6 +24,17 @@
    "rv": "12-8"
   },
   {
+   "local": "Utah Jazz",
+   "al": "UTA",
+   "pl": 112,
+   "visitante": "Phoenix Suns",
+   "av": "PHX",
+   "pv": 105,
+   "fecha": "2026-11-29",
+   "rl": "4-17",
+   "rv": "9-10"
+  },
+  {
    "local": "Cleveland Cavaliers",
    "al": "CLE",
    "pl": 119,
@@ -33,6 +44,28 @@
    "fecha": "2026-11-29",
    "rl": "9-11",
    "rv": "12-7"
+  },
+  {
+   "local": "New York Knicks",
+   "al": "NYK",
+   "pl": 108,
+   "visitante": "Atlanta Hawks",
+   "av": "ATL",
+   "pv": 132,
+   "fecha": "2026-11-29",
+   "rl": "12-8",
+   "rv": "13-6"
+  },
+  {
+   "local": "Toronto Raptors",
+   "al": "TOR",
+   "pl": 118,
+   "visitante": "Denver Nuggets",
+   "av": "DEN",
+   "pv": 105,
+   "fecha": "2026-11-29",
+   "rl": "8-11",
+   "rv": "11-7"
   }
  ]
 }
