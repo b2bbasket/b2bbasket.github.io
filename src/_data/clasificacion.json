@@ -34,7 +34,7 @@
   {
    "equipo": "Detroit Pistons",
    "v": 12,
-   "d": 6
+   "d": 7
   },
   {
    "equipo": "Indiana Pacers",
@@ -58,7 +58,7 @@
   },
   {
    "equipo": "Orlando Magic",
-   "v": 8,
+   "v": 9,
    "d": 10
   },
   {
@@ -90,7 +90,7 @@
   },
   {
    "equipo": "Golden State Warriors",
-   "v": 10,
+   "v": 11,
    "d": 9
   },
   {
@@ -101,7 +101,7 @@
   {
    "equipo": "Los Angeles Clippers",
    "v": 4,
-   "d": 14
+   "d": 15
   },
   {
    "equipo": "Los Angeles Lakers",
@@ -115,13 +115,13 @@
   },
   {
    "equipo": "Minnesota Timberwolves",
-   "v": 14,
+   "v": 15,
    "d": 6
   },
   {
    "equipo": "New Orleans Pelicans",
    "v": 6,
-   "d": 14
+   "d": 15
   },
   {
    "equipo": "Oklahoma City Thunder",
@@ -135,13 +135,13 @@
   },
   {
    "equipo": "Portland Trail Blazers",
-   "v": 13,
+   "v": 14,
    "d": 6
   },
   {
    "equipo": "Sacramento Kings",
    "v": 2,
-   "d": 16
+   "d": 17
   },
   {
    "equipo": "San Antonio Spurs",

@@ -46,6 +46,17 @@
    "rv": "12-7"
   },
   {
+   "local": "Detroit Pistons",
+   "al": "DET",
+   "pl": 101,
+   "visitante": "Orlando Magic",
+   "av": "ORL",
+   "pv": 108,
+   "fecha": "2026-11-29",
+   "rl": "12-7",
+   "rv": "9-10"
+  },
+  {
    "local": "New York Knicks",
    "al": "NYK",
    "pl": 108,
@@ -66,6 +77,39 @@
    "fecha": "2026-11-29",
    "rl": "8-11",
    "rv": "11-7"
+  },
+  {
+   "local": "Portland Trail Blazers",
+   "al": "POR",
+   "pl": 112,
+   "visitante": "New Orleans Pelicans",
+   "av": "NOP",
+   "pv": 109,
+   "fecha": "2026-11-29",
+   "rl": "14-6",
+   "rv": "6-15"
+  },
+  {
+   "local": "Golden State Warriors",
+   "al": "GSW",
+   "pl": 105,
+   "visitante": "Los Angeles Clippers",
+   "av": "LAC",
+   "pv": 103,
+   "fecha": "2026-11-29",
+   "rl": "11-9",
+   "rv": "4-15"
+  },
+  {
+   "local": "Sacramento Kings",
+   "al": "SAC",
+   "pl": 98,
+   "visitante": "Minnesota Timberwolves",
+   "av": "MIN",
+   "pv": 116,
+   "fecha": "2026-11-29",
+   "rl": "2-17",
+   "rv": "15-6"
   }
  ]
 }
