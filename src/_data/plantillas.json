@@ -1,11 +1,11 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-11-30T07:04:49.301Z",
+ "actualizado": "2026-12-01T07:11:43.148Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
    "entrenador": "Micah Nori",
-   "revisada": "2026-11-26T02:56:20Z",
+   "revisada": "2026-12-01T00:55:37Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Portland_Trail_Blazers_roster"
   },
   "TOR": {
@@ -29,7 +29,7 @@
   "MIN": {
    "equipo": "Minnesota Timberwolves",
    "entrenador": "Chris Finch",
-   "revisada": "2026-11-16T20:04:21Z",
+   "revisada": "2026-12-01T00:58:13Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Minnesota_Timberwolves_roster"
   },
   "HOU": {
@@ -47,37 +47,37 @@
   "SAC": {
    "equipo": "Sacramento Kings",
    "entrenador": "Doug Christie",
-   "revisada": "2026-11-24T17:03:56Z",
+   "revisada": "2026-12-01T00:32:42Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Sacramento_Kings_roster"
   },
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-11-20T15:35:07Z",
+   "revisada": "2026-12-01T00:53:28Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
    "equipo": "New Orleans Pelicans",
    "entrenador": "Jamahl Mosley",
-   "revisada": "2026-11-23T19:40:52Z",
+   "revisada": "2026-12-01T00:07:33Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_Orleans_Pelicans_roster"
   },
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-11-28T17:14:57Z",
+   "revisada": "2026-12-01T02:27:48Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
    "equipo": "New York Knicks",
    "entrenador": "Mike Brown",
-   "revisada": "2026-10-24T21:15:48Z",
+   "revisada": "2026-12-01T00:11:16Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_York_Knicks_roster"
   },
   "GSW": {
    "equipo": "Golden State Warriors",
    "entrenador": "Steve Kerr",
-   "revisada": "2026-11-28T17:24:03Z",
+   "revisada": "2026-11-30T23:36:58Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Golden_State_Warriors_roster"
   },
   "LAL": {
@@ -95,7 +95,7 @@
   "ORL": {
    "equipo": "Orlando Magic",
    "entrenador": "Sean Sweeney",
-   "revisada": "2026-11-23T19:38:27Z",
+   "revisada": "2026-12-01T00:21:00Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Orlando_Magic_roster"
   },
   "MIA": {
@@ -119,7 +119,7 @@
   "DET": {
    "equipo": "Detroit Pistons",
    "entrenador": "J. B. Bickerstaff",
-   "revisada": "2026-11-23T19:45:51Z",
+   "revisada": "2026-12-01T05:51:35Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Detroit_Pistons_roster"
   },
   "PHI": {
@@ -131,7 +131,7 @@
   "PHX": {
    "equipo": "Phoenix Suns",
    "entrenador": "Jordan Ott",
-   "revisada": "2026-11-23T19:47:47Z",
+   "revisada": "2026-12-01T00:24:27Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Phoenix_Suns_roster"
   },
   "DEN": {
@@ -143,13 +143,13 @@
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-11-28T17:22:15Z",
+   "revisada": "2026-12-01T00:18:05Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-11-23T19:33:09Z",
+   "revisada": "2026-12-01T00:58:50Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
@@ -161,13 +161,13 @@
   "CHI": {
    "equipo": "Chicago Bulls",
    "entrenador": "Tiago Splitter",
-   "revisada": "2026-11-26T01:16:23Z",
+   "revisada": "2026-12-01T00:59:28Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Chicago_Bulls_roster"
   },
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-11-28T17:18:39Z",
+   "revisada": "2026-11-30T23:52:20Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
@@ -179,7 +179,7 @@
   "WAS": {
    "equipo": "Washington Wizards",
    "entrenador": "Adam Caporn",
-   "revisada": "2026-11-29T19:40:54Z",
+   "revisada": "2026-12-01T02:00:42Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Washington_Wizards_roster"
   }
  },
@@ -4667,7 +4667,7 @@
    "peso": 98,
    "nacimiento": "1994-04-22",
    "procedencia": "Michigan",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5396,8 +5396,8 @@
    "slug": "gui-santos"
   },
   {
-   "nombre": "Jimmy Butler III",
-   "articulo": "Jimmy Butler III",
+   "nombre": "Jimmy Butler",
+   "articulo": "Jimmy Butler",
    "equipo": "Golden State Warriors",
    "abr": "GSW",
    "dorsal": "10",
@@ -5425,7 +5425,7 @@
     "licencia": "CC BY-SA 4.0",
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
-   "slug": "jimmy-butler-iii"
+   "slug": "jimmy-butler"
   },
   {
    "nombre": "Kristaps Porziņģis",
@@ -10039,7 +10039,7 @@
    "altura": 1.98,
    "peso": 79,
    "nacimiento": "2004-12-01",
-   "procedencia": "",
+   "procedencia": "Southern California Academy (CA)",
    "lesionado": false,
    "doble_via": false,
    "g_league": false,
@@ -10658,8 +10658,8 @@
    "equipo": "New York Knicks",
    "abr": "NYK",
    "dorsal": "14",
-   "pos": "PG",
-   "posicion": "Base",
+   "pos": "G",
+   "posicion": "Base o escolta",
    "altura": 1.88,
    "peso": 88,
    "nacimiento": "2003-02-25",
@@ -12881,7 +12881,7 @@
    "altura": 1.93,
    "peso": 84,
    "nacimiento": "2002-02-09",
-   "procedencia": "Prolific Prep (CA)",
+   "procedencia": "[[Prolific Prep",
    "lesionado": false,
    "doble_via": false,
    "g_league": false,
@@ -13404,32 +13404,6 @@
    "slug": "donovan-clingan"
   },
   {
-   "nombre": "Hansen Yang",
-   "articulo": "Yang Hansen",
-   "equipo": "Portland Trail Blazers",
-   "abr": "POR",
-   "dorsal": "16",
-   "pos": "C",
-   "posicion": "Pívot",
-   "altura": 2.16,
-   "peso": 121,
-   "nacimiento": "2005-06-26",
-   "procedencia": "",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "República Popular China",
-   "paises": [
-    "República Popular China"
-   ],
-   "lugar": "Zibo, República Popular China",
-   "wikipedia": "https://en.wikipedia.org/wiki/Yang_Hansen",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Yang_Hansen",
-   "wikidata": "Q127428045",
-   "foto": null,
-   "slug": "hansen-yang"
-  },
-  {
    "nombre": "Ja Morant",
    "articulo": "Ja Morant",
    "equipo": "Portland Trail Blazers",
@@ -13441,7 +13415,7 @@
    "peso": 79,
    "nacimiento": "1999-08-10",
    "procedencia": "Murray State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -13775,7 +13749,7 @@
    "altura": 2.01,
    "peso": 100,
    "nacimiento": "2002-11-11",
-   "procedencia": "UConn",
+   "procedencia": "Connecticut",
    "lesionado": false,
    "doble_via": false,
    "g_league": false,
@@ -13866,7 +13840,7 @@
    "altura": 1.88,
    "peso": 86,
    "nacimiento": "2006-11-16",
-   "procedencia": "",
+   "procedencia": "Arkansas",
    "lesionado": false,
    "doble_via": false,
    "g_league": false,
@@ -14236,7 +14210,7 @@
    "altura": 2.03,
    "peso": 110,
    "nacimiento": "1999-09-19",
-   "procedencia": "",
+   "procedencia": "Memphis",
    "lesionado": false,
    "doble_via": false,
    "g_league": false,
@@ -14268,7 +14242,7 @@
    "altura": 1.85,
    "peso": 89,
    "nacimiento": "2002-10-10",
-   "procedencia": "Ole Miss",
+   "procedencia": "Mississippi",
    "lesionado": false,
    "doble_via": true,
    "g_league": false,
@@ -15425,6 +15399,38 @@
    "slug": "brice-sensabaugh"
   },
   {
+   "nombre": "Cam Thomas",
+   "articulo": "Cam Thomas",
+   "equipo": "Utah Jazz",
+   "abr": "UTA",
+   "dorsal": "24",
+   "pos": "G",
+   "posicion": "Base o escolta",
+   "altura": 1.91,
+   "peso": 95,
+   "nacimiento": "2001-10-13",
+   "procedencia": "LSU",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Yokosuka, Japón",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cam_Thomas",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Cam_Thomas",
+   "wikidata": "Q96374318",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cameron_Thomas.jpg/500px-Cameron_Thomas.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Cameron_Thomas.jpg",
+    "autor": "CCS Pictures",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "slug": "cam-thomas"
+  },
+  {
    "nombre": "Darryn Peterson",
    "articulo": "Darryn Peterson",
    "equipo": "Utah Jazz",
@@ -15902,45 +15908,13 @@
    "slug": "sviatoslav-mykhailiuk"
   },
   {
-   "nombre": "Tony Bradley",
-   "articulo": "Tony Bradley (basketball)",
-   "equipo": "Utah Jazz",
-   "abr": "UTA",
-   "dorsal": "13",
-   "pos": "C",
-   "posicion": "Pívot",
-   "altura": 2.08,
-   "peso": 112,
-   "nacimiento": "1998-01-08",
-   "procedencia": "North Carolina",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Bartow, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Tony_Bradley_(basketball)",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Tony_Bradley",
-   "wikidata": "Q29438680",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/20160330_MCDAAG_Tony_Bradley_Jr._attacks_T._J._Leaf_and_Jarrett_Allen_%281%29.jpg/500px-20160330_MCDAAG_Tony_Bradley_Jr._attacks_T._J._Leaf_and_Jarrett_Allen_%281%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:20160330_MCDAAG_Tony_Bradley_Jr._attacks_T._J._Leaf_and_Jarrett_Allen_(1).jpg",
-    "autor": "TonyTheTiger",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
-   },
-   "slug": "tony-bradley"
-  },
-  {
    "nombre": "AJ Dybantsa",
    "articulo": "AJ Dybantsa",
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "4",
-   "pos": "GF",
-   "posicion": "Escolta o alero",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
    "altura": 2.06,
    "peso": 95,
    "nacimiento": "2007-01-29",
@@ -15971,8 +15945,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "20",
-   "pos": "FC",
-   "posicion": "Ala-pívot o pívot",
+   "pos": "C",
+   "posicion": "Pívot",
    "altura": 2.13,
    "peso": 93,
    "nacimiento": "2005-04-26",
@@ -16067,8 +16041,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "0",
-   "pos": "GF",
-   "posicion": "Escolta o alero",
+   "pos": "G",
+   "posicion": "Base o escolta",
    "altura": 2.01,
    "peso": 88,
    "nacimiento": "2004-07-26",
@@ -16163,8 +16137,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "34",
-   "pos": "FC",
-   "posicion": "Ala-pívot o pívot",
+   "pos": "C",
+   "posicion": "Pívot",
    "altura": 2.11,
    "peso": 107,
    "nacimiento": "2004-04-20",
@@ -16291,8 +16265,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "18",
-   "pos": "GF",
-   "posicion": "Escolta o alero",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
    "altura": 2.03,
    "peso": 91,
    "nacimiento": "2003-12-12",
@@ -16330,7 +16304,7 @@
    "peso": 86,
    "nacimiento": "2001-10-08",
    "procedencia": "Virginia",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": true,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -16452,8 +16426,8 @@
    "equipo": "Washington Wizards",
    "abr": "WAS",
    "dorsal": "00",
-   "pos": "C",
-   "posicion": "Pívot",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
    "altura": 2.13,
    "peso": 100,
    "nacimiento": "2003-03-11",
