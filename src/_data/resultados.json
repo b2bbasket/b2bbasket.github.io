@@ -66,6 +66,17 @@
    "fecha": "2026-11-30",
    "rl": "4-18",
    "rv": "17-5"
+  },
+  {
+   "local": "Sacramento Kings",
+   "al": "SAC",
+   "pl": 105,
+   "visitante": "New Orleans Pelicans",
+   "av": "NOP",
+   "pv": 113,
+   "fecha": "2026-11-30",
+   "rl": "2-18",
+   "rv": "7-15"
   }
  ]
 }
