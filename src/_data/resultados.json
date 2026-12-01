@@ -1,115 +1,71 @@
 {
- "fecha": "Jornada NBA del 29 de noviembre de 2026",
+ "fecha": "Jornada NBA del 30 de noviembre de 2026",
  "partidos": [
   {
-   "local": "Memphis Grizzlies",
-   "al": "MEM",
-   "pl": 95,
-   "visitante": "Los Angeles Lakers",
-   "av": "LAL",
+   "local": "Charlotte Hornets",
+   "al": "CHA",
+   "pl": 115,
+   "visitante": "Washington Wizards",
+   "av": "WAS",
    "pv": 103,
-   "fecha": "2026-11-29",
-   "rl": "15-6",
-   "rv": "16-4"
-  },
-  {
-   "local": "San Antonio Spurs",
-   "al": "SAS",
-   "pl": 126,
-   "visitante": "Boston Celtics",
-   "av": "BOS",
-   "pv": 105,
-   "fecha": "2026-11-29",
-   "rl": "17-4",
-   "rv": "12-8"
-  },
-  {
-   "local": "Utah Jazz",
-   "al": "UTA",
-   "pl": 112,
-   "visitante": "Phoenix Suns",
-   "av": "PHX",
-   "pv": 105,
-   "fecha": "2026-11-29",
-   "rl": "4-17",
-   "rv": "9-10"
-  },
-  {
-   "local": "Cleveland Cavaliers",
-   "al": "CLE",
-   "pl": 119,
-   "visitante": "Miami Heat",
-   "av": "MIA",
-   "pv": 124,
-   "fecha": "2026-11-29",
-   "rl": "9-11",
-   "rv": "12-7"
+   "fecha": "2026-11-30",
+   "rl": "5-14",
+   "rv": "7-14"
   },
   {
    "local": "Detroit Pistons",
    "al": "DET",
-   "pl": 101,
-   "visitante": "Orlando Magic",
-   "av": "ORL",
-   "pv": 108,
-   "fecha": "2026-11-29",
-   "rl": "12-7",
-   "rv": "9-10"
-  },
-  {
-   "local": "New York Knicks",
-   "al": "NYK",
-   "pl": 108,
-   "visitante": "Atlanta Hawks",
-   "av": "ATL",
-   "pv": 132,
-   "fecha": "2026-11-29",
-   "rl": "12-8",
-   "rv": "13-6"
-  },
-  {
-   "local": "Toronto Raptors",
-   "al": "TOR",
-   "pl": 118,
+   "pl": 112,
    "visitante": "Denver Nuggets",
    "av": "DEN",
-   "pv": 105,
-   "fecha": "2026-11-29",
-   "rl": "8-11",
-   "rv": "11-7"
+   "pv": 99,
+   "fecha": "2026-11-30",
+   "rl": "13-7",
+   "rv": "11-8"
   },
   {
-   "local": "Portland Trail Blazers",
-   "al": "POR",
-   "pl": 112,
-   "visitante": "New Orleans Pelicans",
-   "av": "NOP",
+   "local": "Brooklyn Nets",
+   "al": "BKN",
+   "pl": 101,
+   "visitante": "Oklahoma City Thunder",
+   "av": "OKC",
    "pv": 109,
-   "fecha": "2026-11-29",
-   "rl": "14-6",
-   "rv": "6-15"
+   "fecha": "2026-11-30",
+   "rl": "5-15",
+   "rv": "11-10"
   },
   {
-   "local": "Golden State Warriors",
-   "al": "GSW",
-   "pl": 105,
-   "visitante": "Los Angeles Clippers",
-   "av": "LAC",
-   "pv": 103,
-   "fecha": "2026-11-29",
-   "rl": "11-9",
-   "rv": "4-15"
+   "local": "Houston Rockets",
+   "al": "HOU",
+   "pl": 110,
+   "visitante": "Los Angeles Lakers",
+   "av": "LAL",
+   "pv": 105,
+   "fecha": "2026-11-30",
+   "rl": "16-5",
+   "rv": "16-5"
   },
   {
-   "local": "Sacramento Kings",
-   "al": "SAC",
-   "pl": 98,
-   "visitante": "Minnesota Timberwolves",
-   "av": "MIN",
-   "pv": 116,
-   "fecha": "2026-11-29",
-   "rl": "2-17",
-   "rv": "15-6"
+   "local": "Dallas Mavericks",
+   "al": "DAL",
+   "pl": 101,
+   "visitante": "Boston Celtics",
+   "av": "BOS",
+   "pv": 125,
+   "fecha": "2026-11-30",
+   "rl": "12-8",
+   "rv": "13-8"
+  },
+  {
+   "local": "Milwaukee Bucks",
+   "al": "MIL",
+   "pl": 132,
+   "visitante": "San Antonio Spurs",
+   "av": "SAS",
+   "pv": 125,
+   "fecha": "2026-11-30",
+   "rl": "4-18",
+   "rv": "17-5"
   }
  ]
 }
