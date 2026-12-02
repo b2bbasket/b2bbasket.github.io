@@ -29,7 +29,7 @@
   {
    "equipo": "Cleveland Cavaliers",
    "v": 9,
-   "d": 11
+   "d": 12
   },
   {
    "equipo": "Detroit Pistons",
@@ -38,7 +38,7 @@
   },
   {
    "equipo": "Indiana Pacers",
-   "v": 6,
+   "v": 7,
    "d": 14
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "equipo": "Philadelphia 76ers",
-   "v": 16,
+   "v": 17,
    "d": 5
   },
   {
@@ -111,7 +111,7 @@
   {
    "equipo": "Memphis Grizzlies",
    "v": 15,
-   "d": 6
+   "d": 7
   },
   {
    "equipo": "Minnesota Timberwolves",
