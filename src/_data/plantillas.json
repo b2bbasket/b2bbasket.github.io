@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-01T07:11:43.148Z",
+ "actualizado": "2026-12-02T07:09:44.224Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -95,7 +95,7 @@
   "ORL": {
    "equipo": "Orlando Magic",
    "entrenador": "Sean Sweeney",
-   "revisada": "2026-12-01T00:21:00Z",
+   "revisada": "2026-12-02T02:06:12Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Orlando_Magic_roster"
   },
   "MIA": {
@@ -167,7 +167,7 @@
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-11-30T23:52:20Z",
+   "revisada": "2026-12-02T02:02:37Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
@@ -2079,13 +2079,7 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Kon_Knueppel",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Kon_Knueppel",
    "wikidata": "Q123666661",
-   "foto": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Kon_Knueppel.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Kon_Knueppel.jpg",
-    "autor": "Unknown authorUnknown author",
-    "licencia": "CC0",
-    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-   },
+   "foto": null,
    "slug": "kon-knueppel"
   },
   {
@@ -6409,7 +6403,7 @@
    "peso": 91,
    "nacimiento": "2004-12-08",
    "procedencia": "Kansas",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Australia",
@@ -6665,7 +6659,7 @@
    "peso": 84,
    "nacimiento": "2000-02-29",
    "procedencia": "Iowa State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -12013,6 +12007,38 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
    },
    "slug": "jonathan-isaac"
+  },
+  {
+   "nombre": "Kevin Porter Jr.",
+   "articulo": "Kevin Porter Jr.",
+   "equipo": "Orlando Magic",
+   "abr": "ORL",
+   "dorsal": "7",
+   "pos": "GF",
+   "posicion": "Escolta o alero",
+   "altura": 1.96,
+   "peso": 92,
+   "nacimiento": "2004-05-04",
+   "procedencia": "USC",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Seattle, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Porter_Jr.",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Kevin_Porter_Jr.",
+   "wikidata": "Q58974788",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kevin_Porter_%2848836273567%29_%28cropped%29.jpg/500px-Kevin_Porter_%2848836273567%29_%28cropped%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kevin_Porter_(48836273567)_(cropped).jpg",
+    "autor": "Erik Drost on Flickr",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "slug": "kevin-porter-jr"
   },
   {
    "nombre": "Nikola Vučević",
