@@ -22,6 +22,61 @@
    "fecha": "2026-12-01",
    "rl": "17-5",
    "rv": "15-7"
+  },
+  {
+   "local": "Miami Heat",
+   "al": "MIA",
+   "pl": 105,
+   "visitante": "Atlanta Hawks",
+   "av": "ATL",
+   "pv": 100,
+   "fecha": "2026-12-01",
+   "rl": "13-7",
+   "rv": "13-7"
+  },
+  {
+   "local": "Chicago Bulls",
+   "al": "CHI",
+   "pl": 123,
+   "visitante": "New York Knicks",
+   "av": "NYK",
+   "pv": 117,
+   "fecha": "2026-12-01",
+   "rl": "8-12",
+   "rv": "12-9"
+  },
+  {
+   "local": "Houston Rockets",
+   "al": "HOU",
+   "pl": 119,
+   "visitante": "Toronto Raptors",
+   "av": "TOR",
+   "pv": 114,
+   "fecha": "2026-12-01",
+   "rl": "17-5",
+   "rv": "8-12"
+  },
+  {
+   "local": "Phoenix Suns",
+   "al": "PHX",
+   "pl": 94,
+   "visitante": "Los Angeles Clippers",
+   "av": "LAC",
+   "pv": 104,
+   "fecha": "2026-12-01",
+   "rl": "9-11",
+   "rv": "5-15"
+  },
+  {
+   "local": "Golden State Warriors",
+   "al": "GSW",
+   "pl": 110,
+   "visitante": "Utah Jazz",
+   "av": "UTA",
+   "pv": 114,
+   "fecha": "2026-12-01",
+   "rl": "11-10",
+   "rv": "5-17"
   }
  ]
 }
