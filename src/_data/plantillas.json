@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-02T07:09:44.224Z",
+ "actualizado": "2026-12-03T07:07:49.572Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -10800,11 +10800,11 @@
    "wikipedia_es": "https://es.wikipedia.org/wiki/Jose_Alvarado_(baloncestista)",
    "wikidata": "Q97185180",
    "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Jose_Alvarado.jpg/500px-Jose_Alvarado.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Jose_Alvarado.jpg",
-    "autor": "SneakinDeacon",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jose_Alvarado_2024.jpg/500px-Jose_Alvarado_2024.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Jose_Alvarado_2024.jpg",
+    "autor": "Clément Bardot",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
    "slug": "jose-alvarado"
   },
