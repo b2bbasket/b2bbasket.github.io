@@ -11,6 +11,17 @@
    "fecha": "2026-12-03",
    "rl": "14-7",
    "rv": "7-15"
+  },
+  {
+   "local": "Chicago Bulls",
+   "al": "CHI",
+   "pl": 104,
+   "visitante": "Cleveland Cavaliers",
+   "av": "CLE",
+   "pv": 116,
+   "fecha": "2026-12-03",
+   "rl": "8-13",
+   "rv": "10-12"
   }
  ]
 }
