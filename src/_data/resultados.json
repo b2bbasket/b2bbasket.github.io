@@ -1,126 +1,16 @@
 {
- "fecha": "Jornada NBA del 2 de diciembre de 2026",
+ "fecha": "Jornada NBA del 3 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Detroit Pistons",
-   "al": "DET",
-   "pl": 97,
-   "visitante": "Memphis Grizzlies",
-   "av": "MEM",
-   "pv": 89,
-   "fecha": "2026-12-02",
+   "local": "Miami Heat",
+   "al": "MIA",
+   "pl": 125,
+   "visitante": "Washington Wizards",
+   "av": "WAS",
+   "pv": 121,
+   "fecha": "2026-12-03",
    "rl": "14-7",
-   "rv": "15-8"
-  },
-  {
-   "local": "Philadelphia 76ers",
-   "al": "PHI",
-   "pl": 119,
-   "visitante": "Denver Nuggets",
-   "av": "DEN",
-   "pv": 103,
-   "fecha": "2026-12-02",
-   "rl": "18-5",
-   "rv": "11-9"
-  },
-  {
-   "local": "Boston Celtics",
-   "al": "BOS",
-   "pl": 105,
-   "visitante": "Charlotte Hornets",
-   "av": "CHA",
-   "pv": 99,
-   "fecha": "2026-12-02",
-   "rl": "14-8",
-   "rv": "5-15"
-  },
-  {
-   "local": "Dallas Mavericks",
-   "al": "DAL",
-   "pl": 96,
-   "visitante": "Orlando Magic",
-   "av": "ORL",
-   "pv": 104,
-   "fecha": "2026-12-02",
-   "rl": "12-9",
-   "rv": "10-10"
-  },
-  {
-   "local": "Milwaukee Bucks",
-   "al": "MIL",
-   "pl": 114,
-   "visitante": "New York Knicks",
-   "av": "NYK",
-   "pv": 103,
-   "fecha": "2026-12-02",
-   "rl": "5-18",
-   "rv": "12-10"
-  },
-  {
-   "local": "New Orleans Pelicans",
-   "al": "NOP",
-   "pl": 123,
-   "visitante": "Los Angeles Lakers",
-   "av": "LAL",
-   "pv": 129,
-   "fecha": "2026-12-02",
-   "rl": "7-16",
-   "rv": "17-5"
-  },
-  {
-   "local": "Oklahoma City Thunder",
-   "al": "OKC",
-   "pl": 111,
-   "visitante": "Brooklyn Nets",
-   "av": "BKN",
-   "pv": 119,
-   "fecha": "2026-12-02",
-   "rl": "11-11",
-   "rv": "6-15"
-  },
-  {
-   "local": "Phoenix Suns",
-   "al": "PHX",
-   "pl": 116,
-   "visitante": "Sacramento Kings",
-   "av": "SAC",
-   "pv": 101,
-   "fecha": "2026-12-02",
-   "rl": "10-11",
-   "rv": "2-19"
-  },
-  {
-   "local": "Los Angeles Clippers",
-   "al": "LAC",
-   "pl": 122,
-   "visitante": "Minnesota Timberwolves",
-   "av": "MIN",
-   "pv": 124,
-   "fecha": "2026-12-02",
-   "rl": "5-16",
-   "rv": "17-6"
-  },
-  {
-   "local": "Atlanta Hawks",
-   "al": "ATL",
-   "pl": 119,
-   "visitante": "Indiana Pacers",
-   "av": "IND",
-   "pv": 127,
-   "fecha": "2026-12-02",
-   "rl": "13-8",
-   "rv": "8-14"
-  },
-  {
-   "local": "San Antonio Spurs",
-   "al": "SAS",
-   "pl": 120,
-   "visitante": "Toronto Raptors",
-   "av": "TOR",
-   "pv": 109,
-   "fecha": "2026-12-02",
-   "rl": "18-5",
-   "rv": "8-13"
+   "rv": "7-15"
   }
  ]
 }
