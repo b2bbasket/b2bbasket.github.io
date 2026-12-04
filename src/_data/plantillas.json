@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-03T07:07:49.572Z",
+ "actualizado": "2026-12-04T07:09:50.258Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -46,8 +46,8 @@
   },
   "SAC": {
    "equipo": "Sacramento Kings",
-   "entrenador": "Doug Christie",
-   "revisada": "2026-12-01T00:32:42Z",
+   "entrenador": "Mike Woodson",
+   "revisada": "2026-12-04T00:19:23Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Sacramento_Kings_roster"
   },
   "ATL": {
@@ -59,7 +59,7 @@
   "NOP": {
    "equipo": "New Orleans Pelicans",
    "entrenador": "Jamahl Mosley",
-   "revisada": "2026-12-01T00:07:33Z",
+   "revisada": "2026-12-03T21:12:59Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_Orleans_Pelicans_roster"
   },
   "UTA": {
@@ -89,7 +89,7 @@
   "DAL": {
    "equipo": "Dallas Mavericks",
    "entrenador": "Dusty May",
-   "revisada": "2026-11-28T17:17:27Z",
+   "revisada": "2026-12-04T00:27:27Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Dallas_Mavericks_roster"
   },
   "ORL": {
@@ -131,7 +131,7 @@
   "PHX": {
    "equipo": "Phoenix Suns",
    "entrenador": "Jordan Ott",
-   "revisada": "2026-12-01T00:24:27Z",
+   "revisada": "2026-12-03T21:14:18Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Phoenix_Suns_roster"
   },
   "DEN": {
@@ -10152,38 +10152,6 @@
    "slug": "deandre-jordan"
   },
   {
-   "nombre": "Dejounte Murray",
-   "articulo": "Dejounte Murray",
-   "equipo": "New Orleans Pelicans",
-   "abr": "NOP",
-   "dorsal": "5",
-   "pos": "G",
-   "posicion": "Base o escolta",
-   "altura": 1.93,
-   "peso": 85,
-   "nacimiento": "1996-09-19",
-   "procedencia": "Washington",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Seattle, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Dejounte_Murray",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Dejounte_Murray",
-   "wikidata": "Q24006188",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dejounte_Murray_Tours_the_METC_%285148235%29_%28cropped%29.jpg/500px-Dejounte_Murray_Tours_the_METC_%285148235%29_%28cropped%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Dejounte_Murray_Tours_the_METC_(5148235)_(cropped).jpg",
-    "autor": "U.S. Navy photo by Mass Communication Specialist 2nd Class Shayla D. Hamilton/Re",
-    "licencia": "Public domain",
-    "licencia_url": ""
-   },
-   "slug": "dejounte-murray"
-  },
-  {
    "nombre": "Derik Queen",
    "articulo": "Derik Queen",
    "equipo": "New Orleans Pelicans",
@@ -10246,6 +10214,38 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
    },
    "slug": "herbert-jones"
+  },
+  {
+   "nombre": "Jalen Green",
+   "articulo": "Jalen Green",
+   "equipo": "New Orleans Pelicans",
+   "abr": "NOP",
+   "dorsal": "4",
+   "pos": "G",
+   "posicion": "Base o escolta",
+   "altura": 1.93,
+   "peso": 84,
+   "nacimiento": "2002-02-09",
+   "procedencia": "[[Prolific Prep",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Merced, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jalen_Green",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Jalen_Green",
+   "wikidata": "Q58009130",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jalen_Green_2022_%28cropped%29.jpg/500px-Jalen_Green_2022_%28cropped%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Jalen_Green_2022_(cropped).jpg",
+    "autor": "All-Pro Reels",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "slug": "jalen-green"
   },
   {
    "nombre": "Jaron Pierre Jr.",
@@ -12768,6 +12768,38 @@
    "slug": "collin-gillespie"
   },
   {
+   "nombre": "Dejounte Murray",
+   "articulo": "Dejounte Murray",
+   "equipo": "Phoenix Suns",
+   "abr": "PHX",
+   "dorsal": "4",
+   "pos": "G",
+   "posicion": "Base o escolta",
+   "altura": 1.93,
+   "peso": 85,
+   "nacimiento": "1996-09-19",
+   "procedencia": "Washington",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Seattle, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Dejounte_Murray",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Dejounte_Murray",
+   "wikidata": "Q24006188",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dejounte_Murray_Tours_the_METC_%285148235%29_%28cropped%29.jpg/500px-Dejounte_Murray_Tours_the_METC_%285148235%29_%28cropped%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Dejounte_Murray_Tours_the_METC_(5148235)_(cropped).jpg",
+    "autor": "U.S. Navy photo by Mass Communication Specialist 2nd Class Shayla D. Hamilton/Re",
+    "licencia": "Public domain",
+    "licencia_url": ""
+   },
+   "slug": "dejounte-murray"
+  },
+  {
    "nombre": "Devin Booker",
    "articulo": "Devin Booker",
    "equipo": "Phoenix Suns",
@@ -12895,38 +12927,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by/4.0"
    },
    "slug": "duop-reath"
-  },
-  {
-   "nombre": "Jalen Green",
-   "articulo": "Jalen Green",
-   "equipo": "Phoenix Suns",
-   "abr": "PHX",
-   "dorsal": "4",
-   "pos": "G",
-   "posicion": "Base o escolta",
-   "altura": 1.93,
-   "peso": 84,
-   "nacimiento": "2002-02-09",
-   "procedencia": "[[Prolific Prep",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Merced, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Jalen_Green",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Jalen_Green",
-   "wikidata": "Q58009130",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jalen_Green_2022_%28cropped%29.jpg/500px-Jalen_Green_2022_%28cropped%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Jalen_Green_2022_(cropped).jpg",
-    "autor": "All-Pro Reels",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
-   },
-   "slug": "jalen-green"
   },
   {
    "nombre": "Jamaree Bouyea",
@@ -14205,7 +14205,7 @@
    "peso": 122,
    "nacimiento": "2003-04-07",
    "procedencia": "Stanford",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Francia",
@@ -14301,7 +14301,7 @@
    "peso": 91,
    "nacimiento": "1995-03-10",
    "procedencia": "UCLA",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
