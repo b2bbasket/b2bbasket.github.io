@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-04T07:09:50.258Z",
+ "actualizado": "2026-12-05T07:12:31.063Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -41,13 +41,13 @@
   "CHA": {
    "equipo": "Charlotte Hornets",
    "entrenador": "Charles Lee",
-   "revisada": "2026-11-26T01:13:55Z",
+   "revisada": "2026-12-04T20:29:57Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Charlotte_Hornets_roster"
   },
   "SAC": {
    "equipo": "Sacramento Kings",
    "entrenador": "Mike Woodson",
-   "revisada": "2026-12-04T00:19:23Z",
+   "revisada": "2026-12-05T04:29:15Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Sacramento_Kings_roster"
   },
   "ATL": {
@@ -89,7 +89,7 @@
   "DAL": {
    "equipo": "Dallas Mavericks",
    "entrenador": "Dusty May",
-   "revisada": "2026-12-04T00:27:27Z",
+   "revisada": "2026-12-05T04:09:50Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Dallas_Mavericks_roster"
   },
   "ORL": {
@@ -119,7 +119,7 @@
   "DET": {
    "equipo": "Detroit Pistons",
    "entrenador": "J. B. Bickerstaff",
-   "revisada": "2026-12-01T05:51:35Z",
+   "revisada": "2026-12-05T04:11:52Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Detroit_Pistons_roster"
   },
   "PHI": {
@@ -137,19 +137,19 @@
   "DEN": {
    "equipo": "Denver Nuggets",
    "entrenador": "David Adelman",
-   "revisada": "2026-11-25T14:56:23Z",
+   "revisada": "2026-12-04T20:32:21Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Denver_Nuggets_roster"
   },
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-12-01T00:18:05Z",
+   "revisada": "2026-12-04T20:36:15Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-01T00:58:50Z",
+   "revisada": "2026-12-05T04:20:25Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
@@ -167,13 +167,13 @@
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-12-02T02:02:37Z",
+   "revisada": "2026-12-04T20:33:40Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
    "equipo": "Cleveland Cavaliers",
    "entrenador": "Kenny Atkinson",
-   "revisada": "2026-11-20T15:10:56Z",
+   "revisada": "2026-12-04T20:27:51Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Cleveland_Cavaliers_roster"
   },
   "WAS": {
@@ -2004,7 +2004,7 @@
    "peso": 90,
    "nacimiento": "1995-10-08",
    "procedencia": "Duke",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -3253,7 +3253,7 @@
    "peso": 112,
    "nacimiento": "2001-08-28",
    "procedencia": "Baylor",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": true,
    "g_league": false,
    "pais": "Nicaragua",
@@ -3422,7 +3422,7 @@
    ],
    "lugar": "",
    "wikipedia": "https://en.wikipedia.org/wiki/Zack_Austin",
-   "wikipedia_es": "",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Zack_Austin",
    "wikidata": "Q136387903",
    "foto": null,
    "slug": "zack-austin"
@@ -3684,8 +3684,8 @@
    "equipo": "Dallas Mavericks",
    "abr": "DAL",
    "dorsal": "14",
-   "pos": "G",
-   "posicion": "Base o escolta",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
    "altura": 2.08,
    "peso": 113,
    "nacimiento": "2006-01-25",
@@ -3882,7 +3882,7 @@
    "peso": 99,
    "nacimiento": "2001-01-28",
    "procedencia": "",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Turquía",
@@ -4288,7 +4288,7 @@
    "peso": 93,
    "nacimiento": "2002-04-18",
    "procedencia": "Gonzaga",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Puerto Rico",
@@ -4411,7 +4411,7 @@
    "peso": 102,
    "nacimiento": "2001-06-14",
    "procedencia": "Stanford",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6595,7 +6595,7 @@
    "peso": 78,
    "nacimiento": "1998-09-15",
    "procedencia": "Texas A&M",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9302,7 +9302,7 @@
    "peso": 113,
    "nacimiento": "1996-03-24",
    "procedencia": "Texas",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -11502,7 +11502,13 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Kenrich_Williams",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Kenrich_Williams",
    "wikidata": "Q53871110",
-   "foto": null,
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Kenrich_Williams_in_2026_Western_Conference_Finals_%28cropped%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kenrich_Williams_in_2026_Western_Conference_Finals_(cropped).jpg",
+    "autor": "Petsbikes",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
    "slug": "kenrich-williams"
   },
   {
@@ -11549,7 +11555,7 @@
    "peso": 91,
    "nacimiento": "2005-08-10",
    "procedencia": "",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Serbia",
