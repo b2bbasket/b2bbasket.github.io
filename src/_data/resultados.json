@@ -1,38 +1,27 @@
 {
- "fecha": "Jornada NBA del 3 de diciembre de 2026",
+ "fecha": "Jornada NBA del 4 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Miami Heat",
-   "al": "MIA",
-   "pl": 125,
-   "visitante": "Washington Wizards",
-   "av": "WAS",
-   "pv": 121,
-   "fecha": "2026-12-03",
-   "rl": "14-7",
-   "rv": "7-15"
+   "local": "Atlanta Hawks",
+   "al": "ATL",
+   "pl": 107,
+   "visitante": "Philadelphia 76ers",
+   "av": "PHI",
+   "pv": 98,
+   "fecha": "2026-12-04",
+   "rl": "14-8",
+   "rv": "18-6"
   },
   {
-   "local": "Chicago Bulls",
-   "al": "CHI",
-   "pl": 104,
-   "visitante": "Cleveland Cavaliers",
-   "av": "CLE",
-   "pv": 116,
-   "fecha": "2026-12-03",
-   "rl": "8-13",
-   "rv": "10-12"
-  },
-  {
-   "local": "Portland Trail Blazers",
-   "al": "POR",
-   "pl": 118,
-   "visitante": "Utah Jazz",
-   "av": "UTA",
-   "pv": 109,
-   "fecha": "2026-12-03",
-   "rl": "15-7",
-   "rv": "5-18"
+   "local": "Dallas Mavericks",
+   "al": "DAL",
+   "pl": 122,
+   "visitante": "San Antonio Spurs",
+   "av": "SAS",
+   "pv": 129,
+   "fecha": "2026-12-04",
+   "rl": "12-10",
+   "rv": "19-5"
   }
  ]
 }

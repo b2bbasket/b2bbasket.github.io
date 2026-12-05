@@ -3,7 +3,7 @@
  "este": [
   {
    "equipo": "Atlanta Hawks",
-   "v": 13,
+   "v": 14,
    "d": 8
   },
   {
@@ -64,7 +64,7 @@
   {
    "equipo": "Philadelphia 76ers",
    "v": 18,
-   "d": 5
+   "d": 6
   },
   {
    "equipo": "Toronto Raptors",
@@ -81,7 +81,7 @@
   {
    "equipo": "Dallas Mavericks",
    "v": 12,
-   "d": 9
+   "d": 10
   },
   {
    "equipo": "Denver Nuggets",
@@ -145,7 +145,7 @@
   },
   {
    "equipo": "San Antonio Spurs",
-   "v": 18,
+   "v": 19,
    "d": 5
   },
   {
