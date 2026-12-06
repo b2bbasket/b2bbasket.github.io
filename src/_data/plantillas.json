@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-05T07:12:31.063Z",
+ "actualizado": "2026-12-06T07:02:40.154Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -4444,7 +4444,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Springfield, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Trevon_Brazile",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Trevon_Brazile",
    "wikidata": "Q123575811",
@@ -8161,7 +8161,13 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Lawson_Lovering",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Lawson_Lovering",
    "wikidata": "Q136341108",
-   "foto": null,
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Lawson_Lovering.jpg/500px-Lawson_Lovering.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Lawson_Lovering.jpg",
+    "autor": "Governor Eric Holcomb",
+    "licencia": "Public domain",
+    "licencia_url": ""
+   },
    "slug": "lawson-lovering"
   },
   {
@@ -11472,7 +11478,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Council Bluffs, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Josh_Dix",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Josh_Dix",
    "wikidata": "Q133464761",
@@ -15190,7 +15196,13 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Kevin_McCullar_Jr.",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Kevin_McCullar_Jr.",
    "wikidata": "Q100881976",
-   "foto": null,
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Kevin_McCullar_Jr.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kevin_McCullar_Jr.jpg",
+    "autor": "Kevindudes",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
    "slug": "kevin-mccullar-jr"
   },
   {
@@ -15247,7 +15259,13 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Malachi_Smith_(basketball)",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Malachi_Smith",
    "wikidata": "Q100924404",
-   "foto": null,
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Malachi_Smith.jpg/500px-Malachi_Smith.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Malachi_Smith.jpg",
+    "autor": "Petty Officer 3rd Class Madison Cassidy",
+    "licencia": "Public domain",
+    "licencia_url": ""
+   },
    "slug": "malachi-smith"
   },
   {
