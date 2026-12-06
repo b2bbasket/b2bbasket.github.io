@@ -1,27 +1,16 @@
 {
- "fecha": "Jornada NBA del 4 de diciembre de 2026",
+ "fecha": "Jornada NBA del 5 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Atlanta Hawks",
-   "al": "ATL",
-   "pl": 107,
-   "visitante": "Philadelphia 76ers",
-   "av": "PHI",
-   "pv": 98,
-   "fecha": "2026-12-04",
+   "local": "Detroit Pistons",
+   "al": "DET",
+   "pl": 103,
+   "visitante": "Boston Celtics",
+   "av": "BOS",
+   "pv": 117,
+   "fecha": "2026-12-05",
    "rl": "14-8",
-   "rv": "18-6"
-  },
-  {
-   "local": "Dallas Mavericks",
-   "al": "DAL",
-   "pl": 122,
-   "visitante": "San Antonio Spurs",
-   "av": "SAS",
-   "pv": 129,
-   "fecha": "2026-12-04",
-   "rl": "12-10",
-   "rv": "19-5"
+   "rv": "15-8"
   }
  ]
 }
