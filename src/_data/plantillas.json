@@ -1,11 +1,11 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-06T07:02:40.154Z",
+ "actualizado": "2026-12-07T07:09:12.962Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
    "entrenador": "Micah Nori",
-   "revisada": "2026-12-01T00:55:37Z",
+   "revisada": "2026-12-06T08:58:53Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Portland_Trail_Blazers_roster"
   },
   "TOR": {
@@ -29,7 +29,7 @@
   "MIN": {
    "equipo": "Minnesota Timberwolves",
    "entrenador": "Chris Finch",
-   "revisada": "2026-12-01T00:58:13Z",
+   "revisada": "2026-12-06T08:52:15Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Minnesota_Timberwolves_roster"
   },
   "HOU": {
@@ -53,7 +53,7 @@
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-12-01T00:53:28Z",
+   "revisada": "2026-12-06T08:39:28Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
@@ -65,7 +65,7 @@
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-12-01T02:27:48Z",
+   "revisada": "2026-12-06T09:01:38Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
@@ -77,7 +77,7 @@
   "GSW": {
    "equipo": "Golden State Warriors",
    "entrenador": "Steve Kerr",
-   "revisada": "2026-11-30T23:36:58Z",
+   "revisada": "2026-12-06T08:44:54Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Golden_State_Warriors_roster"
   },
   "LAL": {
@@ -89,7 +89,7 @@
   "DAL": {
    "equipo": "Dallas Mavericks",
    "entrenador": "Dusty May",
-   "revisada": "2026-12-05T04:09:50Z",
+   "revisada": "2026-12-06T08:41:44Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Dallas_Mavericks_roster"
   },
   "ORL": {
@@ -113,19 +113,19 @@
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-11-23T19:34:23Z",
+   "revisada": "2026-12-06T08:48:49Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
    "equipo": "Detroit Pistons",
    "entrenador": "J. B. Bickerstaff",
-   "revisada": "2026-12-05T04:11:52Z",
+   "revisada": "2026-12-06T10:52:59Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Detroit_Pistons_roster"
   },
   "PHI": {
    "equipo": "Philadelphia 76ers",
    "entrenador": "Nick Nurse",
-   "revisada": "2026-11-23T19:32:35Z",
+   "revisada": "2026-12-06T08:56:14Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Philadelphia_76ers_roster"
   },
   "PHX": {
@@ -143,7 +143,7 @@
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-12-04T20:36:15Z",
+   "revisada": "2026-12-06T08:54:09Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
@@ -167,7 +167,7 @@
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-12-04T20:33:40Z",
+   "revisada": "2026-12-06T08:47:17Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
@@ -536,7 +536,7 @@
    "peso": 100,
    "nacimiento": "1999-04-19",
    "procedencia": "Arizona State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
@@ -666,7 +666,7 @@
     "República Dominicana",
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Dover, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Rafael_Castro",
    "wikipedia_es": "",
    "wikidata": "Q135360243",
@@ -1670,7 +1670,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Orlando, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Mikel_Brown_Jr.",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Mikel_Brown_Jr.",
    "wikidata": "Q132127812",
@@ -2153,7 +2153,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Kent, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Ajayi",
    "wikipedia_es": "",
    "wikidata": "Q137772463",
@@ -3420,7 +3420,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Winston-Salem, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Zack_Austin",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Zack_Austin",
    "wikidata": "Q136387903",
@@ -3439,7 +3439,7 @@
    "peso": 93,
    "nacimiento": "1995-09-28",
    "procedencia": "Nevada",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -3626,7 +3626,7 @@
    "peso": 88,
    "nacimiento": "2000-09-21",
    "procedencia": "Houston",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -4565,7 +4565,7 @@
    "peso": 100,
    "nacimiento": "2001-09-25",
    "procedencia": "Oklahoma State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -4693,7 +4693,7 @@
    "peso": 84,
    "nacimiento": "2007-04-10",
    "procedencia": "Stanford",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5550,7 +5550,7 @@
    "peso": 93,
    "nacimiento": "1988-03-14",
    "procedencia": "Davidson",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6049,7 +6049,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Filadelfia, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Quadir_Copeland",
    "wikipedia_es": "",
    "wikidata": "Q123248762",
@@ -6403,7 +6403,7 @@
    "peso": 91,
    "nacimiento": "2004-12-08",
    "procedencia": "Kansas",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Australia",
@@ -7223,7 +7223,7 @@
    "peso": 110,
    "nacimiento": "2003-03-14",
    "procedencia": "Penn State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Suiza",
@@ -8890,7 +8890,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Tallahassee, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Tre_Donaldson",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Tre_Donaldson",
    "wikidata": "Q131367543",
@@ -9847,7 +9847,7 @@
    "peso": 82,
    "nacimiento": "2001-08-22",
    "procedencia": "SPIRE Academy (OH)",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -11445,7 +11445,7 @@
    "peso": 109,
    "nacimiento": "2002-06-29",
    "procedencia": "Arkansas",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -11652,7 +11652,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Trenton, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Sorber",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Thomas_Sorber",
    "wikidata": "Q131743002",
@@ -11865,7 +11865,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Marietta, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Izaiyah_Nelson",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Izaiyah_Nelson",
    "wikidata": "Q137891621",
@@ -12357,7 +12357,7 @@
    "peso": 103,
    "nacimiento": "1996-11-20",
    "procedencia": "Kansas State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -12447,7 +12447,7 @@
    "peso": 101,
    "nacimiento": "1996-10-24",
    "procedencia": "California",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -13357,7 +13357,7 @@
    "peso": 91,
    "nacimiento": "1990-07-15",
    "procedencia": "Weber State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -13544,7 +13544,7 @@
    "peso": 100,
    "nacimiento": "1990-06-12",
    "procedencia": "UCLA",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15679,7 +15679,7 @@
    "peso": 91,
    "nacimiento": "2000-11-16",
    "procedencia": "Arizona",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Australia",
@@ -15937,7 +15937,7 @@
    "peso": 93,
    "nacimiento": "1997-06-10",
    "procedencia": "Kansas",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Ucrania",
