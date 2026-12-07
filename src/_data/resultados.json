@@ -1,27 +1,71 @@
 {
- "fecha": "Jornada NBA del 5 de diciembre de 2026",
+ "fecha": "Jornada NBA del 6 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Detroit Pistons",
-   "al": "DET",
-   "pl": 103,
-   "visitante": "Boston Celtics",
-   "av": "BOS",
-   "pv": 117,
-   "fecha": "2026-12-05",
-   "rl": "14-8",
-   "rv": "15-8"
+   "local": "Houston Rockets",
+   "al": "HOU",
+   "pl": 121,
+   "visitante": "Phoenix Suns",
+   "av": "PHX",
+   "pv": 110,
+   "fecha": "2026-12-06",
+   "rl": "18-5",
+   "rv": "10-12"
   },
   {
-   "local": "Portland Trail Blazers",
-   "al": "POR",
-   "pl": 88,
-   "visitante": "Memphis Grizzlies",
-   "av": "MEM",
-   "pv": 102,
-   "fecha": "2026-12-05",
-   "rl": "15-8",
-   "rv": "16-8"
+   "local": "Utah Jazz",
+   "al": "UTA",
+   "pl": 136,
+   "visitante": "Milwaukee Bucks",
+   "av": "MIL",
+   "pv": 109,
+   "fecha": "2026-12-06",
+   "rl": "6-18",
+   "rv": "5-19"
+  },
+  {
+   "local": "Cleveland Cavaliers",
+   "al": "CLE",
+   "pl": 105,
+   "visitante": "Orlando Magic",
+   "av": "ORL",
+   "pv": 118,
+   "fecha": "2026-12-06",
+   "rl": "10-13",
+   "rv": "11-10"
+  },
+  {
+   "local": "New York Knicks",
+   "al": "NYK",
+   "pl": 112,
+   "visitante": "Washington Wizards",
+   "av": "WAS",
+   "pv": 115,
+   "fecha": "2026-12-06",
+   "rl": "12-11",
+   "rv": "8-15"
+  },
+  {
+   "local": "Minnesota Timberwolves",
+   "al": "MIN",
+   "pl": 105,
+   "visitante": "Los Angeles Clippers",
+   "av": "LAC",
+   "pv": 104,
+   "fecha": "2026-12-06",
+   "rl": "18-6",
+   "rv": "5-17"
+  },
+  {
+   "local": "Oklahoma City Thunder",
+   "al": "OKC",
+   "pl": 113,
+   "visitante": "Los Angeles Lakers",
+   "av": "LAL",
+   "pv": 117,
+   "fecha": "2026-12-06",
+   "rl": "11-12",
+   "rv": "18-5"
   }
  ]
 }
