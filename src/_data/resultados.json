@@ -66,6 +66,17 @@
    "fecha": "2026-12-06",
    "rl": "11-12",
    "rv": "18-5"
+  },
+  {
+   "local": "Denver Nuggets",
+   "al": "DEN",
+   "pl": 115,
+   "visitante": "Sacramento Kings",
+   "av": "SAC",
+   "pv": 102,
+   "fecha": "2026-12-06",
+   "rl": "12-9",
+   "rv": "2-20"
   }
  ]
 }
