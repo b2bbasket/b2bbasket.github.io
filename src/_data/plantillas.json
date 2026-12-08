@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-07T07:09:12.962Z",
+ "actualizado": "2026-12-08T07:06:09.537Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -2986,7 +2986,7 @@
    ],
    "lugar": "Orlando, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Udeh_Jr.",
-   "wikipedia_es": "",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Ernest_Udeh_Jr.",
    "wikidata": "Q116868834",
    "foto": null,
    "slug": "ernest-udeh-jr"
@@ -5958,11 +5958,11 @@
    "wikipedia_es": "https://es.wikipedia.org/wiki/Kevin_Durant",
    "wikidata": "Q29545",
    "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kevin_Durant_Feb_2014.jpg/500px-Kevin_Durant_Feb_2014.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Kevin_Durant_Feb_2014.jpg",
-    "autor": "Keith Allison",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kevin_Durant%2C_Paris_2024_%28cropped%29.jpg/500px-Kevin_Durant%2C_Paris_2024_%28cropped%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kevin_Durant,_Paris_2024_(cropped).jpg",
+    "autor": "Clément Bardot",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
    "slug": "kevin-durant"
   },
@@ -8254,7 +8254,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Riverton, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Richie_Saunders_(basketball)",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Richie_Saunders",
    "wikidata": "Q133278347",
@@ -14564,7 +14564,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Cleveland, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Jayden_Quaintance",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Jayden_Quaintance",
    "wikidata": "Q125365146",
