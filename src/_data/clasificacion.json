@@ -13,18 +13,18 @@
   },
   {
    "equipo": "Brooklyn Nets",
-   "v": 6,
+   "v": 7,
    "d": 15
   },
   {
    "equipo": "Charlotte Hornets",
    "v": 5,
-   "d": 15
+   "d": 16
   },
   {
    "equipo": "Chicago Bulls",
    "v": 8,
-   "d": 13
+   "d": 14
   },
   {
    "equipo": "Cleveland Cavaliers",
@@ -38,13 +38,13 @@
   },
   {
    "equipo": "Indiana Pacers",
-   "v": 8,
+   "v": 9,
    "d": 14
   },
   {
    "equipo": "Miami Heat",
    "v": 14,
-   "d": 7
+   "d": 8
   },
   {
    "equipo": "Milwaukee Bucks",
@@ -68,7 +68,7 @@
   },
   {
    "equipo": "Toronto Raptors",
-   "v": 8,
+   "v": 9,
    "d": 13
   },
   {
@@ -90,7 +90,7 @@
   },
   {
    "equipo": "Golden State Warriors",
-   "v": 11,
+   "v": 12,
    "d": 10
   },
   {
@@ -121,7 +121,7 @@
   {
    "equipo": "New Orleans Pelicans",
    "v": 7,
-   "d": 16
+   "d": 17
   },
   {
    "equipo": "Oklahoma City Thunder",
