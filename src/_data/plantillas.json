@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-08T07:06:09.537Z",
+ "actualizado": "2026-12-09T07:08:19.810Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -47,7 +47,7 @@
   "SAC": {
    "equipo": "Sacramento Kings",
    "entrenador": "Mike Woodson",
-   "revisada": "2026-12-05T04:29:15Z",
+   "revisada": "2026-12-08T22:44:42Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Sacramento_Kings_roster"
   },
   "ATL": {
@@ -107,7 +107,7 @@
   "MEM": {
    "equipo": "Memphis Grizzlies",
    "entrenador": "Tuomas Iisalo",
-   "revisada": "2026-11-28T17:12:38Z",
+   "revisada": "2026-12-09T02:17:21Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Memphis_Grizzlies_roster"
   },
   "LAC": {
@@ -179,7 +179,7 @@
   "WAS": {
    "equipo": "Washington Wizards",
    "entrenador": "Adam Caporn",
-   "revisada": "2026-12-01T02:00:42Z",
+   "revisada": "2026-12-08T22:50:59Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Washington_Wizards_roster"
   }
  },
@@ -1332,7 +1332,13 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Chaney_Johnson",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Chaney_Johnson",
    "wikidata": "Q136399673",
-   "foto": null,
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Chaney_Johnson_%28Mef5UidHsKU%29_%28cropped%29.png/500px-Chaney_Johnson_%28Mef5UidHsKU%29_%28cropped%29.png",
+    "origen": "https://commons.wikimedia.org/wiki/File:Chaney_Johnson_(Mef5UidHsKU)_(cropped).png",
+    "autor": "YESNetwork",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+   },
    "slug": "chaney-johnson"
   },
   {
@@ -5350,7 +5356,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Aurora, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Graham_Ike",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Graham_Ike",
    "wikidata": "Q106818239",
@@ -7166,7 +7172,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Glenview, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Nick_Martinelli_(basketball)",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Nick_Martinelli",
    "wikidata": "Q131863928",
@@ -8337,8 +8343,8 @@
    "equipo": "Memphis Grizzlies",
    "abr": "MEM",
    "dorsal": "2",
-   "pos": "GF",
-   "posicion": "Escolta o alero",
+   "pos": "G",
+   "posicion": "Base o escolta",
    "altura": 1.96,
    "peso": 88,
    "nacimiento": "1997-07-08",
@@ -10427,7 +10433,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "",
+   "lugar": "Murfreesboro, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Malik_Dia",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Malik_Dia",
    "wikidata": "Q133189498",
@@ -14174,38 +14180,6 @@
    "slug": "malik-monk"
   },
   {
-   "nombre": "Mason Plumlee",
-   "articulo": "Mason Plumlee",
-   "equipo": "Sacramento Kings",
-   "abr": "SAC",
-   "dorsal": "24",
-   "pos": "C",
-   "posicion": "Pívot",
-   "altura": 2.13,
-   "peso": 115,
-   "nacimiento": "1990-03-05",
-   "procedencia": "Duke",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Fort Wayne, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Mason_Plumlee",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Mason_Plumlee",
-   "wikidata": "Q6783608",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/MasonPlumlee.jpg/500px-MasonPlumlee.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:MasonPlumlee.jpg",
-    "autor": "All-Pro Reels",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
-   },
-   "slug": "mason-plumlee"
-  },
-  {
    "nombre": "Maxime Raynaud",
    "articulo": "Maxime Raynaud",
    "equipo": "Sacramento Kings",
@@ -16246,6 +16220,32 @@
    "slug": "jamir-watkins"
   },
   {
+   "nombre": "John Ukomadu",
+   "articulo": "John Ukomadu",
+   "equipo": "Washington Wizards",
+   "abr": "WAS",
+   "dorsal": "14",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
+   "altura": 2.01,
+   "peso": 88,
+   "nacimiento": "2001-10-30",
+   "procedencia": "Eastern Kentucky",
+   "lesionado": false,
+   "doble_via": true,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Southfield, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Ukomadu",
+   "wikipedia_es": "",
+   "wikidata": "Q134469180",
+   "foto": null,
+   "slug": "john-ukomadu"
+  },
+  {
    "nombre": "Justin Champagnie",
    "articulo": "Justin Champagnie",
    "equipo": "Washington Wizards",
@@ -16341,38 +16341,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
    "slug": "kyshawn-george"
-  },
-  {
-   "nombre": "Reece Beekman",
-   "articulo": "Reece Beekman",
-   "equipo": "Washington Wizards",
-   "abr": "WAS",
-   "dorsal": "26",
-   "pos": "G",
-   "posicion": "Base o escolta",
-   "altura": 1.85,
-   "peso": 86,
-   "nacimiento": "2001-10-08",
-   "procedencia": "Virginia",
-   "lesionado": false,
-   "doble_via": true,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Milwaukee, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Reece_Beekman",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Reece_Beekman",
-   "wikidata": "Q97585938",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Reece_Beekman.jpg/500px-Reece_Beekman.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Reece_Beekman.jpg",
-    "autor": "SneakinDeacon",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
-   },
-   "slug": "reece-beekman"
   },
   {
    "nombre": "Trae Young",
