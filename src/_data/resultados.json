@@ -1,49 +1,16 @@
 {
- "fecha": "Jornada NBA del 7 de diciembre de 2026",
+ "fecha": "Jornada NBA del 8 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Indiana Pacers",
-   "al": "IND",
-   "pl": 138,
-   "visitante": "Miami Heat",
-   "av": "MIA",
-   "pv": 110,
-   "fecha": "2026-12-07",
-   "rl": "9-14",
-   "rv": "14-8"
-  },
-  {
-   "local": "Toronto Raptors",
-   "al": "TOR",
-   "pl": 117,
-   "visitante": "Charlotte Hornets",
-   "av": "CHA",
+   "local": "Atlanta Hawks",
+   "al": "ATL",
+   "pl": 97,
+   "visitante": "Boston Celtics",
+   "av": "BOS",
    "pv": 111,
-   "fecha": "2026-12-07",
-   "rl": "9-13",
-   "rv": "5-16"
-  },
-  {
-   "local": "Chicago Bulls",
-   "al": "CHI",
-   "pl": 91,
-   "visitante": "Brooklyn Nets",
-   "av": "BKN",
-   "pv": 118,
-   "fecha": "2026-12-07",
-   "rl": "8-14",
-   "rv": "7-15"
-  },
-  {
-   "local": "New Orleans Pelicans",
-   "al": "NOP",
-   "pl": 119,
-   "visitante": "Golden State Warriors",
-   "av": "GSW",
-   "pv": 120,
-   "fecha": "2026-12-07",
-   "rl": "7-17",
-   "rv": "12-10"
+   "fecha": "2026-12-08",
+   "rl": "14-9",
+   "rv": "16-8"
   }
  ]
 }
