@@ -11,6 +11,17 @@
    "fecha": "2026-12-08",
    "rl": "14-9",
    "rv": "16-8"
+  },
+  {
+   "local": "Memphis Grizzlies",
+   "al": "MEM",
+   "pl": 91,
+   "visitante": "San Antonio Spurs",
+   "av": "SAS",
+   "pv": 109,
+   "fecha": "2026-12-08",
+   "rl": "16-9",
+   "rv": "20-5"
   }
  ]
 }
