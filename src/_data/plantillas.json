@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-09T07:08:19.810Z",
+ "actualizado": "2026-12-10T07:11:48.228Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -17,7 +17,7 @@
   "BOS": {
    "equipo": "Boston Celtics",
    "entrenador": "Joe Mazzulla",
-   "revisada": "2026-11-08T23:52:56Z",
+   "revisada": "2026-12-10T05:08:44Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Boston_Celtics_roster"
   },
   "SAS": {
@@ -83,7 +83,7 @@
   "LAL": {
    "equipo": "Los Angeles Lakers",
    "entrenador": "JJ Redick",
-   "revisada": "2026-11-13T12:18:30Z",
+   "revisada": "2026-12-09T22:56:06Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Lakers_roster"
   },
   "DAL": {
@@ -107,7 +107,7 @@
   "MEM": {
    "equipo": "Memphis Grizzlies",
    "entrenador": "Tuomas Iisalo",
-   "revisada": "2026-12-09T02:17:21Z",
+   "revisada": "2026-12-09T13:11:03Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Memphis_Grizzlies_roster"
   },
   "LAC": {
@@ -173,13 +173,13 @@
   "CLE": {
    "equipo": "Cleveland Cavaliers",
    "entrenador": "Kenny Atkinson",
-   "revisada": "2026-12-04T20:27:51Z",
+   "revisada": "2026-12-10T04:41:23Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Cleveland_Cavaliers_roster"
   },
   "WAS": {
    "equipo": "Washington Wizards",
    "entrenador": "Adam Caporn",
-   "revisada": "2026-12-08T22:50:59Z",
+   "revisada": "2026-12-09T16:19:26Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Washington_Wizards_roster"
   }
  },
@@ -815,7 +815,7 @@
    "procedencia": "Houston",
    "lesionado": false,
    "doble_via": false,
-   "g_league": true,
+   "g_league": false,
    "pais": "Estados Unidos",
    "paises": [
     "Estados Unidos"
@@ -1293,8 +1293,7 @@
    "g_league": false,
    "pais": "Israel",
    "paises": [
-    "Israel",
-    "Sudáfrica"
+    "Israel"
    ],
    "lugar": "Johannesburgo, Sudáfrica",
    "wikipedia": "https://en.wikipedia.org/wiki/Ben_Saraf",
@@ -1834,7 +1833,13 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Tyler_Bilodeau",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Tyler_Bilodeau",
    "wikidata": "Q133277046",
-   "foto": null,
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Tyler_Bilodeau_Attempts_to_Get_Past_the_Screen_%28cropped2%29.png",
+    "origen": "https://commons.wikimedia.org/wiki/File:Tyler_Bilodeau_Attempts_to_Get_Past_the_Screen_(cropped2).png",
+    "autor": "The Stratman",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
    "slug": "tyler-bilodeau"
   },
   {
@@ -2994,7 +2999,13 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Udeh_Jr.",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Ernest_Udeh_Jr.",
    "wikidata": "Q116868834",
-   "foto": null,
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ernest_Udeh_Jr.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ernest_Udeh_Jr.jpg",
+    "autor": "Kevindudes",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
    "slug": "ernest-udeh-jr"
   },
   {
@@ -3139,7 +3150,7 @@
    "procedencia": "",
    "lesionado": false,
    "doble_via": false,
-   "g_league": false,
+   "g_league": true,
    "pais": "Senegal",
    "paises": [
     "Senegal"
@@ -3259,7 +3270,7 @@
    "peso": 112,
    "nacimiento": "2001-08-28",
    "procedencia": "Baylor",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": true,
    "g_league": false,
    "pais": "Nicaragua",
@@ -8343,8 +8354,8 @@
    "equipo": "Memphis Grizzlies",
    "abr": "MEM",
    "dorsal": "2",
-   "pos": "G",
-   "posicion": "Base o escolta",
+   "pos": "GF",
+   "posicion": "Escolta o alero",
    "altura": 1.96,
    "peso": 88,
    "nacimiento": "1997-07-08",
@@ -8733,8 +8744,7 @@
    "g_league": false,
    "pais": "Serbia",
    "paises": [
-    "Serbia",
-    "Reino Unido"
+    "Serbia"
    ],
    "lugar": "Leicester, Reino Unido",
    "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Jovi%C4%87",
@@ -16035,7 +16045,7 @@
    "dorsal": "16",
    "pos": "F",
    "posicion": "Alero o ala-pívot",
-   "altura": 2.01,
+   "altura": 2.03,
    "peso": 104,
    "nacimiento": "1992-10-17",
    "procedencia": "Virginia",
