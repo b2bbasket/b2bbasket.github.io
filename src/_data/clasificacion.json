@@ -13,84 +13,84 @@
   },
   {
    "equipo": "Brooklyn Nets",
-   "v": 7,
+   "v": 8,
    "d": 15
   },
   {
    "equipo": "Charlotte Hornets",
    "v": 5,
-   "d": 16
+   "d": 17
   },
   {
    "equipo": "Chicago Bulls",
-   "v": 8,
+   "v": 9,
    "d": 14
   },
   {
    "equipo": "Cleveland Cavaliers",
    "v": 10,
-   "d": 13
+   "d": 14
   },
   {
    "equipo": "Detroit Pistons",
-   "v": 14,
+   "v": 15,
    "d": 8
   },
   {
    "equipo": "Indiana Pacers",
    "v": 9,
-   "d": 14
+   "d": 15
   },
   {
    "equipo": "Miami Heat",
-   "v": 14,
+   "v": 15,
    "d": 8
   },
   {
    "equipo": "Milwaukee Bucks",
    "v": 5,
-   "d": 19
+   "d": 20
   },
   {
    "equipo": "New York Knicks",
-   "v": 12,
+   "v": 13,
    "d": 11
   },
   {
    "equipo": "Orlando Magic",
    "v": 11,
-   "d": 10
+   "d": 11
   },
   {
    "equipo": "Philadelphia 76ers",
    "v": 18,
-   "d": 6
+   "d": 7
   },
   {
    "equipo": "Toronto Raptors",
-   "v": 9,
+   "v": 10,
    "d": 13
   },
   {
    "equipo": "Washington Wizards",
-   "v": 8,
+   "v": 9,
    "d": 15
   }
  ],
  "oeste": [
   {
    "equipo": "Dallas Mavericks",
-   "v": 12,
+   "v": 13,
    "d": 10
   },
   {
    "equipo": "Denver Nuggets",
    "v": 12,
-   "d": 9
+   "d": 10
   },
   {
    "equipo": "Golden State Warriors",
-   "v": 12,
+   "v": 13,
    "d": 10
   },
   {
@@ -106,7 +106,7 @@
   {
    "equipo": "Los Angeles Lakers",
    "v": 18,
-   "d": 5
+   "d": 6
   },
   {
    "equipo": "Memphis Grizzlies",
@@ -116,31 +116,31 @@
   {
    "equipo": "Minnesota Timberwolves",
    "v": 18,
-   "d": 6
+   "d": 7
   },
   {
    "equipo": "New Orleans Pelicans",
    "v": 7,
-   "d": 17
+   "d": 18
   },
   {
    "equipo": "Oklahoma City Thunder",
-   "v": 11,
+   "v": 12,
    "d": 12
   },
   {
    "equipo": "Phoenix Suns",
    "v": 10,
-   "d": 12
+   "d": 13
   },
   {
    "equipo": "Portland Trail Blazers",
    "v": 15,
-   "d": 8
+   "d": 9
   },
   {
    "equipo": "Sacramento Kings",
-   "v": 2,
+   "v": 3,
    "d": 20
   },
   {
@@ -150,7 +150,7 @@
   },
   {
    "equipo": "Utah Jazz",
-   "v": 6,
+   "v": 7,
    "d": 18
   }
  ]
