@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-10T07:11:48.228Z",
+ "actualizado": "2026-12-11T07:06:37.343Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -53,7 +53,7 @@
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-12-06T08:39:28Z",
+   "revisada": "2026-12-10T15:30:18Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
@@ -107,7 +107,7 @@
   "MEM": {
    "equipo": "Memphis Grizzlies",
    "entrenador": "Tuomas Iisalo",
-   "revisada": "2026-12-09T13:11:03Z",
+   "revisada": "2026-12-10T15:19:34Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Memphis_Grizzlies_roster"
   },
   "LAC": {
@@ -173,7 +173,7 @@
   "CLE": {
    "equipo": "Cleveland Cavaliers",
    "entrenador": "Kenny Atkinson",
-   "revisada": "2026-12-10T04:41:23Z",
+   "revisada": "2026-12-11T01:57:02Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Cleveland_Cavaliers_roster"
   },
   "WAS": {
@@ -655,7 +655,7 @@
    "pos": "C",
    "posicion": "Pívot",
    "altura": 2.11,
-   "peso": 102,
+   "peso": 100,
    "nacimiento": "2003-03-30",
    "procedencia": "George Washington",
    "lesionado": false,
@@ -3020,7 +3020,7 @@
    "peso": 104,
    "nacimiento": "2001-06-18",
    "procedencia": "USC",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -8111,7 +8111,7 @@
    "procedencia": "",
    "lesionado": false,
    "doble_via": false,
-   "g_league": false,
+   "g_league": true,
    "pais": "México",
    "paises": [
     "México"
@@ -8154,38 +8154,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
    },
    "slug": "kris-murray"
-  },
-  {
-   "nombre": "Lawson Lovering",
-   "articulo": "Lawson Lovering",
-   "equipo": "Memphis Grizzlies",
-   "abr": "MEM",
-   "dorsal": "34",
-   "pos": "C",
-   "posicion": "Pívot",
-   "altura": 2.13,
-   "peso": 107,
-   "nacimiento": "2003-05-29",
-   "procedencia": "Utah",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Cheyenne, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Lawson_Lovering",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Lawson_Lovering",
-   "wikidata": "Q136341108",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Lawson_Lovering.jpg/500px-Lawson_Lovering.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Lawson_Lovering.jpg",
-    "autor": "Governor Eric Holcomb",
-    "licencia": "Public domain",
-    "licencia_url": ""
-   },
-   "slug": "lawson-lovering"
   },
   {
    "nombre": "Olivier-Maxence Prosper",
@@ -8296,7 +8264,7 @@
    "peso": 77,
    "nacimiento": "2000-11-10",
    "procedencia": "Vanderbilt",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
