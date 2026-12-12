@@ -1,148 +1,15 @@
 {
- "fecha": "Jornada NBA del 10 de diciembre de 2026",
+ "fecha": "Jornada NBA del 11 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Charlotte Hornets",
-   "al": "CHA",
-   "pl": 103,
-   "visitante": "New York Knicks",
-   "av": "NYK",
-   "pv": 114,
-   "fecha": "2026-12-10",
-   "rl": "5-17",
-   "rv": "13-11"
-  },
-  {
-   "local": "Orlando Magic",
-   "al": "ORL",
-   "pl": 101,
-   "visitante": "Chicago Bulls",
-   "av": "CHI",
-   "pv": 106,
-   "fecha": "2026-12-10",
-   "rl": "11-11",
-   "rv": "9-14"
-  },
-  {
-   "local": "Washington Wizards",
-   "al": "WAS",
-   "pl": 106,
-   "visitante": "Indiana Pacers",
-   "av": "IND",
-   "pv": 105,
-   "fecha": "2026-12-10",
-   "rl": "9-15",
-   "rv": "9-15"
-  },
-  {
-   "local": "Brooklyn Nets",
-   "al": "BKN",
-   "pl": 121,
-   "visitante": "New Orleans Pelicans",
-   "av": "NOP",
-   "pv": 116,
-   "fecha": "2026-12-10",
-   "rl": "8-15",
-   "rv": "7-18"
-  },
-  {
-   "local": "Miami Heat",
-   "al": "MIA",
-   "pl": 139,
-   "visitante": "Cleveland Cavaliers",
-   "av": "CLE",
-   "pv": 89,
-   "fecha": "2026-12-10",
-   "rl": "15-8",
-   "rv": "10-14"
-  },
-  {
-   "local": "Milwaukee Bucks",
-   "al": "MIL",
-   "pl": 119,
-   "visitante": "Toronto Raptors",
-   "av": "TOR",
-   "pv": 130,
-   "fecha": "2026-12-10",
-   "rl": "5-20",
-   "rv": "10-13"
-  },
-  {
-   "local": "Phoenix Suns",
-   "al": "PHX",
-   "pl": 104,
-   "visitante": "Oklahoma City Thunder",
-   "av": "OKC",
-   "pv": 123,
-   "fecha": "2026-12-10",
-   "rl": "10-13",
-   "rv": "12-12"
-  },
-  {
-   "local": "Golden State Warriors",
-   "al": "GSW",
-   "pl": 142,
-   "visitante": "Denver Nuggets",
-   "av": "DEN",
-   "pv": 117,
-   "fecha": "2026-12-10",
-   "rl": "13-10",
-   "rv": "12-10"
-  },
-  {
-   "local": "Los Angeles Lakers",
-   "al": "LAL",
-   "pl": 119,
-   "visitante": "Utah Jazz",
-   "av": "UTA",
-   "pv": 120,
-   "fecha": "2026-12-10",
-   "rl": "18-6",
-   "rv": "7-18"
-  },
-  {
-   "local": "Sacramento Kings",
-   "al": "SAC",
-   "pl": 109,
-   "visitante": "Minnesota Timberwolves",
-   "av": "MIN",
-   "pv": 106,
-   "fecha": "2026-12-10",
-   "rl": "3-20",
-   "rv": "18-7"
-  },
-  {
-   "local": "Los Angeles Clippers",
-   "al": "LAC",
-   "pl": 113,
-   "visitante": "Houston Rockets",
-   "av": "HOU",
-   "pv": 127,
-   "fecha": "2026-12-10",
-   "rl": "5-18",
-   "rv": "19-5"
-  },
-  {
-   "local": "Philadelphia 76ers",
-   "al": "PHI",
-   "pl": 93,
-   "visitante": "Detroit Pistons",
-   "av": "DET",
-   "pv": 110,
-   "fecha": "2026-12-10",
-   "rl": "18-7",
-   "rv": "15-8"
-  },
-  {
-   "local": "Dallas Mavericks",
-   "al": "DAL",
-   "pl": 129,
-   "visitante": "Portland Trail Blazers",
-   "av": "POR",
-   "pv": 95,
-   "fecha": "2026-12-10",
-   "rl": "13-10",
-   "rv": "15-9"
+   "local": "Boston Celtics",
+   "al": "BOS",
+   "pl": 94,
+   "visitante": "San Antonio Spurs",
+   "av": "SAS",
+   "pv": 84,
+   "fecha": "2026-12-11",
+   "final_copa": true
   }
  ]
 }
