@@ -1,17 +1,17 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-11T07:06:37.343Z",
+ "actualizado": "2026-12-12T07:00:59.134Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
    "entrenador": "Micah Nori",
-   "revisada": "2026-12-06T08:58:53Z",
+   "revisada": "2026-12-11T14:47:45Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Portland_Trail_Blazers_roster"
   },
   "TOR": {
    "equipo": "Toronto Raptors",
    "entrenador": "Darko Rajaković",
-   "revisada": "2026-11-23T19:46:18Z",
+   "revisada": "2026-12-11T14:45:22Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Toronto_Raptors_roster"
   },
   "BOS": {
@@ -23,7 +23,7 @@
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-11-28T16:09:49Z",
+   "revisada": "2026-12-11T14:46:11Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
@@ -41,7 +41,7 @@
   "CHA": {
    "equipo": "Charlotte Hornets",
    "entrenador": "Charles Lee",
-   "revisada": "2026-12-04T20:29:57Z",
+   "revisada": "2026-12-11T15:22:12Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Charlotte_Hornets_roster"
   },
   "SAC": {
@@ -65,7 +65,7 @@
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-12-06T09:01:38Z",
+   "revisada": "2026-12-11T14:41:00Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
@@ -89,7 +89,7 @@
   "DAL": {
    "equipo": "Dallas Mavericks",
    "entrenador": "Dusty May",
-   "revisada": "2026-12-06T08:41:44Z",
+   "revisada": "2026-12-11T14:42:58Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Dallas_Mavericks_roster"
   },
   "ORL": {
@@ -107,7 +107,7 @@
   "MEM": {
    "equipo": "Memphis Grizzlies",
    "entrenador": "Tuomas Iisalo",
-   "revisada": "2026-12-10T15:19:34Z",
+   "revisada": "2026-12-11T14:39:18Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Memphis_Grizzlies_roster"
   },
   "LAC": {
@@ -155,13 +155,13 @@
   "BKN": {
    "equipo": "Brooklyn Nets",
    "entrenador": "Jordi Fernández",
-   "revisada": "2026-11-29T15:08:38Z",
+   "revisada": "2026-12-11T22:45:47Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Brooklyn_Nets_roster"
   },
   "CHI": {
    "equipo": "Chicago Bulls",
    "entrenador": "Tiago Splitter",
-   "revisada": "2026-12-01T00:59:28Z",
+   "revisada": "2026-12-11T14:37:17Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Chicago_Bulls_roster"
   },
   "IND": {
@@ -173,7 +173,7 @@
   "CLE": {
    "equipo": "Cleveland Cavaliers",
    "entrenador": "Kenny Atkinson",
-   "revisada": "2026-12-11T01:57:02Z",
+   "revisada": "2026-12-11T14:37:57Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Cleveland_Cavaliers_roster"
   },
   "WAS": {
@@ -1502,6 +1502,38 @@
    "slug": "grant-nelson"
   },
   {
+   "nombre": "Jordan Poole",
+   "articulo": "Jordan Poole",
+   "equipo": "Brooklyn Nets",
+   "abr": "BKN",
+   "dorsal": "12",
+   "pos": "G",
+   "posicion": "Base o escolta",
+   "altura": 1.93,
+   "peso": 91,
+   "nacimiento": "1999-06-19",
+   "procedencia": "Michigan",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Milwaukee, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jordan_Poole",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Jordan_Poole",
+   "wikidata": "Q50820763",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/20180206_UM-NW_Jordan_Poole_7DM26858.jpg/500px-20180206_UM-NW_Jordan_Poole_7DM26858.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:20180206_UM-NW_Jordan_Poole_7DM26858.jpg",
+    "autor": "TonyTheTiger",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "slug": "jordan-poole-bkn"
+  },
+  {
    "nombre": "Josh Minott",
    "articulo": "Josh Minott",
    "equipo": "Brooklyn Nets",
@@ -1625,38 +1657,6 @@
    "slug": "keon-ellis"
   },
   {
-   "nombre": "Michael Porter Jr.",
-   "articulo": "Michael Porter Jr.",
-   "equipo": "Brooklyn Nets",
-   "abr": "BKN",
-   "dorsal": "17",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
-   "altura": 2.08,
-   "peso": 105,
-   "nacimiento": "1998-06-29",
-   "procedencia": "Missouri",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Columbia, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Porter_Jr.",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Michael_Porter_Jr.",
-   "wikidata": "Q28810445",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20170329_MCDAAG_Michael_Porter_Jr._MVP_%283%29.jpg/500px-20170329_MCDAAG_Michael_Porter_Jr._MVP_%283%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Michael_Porter_Jr._MVP_(3).jpg",
-    "autor": "TonyTheTiger",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
-   },
-   "slug": "michael-porter-jr"
-  },
-  {
    "nombre": "Mikel Brown Jr.",
    "articulo": "Mikel Brown Jr.",
    "equipo": "Brooklyn Nets",
@@ -1694,7 +1694,7 @@
    "peso": 116,
    "nacimiento": "1997-04-26",
    "procedencia": "Michigan",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Alemania",
@@ -1779,17 +1779,17 @@
    "slug": "nolan-traore"
   },
   {
-   "nombre": "Terance Mann",
-   "articulo": "Terance Mann",
+   "nombre": "Trey Murphy III",
+   "articulo": "Trey Murphy III",
    "equipo": "Brooklyn Nets",
    "abr": "BKN",
-   "dorsal": "14",
-   "pos": "GF",
-   "posicion": "Escolta o alero",
-   "altura": 1.96,
+   "dorsal": "7",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
+   "altura": 2.06,
    "peso": 100,
-   "nacimiento": "1996-10-18",
-   "procedencia": "Florida State",
+   "nacimiento": "2000-06-18",
+   "procedencia": "Virginia",
    "lesionado": false,
    "doble_via": false,
    "g_league": false,
@@ -1797,18 +1797,12 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "Brooklyn, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Terance_Mann",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Terance_Mann",
-   "wikidata": "Q62764548",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Terance_Mann.jpg/500px-Terance_Mann.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Terance_Mann.jpg",
-    "autor": "Rikster2",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
-   },
-   "slug": "terance-mann"
+   "lugar": "Durham, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Trey_Murphy_III",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Trey_Murphy_III",
+   "wikidata": "Q100889412",
+   "foto": null,
+   "slug": "trey-murphy-iii-bkn"
   },
   {
    "nombre": "Tyler Bilodeau",
@@ -1951,7 +1945,7 @@
    "peso": 79,
    "nacimiento": "1993-09-15",
    "procedencia": "",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Alemania",
@@ -2133,7 +2127,7 @@
    "procedencia": "UConn",
    "lesionado": false,
    "doble_via": false,
-   "g_league": false,
+   "g_league": true,
    "pais": "Estados Unidos",
    "paises": [
     "Estados Unidos"
@@ -2763,7 +2757,7 @@
    "peso": 98,
    "nacimiento": "1993-05-25",
    "procedencia": "UCLA",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Jamaica",
@@ -3270,7 +3264,7 @@
    "peso": 112,
    "nacimiento": "2001-08-28",
    "procedencia": "Baylor",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": true,
    "g_league": false,
    "pais": "Nicaragua",
@@ -3456,7 +3450,7 @@
    "peso": 93,
    "nacimiento": "1995-09-28",
    "procedencia": "Nevada",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -3643,7 +3637,7 @@
    "peso": 88,
    "nacimiento": "2000-09-21",
    "procedencia": "Houston",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -8328,7 +8322,7 @@
    "peso": 88,
    "nacimiento": "1997-07-08",
    "procedencia": "Virginia",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14599,7 +14593,7 @@
    "peso": 100,
    "nacimiento": "1999-10-11",
    "procedencia": "Kentucky",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15258,7 +15252,7 @@
    "peso": 97,
    "nacimiento": "2000-06-14",
    "procedencia": "Duke",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
@@ -15322,7 +15316,7 @@
    "peso": 111,
    "nacimiento": "2000-02-22",
    "procedencia": "Indiana",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15824,7 +15818,7 @@
    "peso": 109,
    "nacimiento": "1997-05-22",
    "procedencia": "Arizona",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Finlandia",
