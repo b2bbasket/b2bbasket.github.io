@@ -1,5 +1,5 @@
 {
- "actualizado": "13 de diciembre de 2026 (automático)",
+ "actualizado": "14 de diciembre de 2026 (automático)",
  "este": [
   {
    "equipo": "Atlanta Hawks",
@@ -8,13 +8,13 @@
   },
   {
    "equipo": "Boston Celtics",
-   "v": 16,
+   "v": 17,
    "d": 8
   },
   {
    "equipo": "Brooklyn Nets",
    "v": 8,
-   "d": 15
+   "d": 16
   },
   {
    "equipo": "Charlotte Hornets",
@@ -69,7 +69,7 @@
   {
    "equipo": "Toronto Raptors",
    "v": 10,
-   "d": 13
+   "d": 14
   },
   {
    "equipo": "Washington Wizards",
@@ -125,7 +125,7 @@
   },
   {
    "equipo": "Oklahoma City Thunder",
-   "v": 12,
+   "v": 13,
    "d": 12
   },
   {
