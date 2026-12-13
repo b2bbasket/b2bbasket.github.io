@@ -11,6 +11,28 @@
    "fecha": "2026-12-12",
    "rl": "17-9",
    "rv": "5-21"
+  },
+  {
+   "local": "Washington Wizards",
+   "al": "WAS",
+   "pl": 90,
+   "visitante": "Charlotte Hornets",
+   "av": "CHA",
+   "pv": 96,
+   "fecha": "2026-12-12",
+   "rl": "9-16",
+   "rv": "6-17"
+  },
+  {
+   "local": "Philadelphia 76ers",
+   "al": "PHI",
+   "pl": 100,
+   "visitante": "Orlando Magic",
+   "av": "ORL",
+   "pv": 118,
+   "fecha": "2026-12-12",
+   "rl": "18-8",
+   "rv": "12-11"
   }
  ]
 }

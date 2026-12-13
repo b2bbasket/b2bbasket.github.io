@@ -18,7 +18,7 @@
   },
   {
    "equipo": "Charlotte Hornets",
-   "v": 5,
+   "v": 6,
    "d": 17
   },
   {
@@ -58,13 +58,13 @@
   },
   {
    "equipo": "Orlando Magic",
-   "v": 11,
+   "v": 12,
    "d": 11
   },
   {
    "equipo": "Philadelphia 76ers",
    "v": 18,
-   "d": 7
+   "d": 8
   },
   {
    "equipo": "Toronto Raptors",
@@ -74,7 +74,7 @@
   {
    "equipo": "Washington Wizards",
    "v": 9,
-   "d": 15
+   "d": 16
   }
  ],
  "oeste": [
