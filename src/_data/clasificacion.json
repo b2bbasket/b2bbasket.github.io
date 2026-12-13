@@ -3,7 +3,7 @@
  "este": [
   {
    "equipo": "Atlanta Hawks",
-   "v": 14,
+   "v": 15,
    "d": 9
   },
   {
@@ -29,7 +29,7 @@
   {
    "equipo": "Cleveland Cavaliers",
    "v": 10,
-   "d": 14
+   "d": 15
   },
   {
    "equipo": "Detroit Pistons",
@@ -43,7 +43,7 @@
   },
   {
    "equipo": "Miami Heat",
-   "v": 15,
+   "v": 16,
    "d": 8
   },
   {
@@ -54,7 +54,7 @@
   {
    "equipo": "New York Knicks",
    "v": 13,
-   "d": 11
+   "d": 12
   },
   {
    "equipo": "Orlando Magic",
@@ -85,12 +85,12 @@
   },
   {
    "equipo": "Denver Nuggets",
-   "v": 12,
+   "v": 13,
    "d": 10
   },
   {
    "equipo": "Golden State Warriors",
-   "v": 13,
+   "v": 14,
    "d": 10
   },
   {
@@ -115,7 +115,7 @@
   },
   {
    "equipo": "Minnesota Timberwolves",
-   "v": 18,
+   "v": 19,
    "d": 7
   },
   {
@@ -131,12 +131,12 @@
   {
    "equipo": "Phoenix Suns",
    "v": 10,
-   "d": 13
+   "d": 14
   },
   {
    "equipo": "Portland Trail Blazers",
    "v": 15,
-   "d": 9
+   "d": 10
   },
   {
    "equipo": "Sacramento Kings",
@@ -151,7 +151,7 @@
   {
    "equipo": "Utah Jazz",
    "v": 7,
-   "d": 18
+   "d": 19
   }
  ]
 }
