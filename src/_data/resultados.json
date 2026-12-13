@@ -1,15 +1,16 @@
 {
- "fecha": "Jornada NBA del 11 de diciembre de 2026",
+ "fecha": "Jornada NBA del 12 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Boston Celtics",
-   "al": "BOS",
-   "pl": 94,
-   "visitante": "San Antonio Spurs",
-   "av": "SAS",
-   "pv": 84,
-   "fecha": "2026-12-11",
-   "final_copa": true
+   "local": "Memphis Grizzlies",
+   "al": "MEM",
+   "pl": 136,
+   "visitante": "Milwaukee Bucks",
+   "av": "MIL",
+   "pv": 103,
+   "fecha": "2026-12-12",
+   "rl": "17-9",
+   "rv": "5-21"
   }
  ]
 }
