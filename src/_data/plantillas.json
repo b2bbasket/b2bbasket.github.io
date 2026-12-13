@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-12T07:00:59.134Z",
+ "actualizado": "2026-12-13T07:06:27.248Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -23,7 +23,7 @@
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-12-11T14:46:11Z",
+   "revisada": "2026-12-12T07:58:47Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
@@ -59,7 +59,7 @@
   "NOP": {
    "equipo": "New Orleans Pelicans",
    "entrenador": "Jamahl Mosley",
-   "revisada": "2026-12-03T21:12:59Z",
+   "revisada": "2026-12-12T21:06:19Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_Orleans_Pelicans_roster"
   },
   "UTA": {
@@ -71,7 +71,7 @@
   "NYK": {
    "equipo": "New York Knicks",
    "entrenador": "Mike Brown",
-   "revisada": "2026-12-01T00:11:16Z",
+   "revisada": "2026-12-12T07:56:52Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_York_Knicks_roster"
   },
   "GSW": {
@@ -107,13 +107,13 @@
   "MEM": {
    "equipo": "Memphis Grizzlies",
    "entrenador": "Tuomas Iisalo",
-   "revisada": "2026-12-11T14:39:18Z",
+   "revisada": "2026-12-12T07:52:37Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Memphis_Grizzlies_roster"
   },
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-12-06T08:48:49Z",
+   "revisada": "2026-12-12T15:24:28Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
@@ -149,7 +149,7 @@
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-05T04:20:25Z",
+   "revisada": "2026-12-12T07:53:58Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
@@ -1531,7 +1531,7 @@
     "licencia": "CC BY-SA 4.0",
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
-   "slug": "jordan-poole-bkn"
+   "slug": "jordan-poole"
   },
   {
    "nombre": "Josh Minott",
@@ -1802,7 +1802,7 @@
    "wikipedia_es": "https://es.wikipedia.org/wiki/Trey_Murphy_III",
    "wikidata": "Q100889412",
    "foto": null,
-   "slug": "trey-murphy-iii-bkn"
+   "slug": "trey-murphy-iii"
   },
   {
    "nombre": "Tyler Bilodeau",
@@ -6704,7 +6704,7 @@
    "procedencia": "Cincinnati",
    "lesionado": false,
    "doble_via": false,
-   "g_league": false,
+   "g_league": true,
    "pais": "España",
    "paises": [
     "España"
@@ -8071,7 +8071,7 @@
    "peso": 97,
    "nacimiento": "1994-03-12",
    "procedencia": "Syracuse",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -8623,8 +8623,8 @@
    "wikipedia_es": "https://es.wikipedia.org/wiki/Klay_Thompson",
    "wikidata": "Q29342",
    "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Klay_Thompson_%28cropped%29.jpg/500px-Klay_Thompson_%28cropped%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Klay_Thompson_(cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Klay_Thompson_%28cropped2%29.jpg/500px-Klay_Thompson_%28cropped2%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Klay_Thompson_(cropped2).jpg",
     "autor": "Keith Allison from Hanover, MD, USA",
     "licencia": "CC BY-SA 2.0",
     "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
@@ -9254,7 +9254,7 @@
    "peso": 100,
    "nacimiento": "1995-07-24",
    "procedencia": "Utah",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -10050,7 +10050,7 @@
    "peso": 101,
    "nacimiento": "2002-06-19",
    "procedencia": "Arizona",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
@@ -10290,38 +10290,6 @@
    "slug": "jeremiah-fears"
   },
   {
-   "nombre": "Jordan Poole",
-   "articulo": "Jordan Poole",
-   "equipo": "New Orleans Pelicans",
-   "abr": "NOP",
-   "dorsal": "3",
-   "pos": "G",
-   "posicion": "Base o escolta",
-   "altura": 1.93,
-   "peso": 91,
-   "nacimiento": "1999-06-19",
-   "procedencia": "Michigan",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Milwaukee, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Jordan_Poole",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Jordan_Poole",
-   "wikidata": "Q50820763",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/20180206_UM-NW_Jordan_Poole_7DM26858.jpg/500px-20180206_UM-NW_Jordan_Poole_7DM26858.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:20180206_UM-NW_Jordan_Poole_7DM26858.jpg",
-    "autor": "TonyTheTiger",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
-   },
-   "slug": "jordan-poole"
-  },
-  {
    "nombre": "Julian Reese",
    "articulo": "Julian Reese",
    "equipo": "New Orleans Pelicans",
@@ -10365,7 +10333,7 @@
    "peso": 116,
    "nacimiento": "2001-03-30",
    "procedencia": "",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Croacia",
@@ -10413,6 +10381,38 @@
    "slug": "malik-dia"
   },
   {
+   "nombre": "Michael Porter Jr.",
+   "articulo": "Michael Porter Jr.",
+   "equipo": "New Orleans Pelicans",
+   "abr": "NOP",
+   "dorsal": "5",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
+   "altura": 2.08,
+   "peso": 105,
+   "nacimiento": "1998-06-29",
+   "procedencia": "Missouri",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Columbia, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Porter_Jr.",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Michael_Porter_Jr.",
+   "wikidata": "Q28810445",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20170329_MCDAAG_Michael_Porter_Jr._MVP_%283%29.jpg/500px-20170329_MCDAAG_Michael_Porter_Jr._MVP_%283%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Michael_Porter_Jr._MVP_(3).jpg",
+    "autor": "TonyTheTiger",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "slug": "michael-porter-jr"
+  },
+  {
    "nombre": "Saddiq Bey",
    "articulo": "Saddiq Bey",
    "equipo": "New Orleans Pelicans",
@@ -10445,6 +10445,38 @@
    "slug": "saddiq-bey"
   },
   {
+   "nombre": "Terance Mann",
+   "articulo": "Terance Mann",
+   "equipo": "New Orleans Pelicans",
+   "abr": "NOP",
+   "dorsal": "3",
+   "pos": "GF",
+   "posicion": "Escolta o alero",
+   "altura": 1.96,
+   "peso": 100,
+   "nacimiento": "1996-10-18",
+   "procedencia": "Florida State",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Brooklyn, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Terance_Mann",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Terance_Mann",
+   "wikidata": "Q62764548",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Terance_Mann.jpg/500px-Terance_Mann.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Terance_Mann.jpg",
+    "autor": "Rikster2",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "slug": "terance-mann"
+  },
+  {
    "nombre": "Trendon Watford",
    "articulo": "Trendon Watford",
    "equipo": "New Orleans Pelicans",
@@ -10475,32 +10507,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
    },
    "slug": "trendon-watford"
-  },
-  {
-   "nombre": "Trey Murphy III",
-   "articulo": "Trey Murphy III",
-   "equipo": "New Orleans Pelicans",
-   "abr": "NOP",
-   "dorsal": "25",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
-   "altura": 2.06,
-   "peso": 100,
-   "nacimiento": "2000-06-18",
-   "procedencia": "Virginia",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Durham, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Trey_Murphy_III",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Trey_Murphy_III",
-   "wikidata": "Q100889412",
-   "foto": null,
-   "slug": "trey-murphy-iii"
   },
   {
    "nombre": "Yves Missi",
@@ -10738,7 +10744,7 @@
    "peso": 88,
    "nacimiento": "1992-06-07",
    "procedencia": "Missouri",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Filipinas",
@@ -10933,7 +10939,7 @@
    "peso": 88,
    "nacimiento": "2000-09-08",
    "procedencia": "West Virginia",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14349,7 +14355,7 @@
    "peso": 84,
    "nacimiento": "1997-12-20",
    "procedencia": "Kentucky",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14625,7 +14631,7 @@
    "peso": 113,
    "nacimiento": "1995-07-15",
    "procedencia": "Vanderbilt",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
