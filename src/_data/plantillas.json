@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-13T07:06:27.248Z",
+ "actualizado": "2026-12-14T07:10:09.700Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -11,25 +11,25 @@
   "TOR": {
    "equipo": "Toronto Raptors",
    "entrenador": "Darko Rajaković",
-   "revisada": "2026-12-11T14:45:22Z",
+   "revisada": "2026-12-13T22:18:33Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Toronto_Raptors_roster"
   },
   "BOS": {
    "equipo": "Boston Celtics",
    "entrenador": "Joe Mazzulla",
-   "revisada": "2026-12-10T05:08:44Z",
+   "revisada": "2026-12-13T22:05:23Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Boston_Celtics_roster"
   },
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-12-12T07:58:47Z",
+   "revisada": "2026-12-13T22:17:54Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
    "equipo": "Minnesota Timberwolves",
    "entrenador": "Chris Finch",
-   "revisada": "2026-12-06T08:52:15Z",
+   "revisada": "2026-12-13T22:12:38Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Minnesota_Timberwolves_roster"
   },
   "HOU": {
@@ -47,7 +47,7 @@
   "SAC": {
    "equipo": "Sacramento Kings",
    "entrenador": "Mike Woodson",
-   "revisada": "2026-12-08T22:44:42Z",
+   "revisada": "2026-12-13T22:17:17Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Sacramento_Kings_roster"
   },
   "ATL": {
@@ -59,13 +59,13 @@
   "NOP": {
    "equipo": "New Orleans Pelicans",
    "entrenador": "Jamahl Mosley",
-   "revisada": "2026-12-12T21:06:19Z",
+   "revisada": "2026-12-14T06:43:51Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_Orleans_Pelicans_roster"
   },
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-12-11T14:41:00Z",
+   "revisada": "2026-12-13T22:19:26Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
@@ -77,7 +77,7 @@
   "GSW": {
    "equipo": "Golden State Warriors",
    "entrenador": "Steve Kerr",
-   "revisada": "2026-12-06T08:44:54Z",
+   "revisada": "2026-12-13T22:10:00Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Golden_State_Warriors_roster"
   },
   "LAL": {
@@ -95,7 +95,7 @@
   "ORL": {
    "equipo": "Orlando Magic",
    "entrenador": "Sean Sweeney",
-   "revisada": "2026-12-02T02:06:12Z",
+   "revisada": "2026-12-13T22:15:01Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Orlando_Magic_roster"
   },
   "MIA": {
@@ -119,7 +119,7 @@
   "DET": {
    "equipo": "Detroit Pistons",
    "entrenador": "J. B. Bickerstaff",
-   "revisada": "2026-12-06T10:52:59Z",
+   "revisada": "2026-12-13T22:09:09Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Detroit_Pistons_roster"
   },
   "PHI": {
@@ -131,7 +131,7 @@
   "PHX": {
    "equipo": "Phoenix Suns",
    "entrenador": "Jordan Ott",
-   "revisada": "2026-12-03T21:14:18Z",
+   "revisada": "2026-12-13T22:15:57Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Phoenix_Suns_roster"
   },
   "DEN": {
@@ -143,7 +143,7 @@
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-12-06T08:54:09Z",
+   "revisada": "2026-12-13T22:13:49Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
@@ -155,19 +155,19 @@
   "BKN": {
    "equipo": "Brooklyn Nets",
    "entrenador": "Jordi Fernández",
-   "revisada": "2026-12-11T22:45:47Z",
+   "revisada": "2026-12-13T22:06:31Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Brooklyn_Nets_roster"
   },
   "CHI": {
    "equipo": "Chicago Bulls",
    "entrenador": "Tiago Splitter",
-   "revisada": "2026-12-11T14:37:17Z",
+   "revisada": "2026-12-14T06:32:12Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Chicago_Bulls_roster"
   },
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-12-06T08:47:17Z",
+   "revisada": "2026-12-13T22:11:00Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
@@ -1128,7 +1128,7 @@
    "peso": 122,
    "nacimiento": "1999-07-13",
    "procedencia": "Utah State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Portugal",
@@ -1160,7 +1160,7 @@
    "peso": 104,
    "nacimiento": "1990-05-02",
    "procedencia": "Fresno State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -1192,7 +1192,7 @@
    "peso": 96,
    "nacimiento": "1998-01-28",
    "procedencia": "Oregon",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -1481,7 +1481,7 @@
    "peso": 109,
    "nacimiento": "2002-03-18",
    "procedencia": "Alabama",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": true,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -2468,6 +2468,32 @@
    "slug": "dailyn-swain"
   },
   {
+   "nombre": "Drew Peterson",
+   "articulo": "Drew Peterson (basketball)",
+   "equipo": "Chicago Bulls",
+   "abr": "CHI",
+   "dorsal": "21",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
+   "altura": 2.03,
+   "peso": 93,
+   "nacimiento": "1999-11-09",
+   "procedencia": "USC",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Libertyville, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Drew_Peterson_(basketball)",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Drew_Peterson",
+   "wikidata": "Q100899914",
+   "foto": null,
+   "slug": "drew-peterson"
+  },
+  {
    "nombre": "Isaac Okoro",
    "articulo": "Isaac Okoro",
    "equipo": "Chicago Bulls",
@@ -2633,7 +2659,7 @@
    "peso": 100,
    "nacimiento": "2003-11-26",
    "procedencia": "Fort Erie (CAN)",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
@@ -2757,7 +2783,7 @@
    "peso": 98,
    "nacimiento": "1993-05-25",
    "procedencia": "UCLA",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Jamaica",
@@ -4852,7 +4878,7 @@
    "peso": 93,
    "nacimiento": "1993-07-23",
    "procedencia": "Radford",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Montenegro",
@@ -4949,7 +4975,7 @@
    "peso": 95,
    "nacimiento": "1999-06-26",
    "procedencia": "DePaul",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5257,7 +5283,7 @@
    "peso": 109,
    "nacimiento": "1990-03-04",
    "procedencia": "Michigan State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6414,7 +6440,7 @@
    "peso": 91,
    "nacimiento": "2004-12-08",
    "procedencia": "Kansas",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Australia",
@@ -6670,7 +6696,7 @@
    "peso": 84,
    "nacimiento": "2000-02-29",
    "procedencia": "Iowa State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9734,7 +9760,7 @@
    "peso": 104,
    "nacimiento": "2006-11-11",
    "procedencia": "",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Francia",
@@ -9921,7 +9947,7 @@
    "peso": 98,
    "nacimiento": "2000-07-30",
    "procedencia": "Illinois",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -11332,7 +11358,7 @@
    "peso": 113,
    "nacimiento": "1998-05-05",
    "procedencia": "",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Alemania",
@@ -11429,7 +11455,7 @@
    "peso": 109,
    "nacimiento": "2002-06-29",
    "procedencia": "Arkansas",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -11778,7 +11804,7 @@
    "peso": 104,
    "nacimiento": "2001-08-27",
    "procedencia": "Michigan",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Alemania",
@@ -13065,7 +13091,7 @@
    "peso": 93,
    "nacimiento": "1996-06-24",
    "procedencia": "Duke",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14073,7 +14099,7 @@
    "peso": 102,
    "nacimiento": "2000-08-19",
    "procedencia": "Iowa",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14265,7 +14291,7 @@
    "peso": 91,
    "nacimiento": "1995-03-10",
    "procedencia": "UCLA",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14631,7 +14657,7 @@
    "peso": 113,
    "nacimiento": "1995-07-15",
    "procedencia": "Vanderbilt",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14881,7 +14907,7 @@
    "peso": 111,
    "nacimiento": "2005-06-10",
    "procedencia": "South Carolina",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15889,7 +15915,7 @@
    "peso": 93,
    "nacimiento": "1997-06-10",
    "procedencia": "Kansas",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Ucrania",
