@@ -33,6 +33,39 @@
    "fecha": "2026-12-13",
    "rl": "10-15",
    "rv": "15-9"
+  },
+  {
+   "local": "Chicago Bulls",
+   "al": "CHI",
+   "pl": 115,
+   "visitante": "Houston Rockets",
+   "av": "HOU",
+   "pv": 107,
+   "fecha": "2026-12-13",
+   "rl": "10-14",
+   "rv": "19-6"
+  },
+  {
+   "local": "San Antonio Spurs",
+   "al": "SAS",
+   "pl": 111,
+   "visitante": "Los Angeles Clippers",
+   "av": "LAC",
+   "pv": 106,
+   "fecha": "2026-12-13",
+   "rl": "21-5",
+   "rv": "5-19"
+  },
+  {
+   "local": "Sacramento Kings",
+   "al": "SAC",
+   "pl": 110,
+   "visitante": "New Orleans Pelicans",
+   "av": "NOP",
+   "pv": 122,
+   "fecha": "2026-12-13",
+   "rl": "3-21",
+   "rv": "8-18"
   }
  ]
 }

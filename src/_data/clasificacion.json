@@ -23,7 +23,7 @@
   },
   {
    "equipo": "Chicago Bulls",
-   "v": 9,
+   "v": 10,
    "d": 14
   },
   {
@@ -96,12 +96,12 @@
   {
    "equipo": "Houston Rockets",
    "v": 19,
-   "d": 5
+   "d": 6
   },
   {
    "equipo": "Los Angeles Clippers",
    "v": 5,
-   "d": 18
+   "d": 19
   },
   {
    "equipo": "Los Angeles Lakers",
@@ -120,7 +120,7 @@
   },
   {
    "equipo": "New Orleans Pelicans",
-   "v": 7,
+   "v": 8,
    "d": 18
   },
   {
@@ -141,11 +141,11 @@
   {
    "equipo": "Sacramento Kings",
    "v": 3,
-   "d": 20
+   "d": 21
   },
   {
    "equipo": "San Antonio Spurs",
-   "v": 20,
+   "v": 21,
    "d": 5
   },
   {
