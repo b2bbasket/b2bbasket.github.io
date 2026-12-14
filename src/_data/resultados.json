@@ -22,6 +22,17 @@
    "fecha": "2026-12-13",
    "rl": "13-12",
    "rv": "10-14"
+  },
+  {
+   "local": "Indiana Pacers",
+   "al": "IND",
+   "pl": 122,
+   "visitante": "Detroit Pistons",
+   "av": "DET",
+   "pv": 108,
+   "fecha": "2026-12-13",
+   "rl": "10-15",
+   "rv": "15-9"
   }
  ]
 }
