@@ -8,17 +8,17 @@
   },
   {
    "equipo": "Boston Celtics",
-   "v": 17,
+   "v": 18,
    "d": 8
   },
   {
    "equipo": "Brooklyn Nets",
-   "v": 8,
+   "v": 9,
    "d": 16
   },
   {
    "equipo": "Charlotte Hornets",
-   "v": 6,
+   "v": 7,
    "d": 17
   },
   {
@@ -34,7 +34,7 @@
   {
    "equipo": "Detroit Pistons",
    "v": 15,
-   "d": 9
+   "d": 10
   },
   {
    "equipo": "Indiana Pacers",
@@ -58,23 +58,23 @@
   },
   {
    "equipo": "Orlando Magic",
-   "v": 12,
+   "v": 13,
    "d": 11
   },
   {
    "equipo": "Philadelphia 76ers",
    "v": 18,
-   "d": 8
+   "d": 9
   },
   {
    "equipo": "Toronto Raptors",
    "v": 10,
-   "d": 14
+   "d": 15
   },
   {
    "equipo": "Washington Wizards",
    "v": 9,
-   "d": 16
+   "d": 17
   }
  ],
  "oeste": [

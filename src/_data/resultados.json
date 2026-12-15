@@ -1,71 +1,49 @@
 {
- "fecha": "Jornada NBA del 13 de diciembre de 2026",
+ "fecha": "Jornada NBA del 14 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Brooklyn Nets",
-   "al": "BKN",
-   "pl": 105,
-   "visitante": "Boston Celtics",
-   "av": "BOS",
-   "pv": 115,
-   "fecha": "2026-12-13",
-   "rl": "8-16",
-   "rv": "17-8"
-  },
-  {
-   "local": "Oklahoma City Thunder",
-   "al": "OKC",
-   "pl": 116,
+   "local": "Charlotte Hornets",
+   "al": "CHA",
+   "pl": 110,
    "visitante": "Toronto Raptors",
    "av": "TOR",
-   "pv": 110,
-   "fecha": "2026-12-13",
-   "rl": "13-12",
-   "rv": "10-14"
+   "pv": 99,
+   "fecha": "2026-12-14",
+   "rl": "7-17",
+   "rv": "10-15"
   },
   {
-   "local": "Indiana Pacers",
-   "al": "IND",
-   "pl": 122,
-   "visitante": "Detroit Pistons",
-   "av": "DET",
+   "local": "Detroit Pistons",
+   "al": "DET",
+   "pl": 106,
+   "visitante": "Brooklyn Nets",
+   "av": "BKN",
    "pv": 108,
-   "fecha": "2026-12-13",
-   "rl": "10-15",
-   "rv": "15-9"
+   "fecha": "2026-12-14",
+   "rl": "15-10",
+   "rv": "9-16"
   },
   {
-   "local": "Chicago Bulls",
-   "al": "CHI",
-   "pl": 115,
-   "visitante": "Houston Rockets",
-   "av": "HOU",
-   "pv": 107,
-   "fecha": "2026-12-13",
-   "rl": "10-14",
-   "rv": "19-6"
+   "local": "Orlando Magic",
+   "al": "ORL",
+   "pl": 133,
+   "visitante": "Philadelphia 76ers",
+   "av": "PHI",
+   "pv": 101,
+   "fecha": "2026-12-14",
+   "rl": "13-11",
+   "rv": "18-9"
   },
   {
-   "local": "San Antonio Spurs",
-   "al": "SAS",
-   "pl": 111,
-   "visitante": "Los Angeles Clippers",
-   "av": "LAC",
-   "pv": 106,
-   "fecha": "2026-12-13",
-   "rl": "21-5",
-   "rv": "5-19"
-  },
-  {
-   "local": "Sacramento Kings",
-   "al": "SAC",
-   "pl": 110,
-   "visitante": "New Orleans Pelicans",
-   "av": "NOP",
-   "pv": 122,
-   "fecha": "2026-12-13",
-   "rl": "3-21",
-   "rv": "8-18"
+   "local": "Boston Celtics",
+   "al": "BOS",
+   "pl": 134,
+   "visitante": "Washington Wizards",
+   "av": "WAS",
+   "pv": 103,
+   "fecha": "2026-12-14",
+   "rl": "18-8",
+   "rv": "9-17"
   }
  ]
 }
