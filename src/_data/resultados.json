@@ -110,6 +110,17 @@
    "fecha": "2026-12-14",
    "rl": "7-20",
    "rv": "20-7"
+  },
+  {
+   "local": "Los Angeles Lakers",
+   "al": "LAL",
+   "pl": 111,
+   "visitante": "New Orleans Pelicans",
+   "av": "NOP",
+   "pv": 103,
+   "fecha": "2026-12-14",
+   "rl": "19-6",
+   "rv": "8-19"
   }
  ]
 }
