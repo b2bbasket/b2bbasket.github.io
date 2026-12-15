@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-14T07:10:09.700Z",
+ "actualizado": "2026-12-15T07:07:09.069Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -23,7 +23,7 @@
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-12-13T22:17:54Z",
+   "revisada": "2026-12-14T08:00:04Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
@@ -167,7 +167,7 @@
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-12-13T22:11:00Z",
+   "revisada": "2026-12-14T14:59:06Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
@@ -6442,7 +6442,7 @@
    "procedencia": "Kansas",
    "lesionado": true,
    "doble_via": false,
-   "g_league": false,
+   "g_league": true,
    "pais": "Australia",
    "paises": [
     "Australia"
@@ -14785,7 +14785,7 @@
    "peso": 103,
    "nacimiento": "1992-07-15",
    "procedencia": "Tennessee",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
