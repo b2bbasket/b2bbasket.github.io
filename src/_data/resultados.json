@@ -1,126 +1,16 @@
 {
- "fecha": "Jornada NBA del 14 de diciembre de 2026",
+ "fecha": "Jornada NBA del 15 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Charlotte Hornets",
-   "al": "CHA",
-   "pl": 110,
-   "visitante": "Toronto Raptors",
-   "av": "TOR",
-   "pv": 99,
-   "fecha": "2026-12-14",
-   "rl": "7-17",
-   "rv": "10-15"
-  },
-  {
-   "local": "Detroit Pistons",
-   "al": "DET",
-   "pl": 106,
-   "visitante": "Brooklyn Nets",
-   "av": "BKN",
-   "pv": 108,
-   "fecha": "2026-12-14",
-   "rl": "15-10",
-   "rv": "9-16"
-  },
-  {
-   "local": "Orlando Magic",
-   "al": "ORL",
-   "pl": 133,
-   "visitante": "Philadelphia 76ers",
-   "av": "PHI",
-   "pv": 101,
-   "fecha": "2026-12-14",
-   "rl": "13-11",
-   "rv": "18-9"
-  },
-  {
-   "local": "Boston Celtics",
-   "al": "BOS",
-   "pl": 134,
-   "visitante": "Washington Wizards",
-   "av": "WAS",
-   "pv": 103,
-   "fecha": "2026-12-14",
-   "rl": "18-8",
-   "rv": "9-17"
-  },
-  {
-   "local": "Chicago Bulls",
-   "al": "CHI",
-   "pl": 120,
-   "visitante": "Miami Heat",
-   "av": "MIA",
-   "pv": 125,
-   "fecha": "2026-12-14",
-   "rl": "10-15",
-   "rv": "17-8"
-  },
-  {
-   "local": "Dallas Mavericks",
-   "al": "DAL",
-   "pl": 119,
-   "visitante": "Milwaukee Bucks",
-   "av": "MIL",
-   "pv": 104,
-   "fecha": "2026-12-14",
-   "rl": "14-10",
-   "rv": "5-22"
-  },
-  {
-   "local": "Memphis Grizzlies",
-   "al": "MEM",
-   "pl": 135,
-   "visitante": "Golden State Warriors",
-   "av": "GSW",
-   "pv": 129,
-   "fecha": "2026-12-14",
-   "rl": "18-9",
-   "rv": "14-11"
-  },
-  {
-   "local": "Houston Rockets",
-   "al": "HOU",
-   "pl": 107,
-   "visitante": "New York Knicks",
-   "av": "NYK",
-   "pv": 113,
-   "fecha": "2026-12-14",
-   "rl": "19-7",
-   "rv": "14-12"
-  },
-  {
-   "local": "Phoenix Suns",
-   "al": "PHX",
-   "pl": 124,
-   "visitante": "Atlanta Hawks",
-   "av": "ATL",
-   "pv": 106,
-   "fecha": "2026-12-14",
-   "rl": "11-14",
-   "rv": "15-10"
-  },
-  {
-   "local": "Utah Jazz",
-   "al": "UTA",
-   "pl": 115,
-   "visitante": "Minnesota Timberwolves",
-   "av": "MIN",
-   "pv": 119,
-   "fecha": "2026-12-14",
-   "rl": "7-20",
-   "rv": "20-7"
-  },
-  {
-   "local": "Los Angeles Lakers",
-   "al": "LAL",
-   "pl": 111,
-   "visitante": "New Orleans Pelicans",
-   "av": "NOP",
-   "pv": 103,
-   "fecha": "2026-12-14",
-   "rl": "19-6",
-   "rv": "8-19"
+   "local": "Cleveland Cavaliers",
+   "al": "CLE",
+   "pl": 113,
+   "visitante": "San Antonio Spurs",
+   "av": "SAS",
+   "pv": 117,
+   "fecha": "2026-12-15",
+   "rl": "10-16",
+   "rv": "22-5"
   }
  ]
 }
