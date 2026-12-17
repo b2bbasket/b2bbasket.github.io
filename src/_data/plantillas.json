@@ -1,29 +1,29 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-16T07:09:54.468Z",
+ "actualizado": "2026-12-17T07:03:00.048Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
    "entrenador": "Micah Nori",
-   "revisada": "2026-12-11T14:47:45Z",
+   "revisada": "2026-12-16T21:12:57Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Portland_Trail_Blazers_roster"
   },
   "TOR": {
    "equipo": "Toronto Raptors",
    "entrenador": "Darko Rajaković",
-   "revisada": "2026-12-13T22:18:33Z",
+   "revisada": "2026-12-16T21:14:50Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Toronto_Raptors_roster"
   },
   "BOS": {
    "equipo": "Boston Celtics",
    "entrenador": "Joe Mazzulla",
-   "revisada": "2026-12-13T22:05:23Z",
+   "revisada": "2026-12-16T21:00:09Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Boston_Celtics_roster"
   },
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-12-14T08:00:04Z",
+   "revisada": "2026-12-16T21:13:54Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
@@ -41,7 +41,7 @@
   "CHA": {
    "equipo": "Charlotte Hornets",
    "entrenador": "Charles Lee",
-   "revisada": "2026-12-11T15:22:12Z",
+   "revisada": "2026-12-16T14:50:23Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Charlotte_Hornets_roster"
   },
   "SAC": {
@@ -53,7 +53,7 @@
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-12-10T15:30:18Z",
+   "revisada": "2026-12-16T20:58:34Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
@@ -65,13 +65,13 @@
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-12-13T22:19:26Z",
+   "revisada": "2026-12-16T21:15:55Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
    "equipo": "New York Knicks",
    "entrenador": "Mike Brown",
-   "revisada": "2026-12-12T07:56:52Z",
+   "revisada": "2026-12-16T21:08:53Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_York_Knicks_roster"
   },
   "GSW": {
@@ -83,13 +83,13 @@
   "LAL": {
    "equipo": "Los Angeles Lakers",
    "entrenador": "JJ Redick",
-   "revisada": "2026-12-09T22:56:06Z",
+   "revisada": "2026-12-16T21:06:03Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Lakers_roster"
   },
   "DAL": {
    "equipo": "Dallas Mavericks",
    "entrenador": "Dusty May",
-   "revisada": "2026-12-11T14:42:58Z",
+   "revisada": "2026-12-16T21:03:23Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Dallas_Mavericks_roster"
   },
   "ORL": {
@@ -113,7 +113,7 @@
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-12-12T15:24:28Z",
+   "revisada": "2026-12-17T06:28:39Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
@@ -125,55 +125,55 @@
   "PHI": {
    "equipo": "Philadelphia 76ers",
    "entrenador": "Nick Nurse",
-   "revisada": "2026-12-06T08:56:14Z",
+   "revisada": "2026-12-16T21:10:42Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Philadelphia_76ers_roster"
   },
   "PHX": {
    "equipo": "Phoenix Suns",
    "entrenador": "Jordan Ott",
-   "revisada": "2026-12-13T22:15:57Z",
+   "revisada": "2026-12-16T21:12:12Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Phoenix_Suns_roster"
   },
   "DEN": {
    "equipo": "Denver Nuggets",
    "entrenador": "David Adelman",
-   "revisada": "2026-12-04T20:32:21Z",
+   "revisada": "2026-12-17T05:59:56Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Denver_Nuggets_roster"
   },
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-12-13T22:13:49Z",
+   "revisada": "2026-12-16T21:09:43Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-12T07:53:58Z",
+   "revisada": "2026-12-16T21:07:54Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
    "equipo": "Brooklyn Nets",
    "entrenador": "Jordi Fernández",
-   "revisada": "2026-12-16T01:17:23Z",
+   "revisada": "2026-12-16T21:00:43Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Brooklyn_Nets_roster"
   },
   "CHI": {
    "equipo": "Chicago Bulls",
    "entrenador": "Tiago Splitter",
-   "revisada": "2026-12-15T14:40:09Z",
+   "revisada": "2026-12-16T21:01:30Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Chicago_Bulls_roster"
   },
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-12-14T14:59:06Z",
+   "revisada": "2026-12-16T21:05:14Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
    "equipo": "Cleveland Cavaliers",
    "entrenador": "Kenny Atkinson",
-   "revisada": "2026-12-11T14:37:57Z",
+   "revisada": "2026-12-16T21:02:22Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Cleveland_Cavaliers_roster"
   },
   "WAS": {
@@ -414,7 +414,7 @@
    "peso": 99,
    "nacimiento": "2001-12-18",
    "procedencia": "Duke",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -536,7 +536,7 @@
    "peso": 100,
    "nacimiento": "1999-04-19",
    "procedencia": "Arizona State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
@@ -839,7 +839,7 @@
    "peso": 91,
    "nacimiento": "1994-07-02",
    "procedencia": "Colorado",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -1128,7 +1128,7 @@
    "peso": 122,
    "nacimiento": "1999-07-13",
    "procedencia": "Utah State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Portugal",
@@ -1160,7 +1160,7 @@
    "peso": 104,
    "nacimiento": "1990-05-02",
    "procedencia": "Fresno State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -1192,7 +1192,7 @@
    "peso": 96,
    "nacimiento": "1998-01-28",
    "procedencia": "Oregon",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -1481,7 +1481,7 @@
    "peso": 109,
    "nacimiento": "2002-03-18",
    "procedencia": "Alabama",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": true,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -2016,7 +2016,7 @@
    "paises": [
     "Estados Unidos"
    ],
-   "lugar": "Estados Unidos",
+   "lugar": "Jacksonville, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Grayson_Allen",
    "wikipedia_es": "https://es.wikipedia.org/wiki/Grayson_Allen",
    "wikidata": "Q19864618",
@@ -2122,7 +2122,7 @@
    "pos": "F",
    "posicion": "Alero o ala-pívot",
    "altura": 2.03,
-   "peso": 95,
+   "peso": 102,
    "nacimiento": "2005-10-10",
    "procedencia": "UConn",
    "lesionado": false,
@@ -2659,7 +2659,7 @@
    "peso": 100,
    "nacimiento": "2003-11-26",
    "procedencia": "Fort Erie (CAN)",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
@@ -2783,7 +2783,7 @@
    "peso": 98,
    "nacimiento": "1993-05-25",
    "procedencia": "UCLA",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Jamaica",
@@ -3290,7 +3290,7 @@
    "peso": 112,
    "nacimiento": "2001-08-28",
    "procedencia": "Baylor",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": true,
    "g_league": false,
    "pais": "Nicaragua",
@@ -3598,7 +3598,7 @@
    "peso": 98,
    "nacimiento": "2003-09-14",
    "procedencia": "Michigan",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": true,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -3823,7 +3823,7 @@
    "peso": 104,
    "nacimiento": "1998-08-23",
    "procedencia": "Kentucky",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -4029,38 +4029,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by/4.0"
    },
    "slug": "zaccharie-risacher"
-  },
-  {
-   "nombre": "Aaron Gordon",
-   "articulo": "Aaron Gordon",
-   "equipo": "Denver Nuggets",
-   "abr": "DEN",
-   "dorsal": "32",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
-   "altura": 2.03,
-   "peso": 107,
-   "nacimiento": "1995-09-16",
-   "procedencia": "Arizona",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "San José, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Aaron_Gordon",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Aaron_Gordon",
-   "wikidata": "Q12058834",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Aaron_Gordon_2019_%28cropped%29.jpg/500px-Aaron_Gordon_2019_%28cropped%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Aaron_Gordon_2019_(cropped).jpg",
-    "autor": "Reggie Hildred",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
-   },
-   "slug": "aaron-gordon"
   },
   {
    "nombre": "Alpha Diallo",
@@ -4282,6 +4250,38 @@
    "slug": "demar-derozan"
   },
   {
+   "nombre": "Derrick Jones Jr.",
+   "articulo": "Derrick Jones Jr.",
+   "equipo": "Denver Nuggets",
+   "abr": "DEN",
+   "dorsal": "—",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
+   "altura": 1.98,
+   "peso": 95,
+   "nacimiento": "1997-02-15",
+   "procedencia": "UNLV",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Chester, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Derrick_Jones_Jr.",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Derrick_Jones_Jr.",
+   "wikidata": "Q27048881",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Derrick_Jones_Jr.jpg/500px-Derrick_Jones_Jr.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Derrick_Jones_Jr.jpg",
+    "autor": "Joe Glorioso",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "slug": "derrick-jones-jr"
+  },
+  {
    "nombre": "Jamal Murray",
    "articulo": "Jamal Murray",
    "equipo": "Denver Nuggets",
@@ -4347,6 +4347,38 @@
    "slug": "julian-strawther"
   },
   {
+   "nombre": "Kris Dunn",
+   "articulo": "Kris Dunn",
+   "equipo": "Denver Nuggets",
+   "abr": "DEN",
+   "dorsal": "—",
+   "pos": "G",
+   "posicion": "Base o escolta",
+   "altura": 1.91,
+   "peso": 93,
+   "nacimiento": "1994-03-18",
+   "procedencia": "Providence",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "New London, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Kris_Dunn",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Kris_Dunn",
+   "wikidata": "Q6437162",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kris_Dunn.jpg/500px-Kris_Dunn.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kris_Dunn.jpg",
+    "autor": "Ken Jancef",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "slug": "kris-dunn"
+  },
+  {
    "nombre": "Marvin Bagley III",
    "articulo": "Marvin Bagley III",
    "equipo": "Denver Nuggets",
@@ -4409,6 +4441,38 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
    },
    "slug": "nikola-jokic"
+  },
+  {
+   "nombre": "Rui Hachimura",
+   "articulo": "Rui Hachimura",
+   "equipo": "Denver Nuggets",
+   "abr": "DEN",
+   "dorsal": "—",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
+   "altura": 2.03,
+   "peso": 104,
+   "nacimiento": "1998-02-08",
+   "procedencia": "Gonzaga",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Japón",
+   "paises": [
+    "Japón"
+   ],
+   "lugar": "Toyama, Japón",
+   "wikipedia": "https://en.wikipedia.org/wiki/Rui_Hachimura",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Rui_Hachimura",
+   "wikidata": "Q22959347",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2019_Rui_Hachimura_dribble_%2848824158846%29_%28cropped%29.jpg/500px-2019_Rui_Hachimura_dribble_%2848824158846%29_%28cropped%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:2019_Rui_Hachimura_dribble_(48824158846)_(cropped).jpg",
+    "autor": "All-Pro Reels from District of Columbia, USA",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "slug": "rui-hachimura"
   },
   {
    "nombre": "Ryan Nembhard",
@@ -4525,38 +4589,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
    "slug": "tyus-jones"
-  },
-  {
-   "nombre": "Zeke Nnaji",
-   "articulo": "Zeke Nnaji",
-   "equipo": "Denver Nuggets",
-   "abr": "DEN",
-   "dorsal": "22",
-   "pos": "FC",
-   "posicion": "Ala-pívot o pívot",
-   "altura": 2.08,
-   "peso": 109,
-   "nacimiento": "2001-01-09",
-   "procedencia": "Arizona",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Minneapolis, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Zeke_Nnaji",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Zeke_Nnaji",
-   "wikidata": "Q76438339",
-   "foto": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Zeke_Nnaji.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Zeke_Nnaji.jpg",
-    "autor": "Ron Sellers from Alameda, USA",
-    "licencia": "CC BY 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/2.0"
-   },
-   "slug": "zeke-nnaji"
   },
   {
    "nombre": "Ausar Thompson",
@@ -6696,7 +6728,7 @@
    "peso": 84,
    "nacimiento": "2000-02-29",
    "procedencia": "Iowa State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6715,6 +6747,38 @@
     "licencia_url": "https://creativecommons.org/licenses/by/2.0"
    },
    "slug": "tyrese-haliburton"
+  },
+  {
+   "nombre": "Aaron Gordon",
+   "articulo": "Aaron Gordon",
+   "equipo": "Los Angeles Clippers",
+   "abr": "LAC",
+   "dorsal": "—",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
+   "altura": 2.03,
+   "peso": 107,
+   "nacimiento": "1995-09-16",
+   "procedencia": "Arizona",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "San José, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Aaron_Gordon",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Aaron_Gordon",
+   "wikidata": "Q12058834",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Aaron_Gordon_2019_%28cropped%29.jpg/500px-Aaron_Gordon_2019_%28cropped%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Aaron_Gordon_2019_(cropped).jpg",
+    "autor": "Reggie Hildred",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "slug": "aaron-gordon"
   },
   {
    "nombre": "Baba Miller",
@@ -6903,38 +6967,6 @@
    "slug": "darius-garland"
   },
   {
-   "nombre": "Derrick Jones Jr.",
-   "articulo": "Derrick Jones Jr.",
-   "equipo": "Los Angeles Clippers",
-   "abr": "LAC",
-   "dorsal": "5",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
-   "altura": 1.98,
-   "peso": 95,
-   "nacimiento": "1997-02-15",
-   "procedencia": "UNLV",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Chester, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Derrick_Jones_Jr.",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Derrick_Jones_Jr.",
-   "wikidata": "Q27048881",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Derrick_Jones_Jr.jpg/500px-Derrick_Jones_Jr.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Derrick_Jones_Jr.jpg",
-    "autor": "Joe Glorioso",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
-   },
-   "slug": "derrick-jones-jr"
-  },
-  {
    "nombre": "Gradey Dick",
    "articulo": "Gradey Dick",
    "equipo": "Los Angeles Clippers",
@@ -7121,38 +7153,6 @@
    "slug": "kobe-sanders"
   },
   {
-   "nombre": "Kris Dunn",
-   "articulo": "Kris Dunn",
-   "equipo": "Los Angeles Clippers",
-   "abr": "LAC",
-   "dorsal": "8",
-   "pos": "G",
-   "posicion": "Base o escolta",
-   "altura": 1.91,
-   "peso": 93,
-   "nacimiento": "1994-03-18",
-   "procedencia": "Providence",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "New London, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Kris_Dunn",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Kris_Dunn",
-   "wikidata": "Q6437162",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kris_Dunn.jpg/500px-Kris_Dunn.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Kris_Dunn.jpg",
-    "autor": "Ken Jancef",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
-   },
-   "slug": "kris-dunn"
-  },
-  {
    "nombre": "Max Strus",
    "articulo": "Max Strus",
    "equipo": "Los Angeles Clippers",
@@ -7217,38 +7217,6 @@
    "slug": "nick-martinelli"
   },
   {
-   "nombre": "Rui Hachimura",
-   "articulo": "Rui Hachimura",
-   "equipo": "Los Angeles Clippers",
-   "abr": "LAC",
-   "dorsal": "28",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
-   "altura": 2.03,
-   "peso": 104,
-   "nacimiento": "1998-02-08",
-   "procedencia": "Gonzaga",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Japón",
-   "paises": [
-    "Japón"
-   ],
-   "lugar": "Toyama, Japón",
-   "wikipedia": "https://en.wikipedia.org/wiki/Rui_Hachimura",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Rui_Hachimura",
-   "wikidata": "Q22959347",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2019_Rui_Hachimura_dribble_%2848824158846%29_%28cropped%29.jpg/500px-2019_Rui_Hachimura_dribble_%2848824158846%29_%28cropped%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:2019_Rui_Hachimura_dribble_(48824158846)_(cropped).jpg",
-    "autor": "All-Pro Reels from District of Columbia, USA",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
-   },
-   "slug": "rui-hachimura"
-  },
-  {
    "nombre": "Yanic Konan Niederhäuser",
    "articulo": "Yanic Konan Niederhäuser",
    "equipo": "Los Angeles Clippers",
@@ -7273,6 +7241,38 @@
    "wikidata": "Q111511684",
    "foto": null,
    "slug": "yanic-konan-niederhauser"
+  },
+  {
+   "nombre": "Zeke Nnaji",
+   "articulo": "Zeke Nnaji",
+   "equipo": "Los Angeles Clippers",
+   "abr": "LAC",
+   "dorsal": "—",
+   "pos": "FC",
+   "posicion": "Ala-pívot o pívot",
+   "altura": 2.08,
+   "peso": 109,
+   "nacimiento": "2001-01-09",
+   "procedencia": "Arizona",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Minneapolis, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Zeke_Nnaji",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Zeke_Nnaji",
+   "wikidata": "Q76438339",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Zeke_Nnaji.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Zeke_Nnaji.jpg",
+    "autor": "Ron Sellers from Alameda, USA",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "slug": "zeke-nnaji"
   },
   {
    "nombre": "Adou Thiero",
@@ -7383,7 +7383,7 @@
    "peso": 95,
    "nacimiento": "2004-10-06",
    "procedencia": "USC",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9131,7 +9131,7 @@
    "peso": 102,
    "nacimiento": "2001-02-18",
    "procedencia": "UCLA",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "México",
@@ -9222,7 +9222,7 @@
    "peso": 91,
    "nacimiento": "2006-05-29",
    "procedencia": "Illinois",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Lituania",
@@ -9280,7 +9280,7 @@
    "peso": 100,
    "nacimiento": "1995-07-24",
    "procedencia": "Utah",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9344,7 +9344,7 @@
    "peso": 94,
    "nacimiento": "2006-12-10",
    "procedencia": "Tennessee",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -10991,7 +10991,7 @@
    "peso": 102,
    "nacimiento": "2005-04-29",
    "procedencia": "",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Francia",
@@ -11358,7 +11358,7 @@
    "peso": 113,
    "nacimiento": "1998-05-05",
    "procedencia": "",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Alemania",
@@ -12367,7 +12367,7 @@
    "peso": 103,
    "nacimiento": "1996-11-20",
    "procedencia": "Kansas State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -12587,7 +12587,7 @@
    "peso": 80,
    "nacimiento": "2005-11-24",
    "procedencia": "Alabama",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -12769,7 +12769,7 @@
    "peso": 88,
    "nacimiento": "1999-06-25",
    "procedencia": "Villanova",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -13059,7 +13059,7 @@
    "peso": 107,
    "nacimiento": "2007-01-20",
    "procedencia": "Arizona",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14657,7 +14657,7 @@
    "peso": 113,
    "nacimiento": "1995-07-15",
    "procedencia": "Vanderbilt",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14785,7 +14785,7 @@
    "peso": 103,
    "nacimiento": "1992-07-15",
    "procedencia": "Tennessee",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14907,7 +14907,7 @@
    "peso": 111,
    "nacimiento": "2005-06-10",
    "procedencia": "South Carolina",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15470,7 +15470,7 @@
    "peso": 93,
    "nacimiento": "2007-01-17",
    "procedencia": "Kansas",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15560,7 +15560,7 @@
    "peso": 110,
    "nacimiento": "1999-09-15",
    "procedencia": "Michigan State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
