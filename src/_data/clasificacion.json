@@ -8,58 +8,58 @@
   },
   {
    "equipo": "Boston Celtics",
-   "v": 18,
+   "v": 19,
    "d": 8
   },
   {
    "equipo": "Brooklyn Nets",
    "v": 9,
-   "d": 16
+   "d": 17
   },
   {
    "equipo": "Charlotte Hornets",
-   "v": 7,
+   "v": 8,
    "d": 17
   },
   {
    "equipo": "Chicago Bulls",
-   "v": 10,
+   "v": 11,
    "d": 15
   },
   {
    "equipo": "Cleveland Cavaliers",
-   "v": 10,
+   "v": 11,
    "d": 16
   },
   {
    "equipo": "Detroit Pistons",
    "v": 15,
-   "d": 10
+   "d": 11
   },
   {
    "equipo": "Indiana Pacers",
-   "v": 10,
+   "v": 11,
    "d": 15
   },
   {
    "equipo": "Miami Heat",
    "v": 17,
-   "d": 8
+   "d": 9
   },
   {
    "equipo": "Milwaukee Bucks",
    "v": 5,
-   "d": 22
+   "d": 23
   },
   {
    "equipo": "New York Knicks",
-   "v": 14,
+   "v": 15,
    "d": 12
   },
   {
    "equipo": "Orlando Magic",
    "v": 13,
-   "d": 11
+   "d": 12
   },
   {
    "equipo": "Philadelphia 76ers",
@@ -69,18 +69,18 @@
   {
    "equipo": "Toronto Raptors",
    "v": 10,
-   "d": 15
+   "d": 16
   },
   {
    "equipo": "Washington Wizards",
    "v": 9,
-   "d": 17
+   "d": 18
   }
  ],
  "oeste": [
   {
    "equipo": "Dallas Mavericks",
-   "v": 14,
+   "v": 15,
    "d": 10
   },
   {
@@ -91,17 +91,17 @@
   {
    "equipo": "Golden State Warriors",
    "v": 14,
-   "d": 11
+   "d": 12
   },
   {
    "equipo": "Houston Rockets",
-   "v": 19,
+   "v": 20,
    "d": 7
   },
   {
    "equipo": "Los Angeles Clippers",
    "v": 5,
-   "d": 19
+   "d": 20
   },
   {
    "equipo": "Los Angeles Lakers",
@@ -110,7 +110,7 @@
   },
   {
    "equipo": "Memphis Grizzlies",
-   "v": 18,
+   "v": 19,
    "d": 9
   },
   {
@@ -121,16 +121,16 @@
   {
    "equipo": "New Orleans Pelicans",
    "v": 8,
-   "d": 19
+   "d": 20
   },
   {
    "equipo": "Oklahoma City Thunder",
-   "v": 13,
+   "v": 14,
    "d": 12
   },
   {
    "equipo": "Phoenix Suns",
-   "v": 11,
+   "v": 12,
    "d": 14
   },
   {
@@ -141,17 +141,17 @@
   {
    "equipo": "Sacramento Kings",
    "v": 3,
-   "d": 21
+   "d": 22
   },
   {
    "equipo": "San Antonio Spurs",
-   "v": 22,
+   "v": 23,
    "d": 5
   },
   {
    "equipo": "Utah Jazz",
    "v": 7,
-   "d": 20
+   "d": 21
   }
  ]
 }
