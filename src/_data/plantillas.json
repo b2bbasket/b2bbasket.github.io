@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-17T07:03:00.048Z",
+ "actualizado": "2026-12-18T07:01:56.083Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -17,7 +17,7 @@
   "BOS": {
    "equipo": "Boston Celtics",
    "entrenador": "Joe Mazzulla",
-   "revisada": "2026-12-16T21:00:09Z",
+   "revisada": "2026-12-18T02:33:02Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Boston_Celtics_roster"
   },
   "SAS": {
@@ -113,19 +113,19 @@
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-12-17T06:28:39Z",
+   "revisada": "2026-12-18T02:29:59Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
    "equipo": "Detroit Pistons",
    "entrenador": "J. B. Bickerstaff",
-   "revisada": "2026-12-13T22:09:09Z",
+   "revisada": "2026-12-17T07:13:26Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Detroit_Pistons_roster"
   },
   "PHI": {
    "equipo": "Philadelphia 76ers",
    "entrenador": "Nick Nurse",
-   "revisada": "2026-12-16T21:10:42Z",
+   "revisada": "2026-12-18T02:27:33Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Philadelphia_76ers_roster"
   },
   "PHX": {
@@ -137,19 +137,19 @@
   "DEN": {
    "equipo": "Denver Nuggets",
    "entrenador": "David Adelman",
-   "revisada": "2026-12-17T05:59:56Z",
+   "revisada": "2026-12-18T02:28:30Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Denver_Nuggets_roster"
   },
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-12-16T21:09:43Z",
+   "revisada": "2026-12-18T04:34:45Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-16T21:07:54Z",
+   "revisada": "2026-12-18T02:32:12Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
@@ -839,7 +839,7 @@
    "peso": 91,
    "nacimiento": "1994-07-02",
    "procedencia": "Colorado",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -4254,7 +4254,7 @@
    "articulo": "Derrick Jones Jr.",
    "equipo": "Denver Nuggets",
    "abr": "DEN",
-   "dorsal": "—",
+   "dorsal": "24",
    "pos": "F",
    "posicion": "Alero o ala-pívot",
    "altura": 1.98,
@@ -4351,7 +4351,7 @@
    "articulo": "Kris Dunn",
    "equipo": "Denver Nuggets",
    "abr": "DEN",
-   "dorsal": "—",
+   "dorsal": "22",
    "pos": "G",
    "posicion": "Base o escolta",
    "altura": 1.91,
@@ -4447,7 +4447,7 @@
    "articulo": "Rui Hachimura",
    "equipo": "Denver Nuggets",
    "abr": "DEN",
-   "dorsal": "—",
+   "dorsal": "8",
    "pos": "F",
    "posicion": "Alero o ala-pívot",
    "altura": 2.03,
@@ -4878,7 +4878,7 @@
    "peso": 113,
    "nacimiento": "2003-11-18",
    "procedencia": "Memphis",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -7228,7 +7228,7 @@
    "peso": 110,
    "nacimiento": "2003-03-14",
    "procedencia": "Penn State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Suiza",
@@ -9222,7 +9222,7 @@
    "peso": 91,
    "nacimiento": "2006-05-29",
    "procedencia": "Illinois",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Lituania",
@@ -11204,7 +11204,7 @@
    "peso": 84,
    "nacimiento": "1994-02-28",
    "procedencia": "Texas A&M",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -12457,7 +12457,7 @@
    "peso": 101,
    "nacimiento": "1996-10-24",
    "procedencia": "California",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -12587,7 +12587,7 @@
    "peso": 80,
    "nacimiento": "2005-11-24",
    "procedencia": "Alabama",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
