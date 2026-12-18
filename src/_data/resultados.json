@@ -22,6 +22,17 @@
    "fecha": "2026-12-17",
    "rl": "19-9",
    "rv": "15-11"
+  },
+  {
+   "local": "Denver Nuggets",
+   "al": "DEN",
+   "pl": 115,
+   "visitante": "Atlanta Hawks",
+   "av": "ATL",
+   "pv": 122,
+   "fecha": "2026-12-17",
+   "rl": "14-11",
+   "rv": "16-10"
   }
  ]
 }
