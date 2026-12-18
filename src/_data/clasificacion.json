@@ -1,5 +1,5 @@
 {
- "actualizado": "17 de diciembre de 2026 (automático)",
+ "actualizado": "18 de diciembre de 2026 (automático)",
  "este": [
   {
    "equipo": "Atlanta Hawks",
@@ -39,7 +39,7 @@
   {
    "equipo": "Indiana Pacers",
    "v": 11,
-   "d": 15
+   "d": 16
   },
   {
    "equipo": "Miami Heat",
@@ -63,7 +63,7 @@
   },
   {
    "equipo": "Philadelphia 76ers",
-   "v": 18,
+   "v": 19,
    "d": 9
   },
   {
@@ -81,7 +81,7 @@
   {
    "equipo": "Dallas Mavericks",
    "v": 15,
-   "d": 10
+   "d": 11
   },
   {
    "equipo": "Denver Nuggets",
@@ -135,7 +135,7 @@
   },
   {
    "equipo": "Portland Trail Blazers",
-   "v": 15,
+   "v": 16,
    "d": 11
   },
   {

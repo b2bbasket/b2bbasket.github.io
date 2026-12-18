@@ -1,148 +1,27 @@
 {
- "fecha": "Jornada NBA del 16 de diciembre de 2026",
+ "fecha": "Jornada NBA del 17 de diciembre de 2026",
  "partidos": [
-  {
-   "local": "Boston Celtics",
-   "al": "BOS",
-   "pl": 119,
-   "visitante": "Washington Wizards",
-   "av": "WAS",
-   "pv": 114,
-   "fecha": "2026-12-16",
-   "rl": "19-8",
-   "rv": "9-18"
-  },
-  {
-   "local": "Charlotte Hornets",
-   "al": "CHA",
-   "pl": 109,
-   "visitante": "Los Angeles Clippers",
-   "av": "LAC",
-   "pv": 86,
-   "fecha": "2026-12-16",
-   "rl": "8-17",
-   "rv": "5-20"
-  },
-  {
-   "local": "Detroit Pistons",
-   "al": "DET",
-   "pl": 108,
-   "visitante": "Phoenix Suns",
-   "av": "PHX",
-   "pv": 120,
-   "fecha": "2026-12-16",
-   "rl": "15-11",
-   "rv": "12-14"
-  },
   {
    "local": "Indiana Pacers",
    "al": "IND",
-   "pl": 129,
-   "visitante": "Golden State Warriors",
-   "av": "GSW",
-   "pv": 106,
-   "fecha": "2026-12-16",
-   "rl": "11-15",
-   "rv": "14-12"
+   "pl": 100,
+   "visitante": "Portland Trail Blazers",
+   "av": "POR",
+   "pv": 108,
+   "fecha": "2026-12-17",
+   "rl": "11-16",
+   "rv": "16-11"
   },
   {
-   "local": "Orlando Magic",
-   "al": "ORL",
-   "pl": 112,
-   "visitante": "Cleveland Cavaliers",
-   "av": "CLE",
-   "pv": 130,
-   "fecha": "2026-12-16",
-   "rl": "13-12",
-   "rv": "11-16"
-  },
-  {
-   "local": "Brooklyn Nets",
-   "al": "BKN",
-   "pl": 118,
+   "local": "Philadelphia 76ers",
+   "al": "PHI",
+   "pl": 111,
    "visitante": "Dallas Mavericks",
    "av": "DAL",
-   "pv": 124,
-   "fecha": "2026-12-16",
-   "rl": "9-17",
-   "rv": "15-10"
-  },
-  {
-   "local": "Toronto Raptors",
-   "al": "TOR",
-   "pl": 93,
-   "visitante": "San Antonio Spurs",
-   "av": "SAS",
-   "pv": 106,
-   "fecha": "2026-12-16",
-   "rl": "10-16",
-   "rv": "23-5"
-  },
-  {
-   "local": "Chicago Bulls",
-   "al": "CHI",
-   "pl": 131,
-   "visitante": "Utah Jazz",
-   "av": "UTA",
-   "pv": 96,
-   "fecha": "2026-12-16",
-   "rl": "11-15",
-   "rv": "7-21"
-  },
-  {
-   "local": "Memphis Grizzlies",
-   "al": "MEM",
-   "pl": 113,
-   "visitante": "Miami Heat",
-   "av": "MIA",
-   "pv": 106,
-   "fecha": "2026-12-16",
+   "pv": 108,
+   "fecha": "2026-12-17",
    "rl": "19-9",
-   "rv": "17-9"
-  },
-  {
-   "local": "New Orleans Pelicans",
-   "al": "NOP",
-   "pl": 113,
-   "visitante": "New York Knicks",
-   "av": "NYK",
-   "pv": 114,
-   "fecha": "2026-12-16",
-   "rl": "8-20",
-   "rv": "15-12"
-  },
-  {
-   "local": "Oklahoma City Thunder",
-   "al": "OKC",
-   "pl": 113,
-   "visitante": "Sacramento Kings",
-   "av": "SAC",
-   "pv": 102,
-   "fecha": "2026-12-16",
-   "rl": "14-12",
-   "rv": "3-22"
-  },
-  {
-   "local": "Houston Rockets",
-   "al": "HOU",
-   "pl": 122,
-   "visitante": "Milwaukee Bucks",
-   "av": "MIL",
-   "pv": 111,
-   "fecha": "2026-12-16",
-   "rl": "20-7",
-   "rv": "5-23"
-  },
-  {
-   "local": "Minnesota Timberwolves",
-   "al": "MIN",
-   "pl": 118,
-   "visitante": "Los Angeles Lakers",
-   "av": "LAL",
-   "pv": 121,
-   "fecha": "2026-12-16",
-   "rl": "20-8",
-   "rv": "20-6"
+   "rv": "15-11"
   }
  ]
 }
