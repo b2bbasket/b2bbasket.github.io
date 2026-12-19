@@ -8,13 +8,13 @@
   },
   {
    "equipo": "Boston Celtics",
-   "v": 19,
+   "v": 20,
    "d": 8
   },
   {
    "equipo": "Brooklyn Nets",
    "v": 9,
-   "d": 17
+   "d": 18
   },
   {
    "equipo": "Charlotte Hornets",
@@ -23,17 +23,17 @@
   },
   {
    "equipo": "Chicago Bulls",
-   "v": 11,
+   "v": 12,
    "d": 15
   },
   {
    "equipo": "Cleveland Cavaliers",
    "v": 11,
-   "d": 16
+   "d": 17
   },
   {
    "equipo": "Detroit Pistons",
-   "v": 15,
+   "v": 16,
    "d": 11
   },
   {
@@ -43,22 +43,22 @@
   },
   {
    "equipo": "Miami Heat",
-   "v": 17,
+   "v": 18,
    "d": 9
   },
   {
    "equipo": "Milwaukee Bucks",
    "v": 5,
-   "d": 23
+   "d": 24
   },
   {
    "equipo": "New York Knicks",
    "v": 15,
-   "d": 12
+   "d": 13
   },
   {
    "equipo": "Orlando Magic",
-   "v": 13,
+   "v": 14,
    "d": 12
   },
   {
@@ -68,12 +68,12 @@
   },
   {
    "equipo": "Toronto Raptors",
-   "v": 10,
+   "v": 11,
    "d": 16
   },
   {
    "equipo": "Washington Wizards",
-   "v": 9,
+   "v": 10,
    "d": 18
   }
  ],
@@ -91,37 +91,37 @@
   {
    "equipo": "Golden State Warriors",
    "v": 14,
-   "d": 12
+   "d": 13
   },
   {
    "equipo": "Houston Rockets",
-   "v": 20,
+   "v": 21,
    "d": 7
   },
   {
    "equipo": "Los Angeles Clippers",
    "v": 5,
-   "d": 20
+   "d": 21
   },
   {
    "equipo": "Los Angeles Lakers",
-   "v": 20,
+   "v": 21,
    "d": 6
   },
   {
    "equipo": "Memphis Grizzlies",
    "v": 19,
-   "d": 9
+   "d": 10
   },
   {
    "equipo": "Minnesota Timberwolves",
    "v": 20,
-   "d": 8
+   "d": 9
   },
   {
    "equipo": "New Orleans Pelicans",
    "v": 8,
-   "d": 20
+   "d": 21
   },
   {
    "equipo": "Oklahoma City Thunder",
@@ -130,7 +130,7 @@
   },
   {
    "equipo": "Phoenix Suns",
-   "v": 12,
+   "v": 13,
    "d": 14
   },
   {
@@ -140,18 +140,18 @@
   },
   {
    "equipo": "Sacramento Kings",
-   "v": 3,
+   "v": 4,
    "d": 22
   },
   {
    "equipo": "San Antonio Spurs",
    "v": 23,
-   "d": 5
+   "d": 6
   },
   {
    "equipo": "Utah Jazz",
    "v": 7,
-   "d": 21
+   "d": 22
   }
  ]
 }
