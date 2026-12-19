@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-18T07:01:56.083Z",
+ "actualizado": "2026-12-19T07:11:44.973Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -113,7 +113,7 @@
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-12-18T02:29:59Z",
+   "revisada": "2026-12-19T01:42:29Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
@@ -149,7 +149,7 @@
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-18T02:32:12Z",
+   "revisada": "2026-12-18T15:14:43Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
@@ -6753,7 +6753,7 @@
    "articulo": "Aaron Gordon",
    "equipo": "Los Angeles Clippers",
    "abr": "LAC",
-   "dorsal": "—",
+   "dorsal": "32",
    "pos": "F",
    "posicion": "Alero o ala-pívot",
    "altura": 2.03,
@@ -8985,7 +8985,7 @@
    "procedencia": "",
    "lesionado": false,
    "doble_via": false,
-   "g_league": false,
+   "g_league": true,
    "pais": "Serbia",
    "paises": [
     "Serbia"
