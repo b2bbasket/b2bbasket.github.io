@@ -1,38 +1,16 @@
 {
- "fecha": "Jornada NBA del 17 de diciembre de 2026",
+ "fecha": "Jornada NBA del 18 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Indiana Pacers",
-   "al": "IND",
-   "pl": 100,
-   "visitante": "Portland Trail Blazers",
-   "av": "POR",
-   "pv": 108,
-   "fecha": "2026-12-17",
-   "rl": "11-16",
-   "rv": "16-11"
-  },
-  {
-   "local": "Philadelphia 76ers",
-   "al": "PHI",
-   "pl": 111,
-   "visitante": "Dallas Mavericks",
-   "av": "DAL",
-   "pv": 108,
-   "fecha": "2026-12-17",
-   "rl": "19-9",
-   "rv": "15-11"
-  },
-  {
-   "local": "Denver Nuggets",
-   "al": "DEN",
-   "pl": 115,
-   "visitante": "Atlanta Hawks",
-   "av": "ATL",
-   "pv": 122,
-   "fecha": "2026-12-17",
-   "rl": "14-11",
-   "rv": "16-10"
+   "local": "Charlotte Hornets",
+   "al": "CHA",
+   "pl": 121,
+   "visitante": "Oklahoma City Thunder",
+   "av": "OKC",
+   "pv": 109,
+   "fecha": "2026-12-18",
+   "rl": "9-17",
+   "rv": "14-13"
   }
  ]
 }
