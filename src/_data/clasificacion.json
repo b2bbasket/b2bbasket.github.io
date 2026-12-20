@@ -3,7 +3,7 @@
  "este": [
   {
    "equipo": "Atlanta Hawks",
-   "v": 16,
+   "v": 17,
    "d": 10
   },
   {
@@ -19,12 +19,12 @@
   {
    "equipo": "Charlotte Hornets",
    "v": 9,
-   "d": 17
+   "d": 18
   },
   {
    "equipo": "Chicago Bulls",
    "v": 12,
-   "d": 15
+   "d": 16
   },
   {
    "equipo": "Cleveland Cavaliers",
@@ -59,7 +59,7 @@
   {
    "equipo": "Orlando Magic",
    "v": 14,
-   "d": 12
+   "d": 13
   },
   {
    "equipo": "Philadelphia 76ers",
@@ -80,7 +80,7 @@
  "oeste": [
   {
    "equipo": "Dallas Mavericks",
-   "v": 15,
+   "v": 16,
    "d": 11
   },
   {
@@ -135,7 +135,7 @@
   },
   {
    "equipo": "Portland Trail Blazers",
-   "v": 16,
+   "v": 17,
    "d": 11
   },
   {
