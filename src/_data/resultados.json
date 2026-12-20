@@ -33,6 +33,17 @@
    "fecha": "2026-12-19",
    "rl": "16-11",
    "rv": "12-16"
+  },
+  {
+   "local": "Denver Nuggets",
+   "al": "DEN",
+   "pl": 106,
+   "visitante": "Los Angeles Lakers",
+   "av": "LAL",
+   "pv": 114,
+   "fecha": "2026-12-19",
+   "rl": "14-12",
+   "rv": "22-6"
   }
  ]
 }
