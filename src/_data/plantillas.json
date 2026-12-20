@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-19T07:11:44.973Z",
+ "actualizado": "2026-12-20T07:09:14.592Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -23,13 +23,13 @@
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-12-16T21:13:54Z",
+   "revisada": "2026-12-19T12:24:37Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
    "equipo": "Minnesota Timberwolves",
    "entrenador": "Chris Finch",
-   "revisada": "2026-12-15T07:15:32Z",
+   "revisada": "2026-12-19T12:21:12Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Minnesota_Timberwolves_roster"
   },
   "HOU": {
@@ -53,7 +53,7 @@
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-12-16T20:58:34Z",
+   "revisada": "2026-12-19T12:14:43Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
@@ -89,7 +89,7 @@
   "DAL": {
    "equipo": "Dallas Mavericks",
    "entrenador": "Dusty May",
-   "revisada": "2026-12-16T21:03:23Z",
+   "revisada": "2026-12-19T12:16:46Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Dallas_Mavericks_roster"
   },
   "ORL": {
@@ -113,7 +113,7 @@
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-12-19T01:42:29Z",
+   "revisada": "2026-12-20T03:54:54Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
@@ -131,31 +131,31 @@
   "PHX": {
    "equipo": "Phoenix Suns",
    "entrenador": "Jordan Ott",
-   "revisada": "2026-12-16T21:12:12Z",
+   "revisada": "2026-12-19T12:23:26Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Phoenix_Suns_roster"
   },
   "DEN": {
    "equipo": "Denver Nuggets",
    "entrenador": "David Adelman",
-   "revisada": "2026-12-18T02:28:30Z",
+   "revisada": "2026-12-19T12:17:33Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Denver_Nuggets_roster"
   },
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-12-18T04:34:45Z",
+   "revisada": "2026-12-19T19:17:10Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-18T15:14:43Z",
+   "revisada": "2026-12-19T12:20:28Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
    "equipo": "Brooklyn Nets",
    "entrenador": "Jordi Fernández",
-   "revisada": "2026-12-16T21:00:43Z",
+   "revisada": "2026-12-19T12:15:33Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Brooklyn_Nets_roster"
   },
   "CHI": {
@@ -167,7 +167,7 @@
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-12-16T21:05:14Z",
+   "revisada": "2026-12-19T12:19:06Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
@@ -196,7 +196,7 @@
    "peso": 86,
    "nacimiento": "1999-01-02",
    "procedencia": "Maryland",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -1694,7 +1694,7 @@
    "peso": 116,
    "nacimiento": "1997-04-26",
    "procedencia": "Michigan",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Alemania",
@@ -3630,7 +3630,7 @@
    "peso": 88,
    "nacimiento": "1992-03-23",
    "procedencia": "Duke",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -4512,7 +4512,7 @@
    "peso": 102,
    "nacimiento": "2001-06-14",
    "procedencia": "Stanford",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -4538,7 +4538,7 @@
    "peso": 100,
    "nacimiento": "2003-01-07",
    "procedencia": "Arkansas",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6728,7 +6728,7 @@
    "peso": 84,
    "nacimiento": "2000-02-29",
    "procedencia": "Iowa State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -7247,7 +7247,7 @@
    "articulo": "Zeke Nnaji",
    "equipo": "Los Angeles Clippers",
    "abr": "LAC",
-   "dorsal": "—",
+   "dorsal": "20",
    "pos": "FC",
    "posicion": "Ala-pívot o pívot",
    "altura": 2.08,
@@ -9344,7 +9344,7 @@
    "peso": 94,
    "nacimiento": "2006-12-10",
    "procedencia": "Tennessee",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9728,7 +9728,7 @@
    "peso": 93,
    "nacimiento": "2001-10-13",
    "procedencia": "UCLA",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -11172,7 +11172,7 @@
    "peso": 86,
    "nacimiento": "2002-06-25",
    "procedencia": "UC Santa Barbara",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Bélgica",
@@ -12769,7 +12769,7 @@
    "peso": 88,
    "nacimiento": "1999-06-25",
    "procedencia": "Villanova",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14657,7 +14657,7 @@
    "peso": 113,
    "nacimiento": "1995-07-15",
    "procedencia": "Vanderbilt",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14785,7 +14785,7 @@
    "peso": 103,
    "nacimiento": "1992-07-15",
    "procedencia": "Tennessee",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
