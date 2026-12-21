@@ -1,10 +1,15 @@
 {
- "actualizado": "16 de noviembre de 2026",
+ "actualizado": "21 de diciembre de 2026",
  "puntos": [
   {
    "jugador": "Luka Dončić",
    "equipo": "Los Angeles Lakers",
-   "valor": "39,0"
+   "valor": "36,4"
+  },
+  {
+   "jugador": "Victor Wembanyama",
+   "equipo": "San Antonio Spurs",
+   "valor": "31,9"
   },
   {
    "jugador": "Shai Gilgeous-Alexander",
@@ -12,80 +17,75 @@
    "valor": "30,9"
   },
   {
-   "jugador": "Giannis Antetokounmpo",
-   "equipo": "Miami Heat",
-   "valor": "28,9"
+   "jugador": "Scottie Barnes",
+   "equipo": "Toronto Raptors",
+   "valor": "28,1"
   },
   {
-   "jugador": "Victor Wembanyama",
-   "equipo": "San Antonio Spurs",
-   "valor": "28,6"
-  },
-  {
-   "jugador": "Stephen Curry",
-   "equipo": "Golden State Warriors",
-   "valor": "27,8"
+   "jugador": "Jayson Tatum",
+   "equipo": "Boston Celtics",
+   "valor": "27,7"
   }
  ],
  "rebotes": [
   {
    "jugador": "Karl-Anthony Towns",
    "equipo": "New York Knicks",
-   "valor": "13,9"
+   "valor": "13,2"
   },
   {
    "jugador": "Domantas Sabonis",
    "equipo": "Sacramento Kings",
-   "valor": "13,2"
+   "valor": "13,1"
   },
   {
    "jugador": "Giannis Antetokounmpo",
    "equipo": "Miami Heat",
-   "valor": "12,5"
+   "valor": "12,9"
   },
   {
    "jugador": "Victor Wembanyama",
    "equipo": "San Antonio Spurs",
-   "valor": "11,6"
+   "valor": "12,5"
   },
   {
-   "jugador": "Rudy Gobert",
-   "equipo": "Minnesota Timberwolves",
-   "valor": "11,4"
+   "jugador": "Anthony Davis",
+   "equipo": "Washington Wizards",
+   "valor": "11,1"
   }
  ],
  "asistencias": [
   {
-   "jugador": "Davion Mitchell",
-   "equipo": "Miami Heat",
-   "valor": "9,2"
-  },
-  {
-   "jugador": "Nikola Jokić",
-   "equipo": "Denver Nuggets",
-   "valor": "9,1"
-  },
-  {
    "jugador": "Trae Young",
    "equipo": "Washington Wizards",
-   "valor": "8,7"
+   "valor": "8,9"
+  },
+  {
+   "jugador": "Davion Mitchell",
+   "equipo": "Miami Heat",
+   "valor": "8,9"
   },
   {
    "jugador": "Josh Giddey",
    "equipo": "Chicago Bulls",
-   "valor": "8,5"
+   "valor": "8,7"
   },
   {
-   "jugador": "Franz Wagner",
-   "equipo": "Orlando Magic",
-   "valor": "8,2"
+   "jugador": "Nikola Jokić",
+   "equipo": "Denver Nuggets",
+   "valor": "8,7"
+  },
+  {
+   "jugador": "Luka Dončić",
+   "equipo": "Los Angeles Lakers",
+   "valor": "7,8"
   }
  ],
  "tapones": [
   {
    "jugador": "Victor Wembanyama",
    "equipo": "San Antonio Spurs",
-   "valor": "4,3"
+   "valor": "3,8"
   },
   {
    "jugador": "Walker Kessler",
@@ -95,17 +95,17 @@
   {
    "jugador": "Donovan Clingan",
    "equipo": "Portland Trail Blazers",
-   "valor": "2,2"
+   "valor": "2,0"
   },
   {
-   "jugador": "Myles Turner",
-   "equipo": "Milwaukee Bucks",
-   "valor": "2,1"
+   "jugador": "Aday Mara",
+   "equipo": "Oklahoma City Thunder",
+   "valor": "1,7"
   },
   {
-   "jugador": "Mo Bamba",
-   "equipo": "Utah Jazz",
-   "valor": "1,8"
+   "jugador": "Anthony Davis",
+   "equipo": "Washington Wizards",
+   "valor": "1,5"
   }
  ],
  "robos": [
@@ -117,49 +117,49 @@
   {
    "jugador": "Matisse Thybulle",
    "equipo": "Los Angeles Lakers",
-   "valor": "2,2"
+   "valor": "2,3"
   },
   {
-   "jugador": "Christian Braun",
-   "equipo": "Denver Nuggets",
+   "jugador": "Cooper Flagg",
+   "equipo": "Dallas Mavericks",
    "valor": "2,2"
   },
   {
    "jugador": "Paul George",
    "equipo": "Boston Celtics",
-   "valor": "2,1"
+   "valor": "1,9"
   },
   {
-   "jugador": "Bam Adebayo",
-   "equipo": "Miami Heat",
-   "valor": "2,1"
+   "jugador": "Luka Dončić",
+   "equipo": "Los Angeles Lakers",
+   "valor": "1,8"
   }
  ],
  "triples": [
   {
    "jugador": "Luka Dončić",
    "equipo": "Los Angeles Lakers",
-   "valor": "5,4"
-  },
-  {
-   "jugador": "Stephen Curry",
-   "equipo": "Golden State Warriors",
-   "valor": "4,3"
+   "valor": "4,8"
   },
   {
    "jugador": "Desmond Bane",
    "equipo": "Orlando Magic",
-   "valor": "4,1"
+   "valor": "4,2"
   },
   {
    "jugador": "Klay Thompson",
    "equipo": "Miami Heat",
-   "valor": "4,0"
+   "valor": "3,6"
   },
   {
-   "jugador": "Duncan Robinson",
-   "equipo": "Detroit Pistons",
-   "valor": "3,9"
+   "jugador": "LaMelo Ball",
+   "equipo": "Minnesota Timberwolves",
+   "valor": "3,5"
+  },
+  {
+   "jugador": "Tristan Da Silva",
+   "equipo": "Orlando Magic",
+   "valor": "3,4"
   }
  ]
 }
