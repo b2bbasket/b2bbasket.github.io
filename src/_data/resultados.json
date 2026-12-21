@@ -99,6 +99,17 @@
    "fecha": "2026-12-20",
    "rl": "5-25",
    "rv": "15-13"
+  },
+  {
+   "local": "Los Angeles Clippers",
+   "al": "LAC",
+   "pl": 124,
+   "visitante": "Indiana Pacers",
+   "av": "IND",
+   "pv": 132,
+   "fecha": "2026-12-20",
+   "rl": "5-22",
+   "rv": "12-16"
   }
  ]
 }
