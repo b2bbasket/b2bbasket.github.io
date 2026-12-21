@@ -1,10 +1,10 @@
 {
- "actualizado": "20 de diciembre de 2026 (automático)",
+ "actualizado": "21 de diciembre de 2026 (automático)",
  "este": [
   {
    "equipo": "Atlanta Hawks",
    "v": 17,
-   "d": 10
+   "d": 11
   },
   {
    "equipo": "Boston Celtics",
@@ -13,7 +13,7 @@
   },
   {
    "equipo": "Brooklyn Nets",
-   "v": 9,
+   "v": 10,
    "d": 18
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "equipo": "Cleveland Cavaliers",
-   "v": 11,
+   "v": 12,
    "d": 17
   },
   {
@@ -43,7 +43,7 @@
   },
   {
    "equipo": "Miami Heat",
-   "v": 18,
+   "v": 19,
    "d": 9
   },
   {
@@ -68,13 +68,13 @@
   },
   {
    "equipo": "Toronto Raptors",
-   "v": 11,
+   "v": 12,
    "d": 16
   },
   {
    "equipo": "Washington Wizards",
    "v": 10,
-   "d": 18
+   "d": 19
   }
  ],
  "oeste": [
@@ -96,7 +96,7 @@
   {
    "equipo": "Houston Rockets",
    "v": 21,
-   "d": 7
+   "d": 8
   },
   {
    "equipo": "Los Angeles Clippers",
@@ -111,7 +111,7 @@
   {
    "equipo": "Memphis Grizzlies",
    "v": 19,
-   "d": 10
+   "d": 11
   },
   {
    "equipo": "Minnesota Timberwolves",
@@ -121,16 +121,16 @@
   {
    "equipo": "New Orleans Pelicans",
    "v": 8,
-   "d": 21
+   "d": 22
   },
   {
    "equipo": "Oklahoma City Thunder",
-   "v": 14,
+   "v": 15,
    "d": 13
   },
   {
    "equipo": "Phoenix Suns",
-   "v": 13,
+   "v": 14,
    "d": 14
   },
   {
@@ -141,17 +141,17 @@
   {
    "equipo": "Sacramento Kings",
    "v": 4,
-   "d": 22
+   "d": 23
   },
   {
    "equipo": "San Antonio Spurs",
-   "v": 23,
+   "v": 24,
    "d": 6
   },
   {
    "equipo": "Utah Jazz",
    "v": 7,
-   "d": 22
+   "d": 23
   }
  ]
 }

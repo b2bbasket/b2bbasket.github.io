@@ -1,49 +1,82 @@
 {
- "fecha": "Jornada NBA del 19 de diciembre de 2026",
+ "fecha": "Jornada NBA del 20 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Charlotte Hornets",
-   "al": "CHA",
+   "local": "Brooklyn Nets",
+   "al": "BKN",
+   "pl": 105,
+   "visitante": "Washington Wizards",
+   "av": "WAS",
+   "pv": 102,
+   "fecha": "2026-12-20",
+   "rl": "10-18",
+   "rv": "10-19"
+  },
+  {
+   "local": "Toronto Raptors",
+   "al": "TOR",
    "pl": 108,
-   "visitante": "Portland Trail Blazers",
-   "av": "POR",
-   "pv": 119,
-   "fecha": "2026-12-19",
-   "rl": "9-18",
-   "rv": "17-11"
+   "visitante": "Houston Rockets",
+   "av": "HOU",
+   "pv": 106,
+   "fecha": "2026-12-20",
+   "rl": "12-16",
+   "rv": "21-8"
+  },
+  {
+   "local": "Memphis Grizzlies",
+   "al": "MEM",
+   "pl": 96,
+   "visitante": "Phoenix Suns",
+   "av": "PHX",
+   "pv": 105,
+   "fecha": "2026-12-20",
+   "rl": "19-11",
+   "rv": "14-14"
+  },
+  {
+   "local": "Cleveland Cavaliers",
+   "al": "CLE",
+   "pl": 119,
+   "visitante": "Utah Jazz",
+   "av": "UTA",
+   "pv": 115,
+   "fecha": "2026-12-20",
+   "rl": "12-17",
+   "rv": "7-23"
+  },
+  {
+   "local": "Miami Heat",
+   "al": "MIA",
+   "pl": 119,
+   "visitante": "Sacramento Kings",
+   "av": "SAC",
+   "pv": 107,
+   "fecha": "2026-12-20",
+   "rl": "19-9",
+   "rv": "4-23"
   },
   {
    "local": "Atlanta Hawks",
    "al": "ATL",
-   "pl": 99,
-   "visitante": "Orlando Magic",
-   "av": "ORL",
-   "pv": 91,
-   "fecha": "2026-12-19",
-   "rl": "17-10",
-   "rv": "14-13"
+   "pl": 110,
+   "visitante": "Oklahoma City Thunder",
+   "av": "OKC",
+   "pv": 120,
+   "fecha": "2026-12-20",
+   "rl": "17-11",
+   "rv": "15-13"
   },
   {
-   "local": "Dallas Mavericks",
-   "al": "DAL",
-   "pl": 128,
-   "visitante": "Chicago Bulls",
-   "av": "CHI",
-   "pv": 107,
-   "fecha": "2026-12-19",
-   "rl": "16-11",
-   "rv": "12-16"
-  },
-  {
-   "local": "Denver Nuggets",
-   "al": "DEN",
-   "pl": 106,
-   "visitante": "Los Angeles Lakers",
-   "av": "LAL",
-   "pv": 114,
-   "fecha": "2026-12-19",
-   "rl": "14-12",
-   "rv": "22-6"
+   "local": "New Orleans Pelicans",
+   "al": "NOP",
+   "pl": 96,
+   "visitante": "San Antonio Spurs",
+   "av": "SAS",
+   "pv": 109,
+   "fecha": "2026-12-20",
+   "rl": "8-22",
+   "rv": "24-6"
   }
  ]
 }
