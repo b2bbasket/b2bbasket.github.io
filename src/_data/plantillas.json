@@ -1,185 +1,185 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-20T07:09:14.592Z",
+ "actualizado": "2026-12-21T07:09:38.496Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
    "entrenador": "Micah Nori",
-   "revisada": "2026-12-16T21:12:57Z",
+   "revisada": "2026-12-20T21:16:54Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Portland_Trail_Blazers_roster"
   },
   "TOR": {
    "equipo": "Toronto Raptors",
    "entrenador": "Darko Rajaković",
-   "revisada": "2026-12-16T21:14:50Z",
+   "revisada": "2026-12-21T02:04:37Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Toronto_Raptors_roster"
   },
   "BOS": {
    "equipo": "Boston Celtics",
    "entrenador": "Joe Mazzulla",
-   "revisada": "2026-12-18T02:33:02Z",
+   "revisada": "2026-12-20T20:53:57Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Boston_Celtics_roster"
   },
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-12-19T12:24:37Z",
+   "revisada": "2026-12-20T21:18:09Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
    "equipo": "Minnesota Timberwolves",
    "entrenador": "Chris Finch",
-   "revisada": "2026-12-19T12:21:12Z",
+   "revisada": "2026-12-20T21:04:48Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Minnesota_Timberwolves_roster"
   },
   "HOU": {
    "equipo": "Houston Rockets",
    "entrenador": "Ime Udoka",
-   "revisada": "2026-11-23T19:46:45Z",
+   "revisada": "2026-12-20T20:59:16Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Houston_Rockets_roster"
   },
   "CHA": {
    "equipo": "Charlotte Hornets",
    "entrenador": "Charles Lee",
-   "revisada": "2026-12-16T14:50:23Z",
+   "revisada": "2026-12-20T20:54:56Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Charlotte_Hornets_roster"
   },
   "SAC": {
    "equipo": "Sacramento Kings",
    "entrenador": "Mike Woodson",
-   "revisada": "2026-12-13T22:17:17Z",
+   "revisada": "2026-12-20T21:17:27Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Sacramento_Kings_roster"
   },
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-12-19T12:14:43Z",
+   "revisada": "2026-12-20T20:51:14Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
    "equipo": "New Orleans Pelicans",
    "entrenador": "Jamahl Mosley",
-   "revisada": "2026-12-14T06:43:51Z",
+   "revisada": "2026-12-20T21:05:50Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_Orleans_Pelicans_roster"
   },
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-12-16T21:15:55Z",
+   "revisada": "2026-12-20T21:20:41Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
    "equipo": "New York Knicks",
    "entrenador": "Mike Brown",
-   "revisada": "2026-12-16T21:08:53Z",
+   "revisada": "2026-12-20T21:09:24Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_York_Knicks_roster"
   },
   "GSW": {
    "equipo": "Golden State Warriors",
    "entrenador": "Steve Kerr",
-   "revisada": "2026-12-15T15:00:27Z",
+   "revisada": "2026-12-20T20:53:15Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Golden_State_Warriors_roster"
   },
   "LAL": {
    "equipo": "Los Angeles Lakers",
    "entrenador": "JJ Redick",
-   "revisada": "2026-12-16T21:06:03Z",
+   "revisada": "2026-12-20T21:01:56Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Lakers_roster"
   },
   "DAL": {
    "equipo": "Dallas Mavericks",
    "entrenador": "Dusty May",
-   "revisada": "2026-12-19T12:16:46Z",
+   "revisada": "2026-12-20T20:52:03Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Dallas_Mavericks_roster"
   },
   "ORL": {
    "equipo": "Orlando Magic",
    "entrenador": "Sean Sweeney",
-   "revisada": "2026-12-13T22:15:01Z",
+   "revisada": "2026-12-20T21:13:01Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Orlando_Magic_roster"
   },
   "MIA": {
    "equipo": "Miami Heat",
    "entrenador": "Erik Spoelstra",
-   "revisada": "2026-11-20T15:32:23Z",
+   "revisada": "2026-12-20T21:03:17Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Miami_Heat_roster"
   },
   "MEM": {
    "equipo": "Memphis Grizzlies",
    "entrenador": "Tuomas Iisalo",
-   "revisada": "2026-12-15T14:59:38Z",
+   "revisada": "2026-12-20T21:02:34Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Memphis_Grizzlies_roster"
   },
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-12-20T03:54:54Z",
+   "revisada": "2026-12-20T21:01:04Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
    "equipo": "Detroit Pistons",
    "entrenador": "J. B. Bickerstaff",
-   "revisada": "2026-12-17T07:13:26Z",
+   "revisada": "2026-12-20T20:58:11Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Detroit_Pistons_roster"
   },
   "PHI": {
    "equipo": "Philadelphia 76ers",
    "entrenador": "Nick Nurse",
-   "revisada": "2026-12-18T02:27:33Z",
+   "revisada": "2026-12-20T21:23:26Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Philadelphia_76ers_roster"
   },
   "PHX": {
    "equipo": "Phoenix Suns",
    "entrenador": "Jordan Ott",
-   "revisada": "2026-12-19T12:23:26Z",
+   "revisada": "2026-12-20T21:16:03Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Phoenix_Suns_roster"
   },
   "DEN": {
    "equipo": "Denver Nuggets",
    "entrenador": "David Adelman",
-   "revisada": "2026-12-19T12:17:33Z",
+   "revisada": "2026-12-20T20:57:10Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Denver_Nuggets_roster"
   },
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-12-19T19:17:10Z",
+   "revisada": "2026-12-20T21:12:02Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-19T12:20:28Z",
+   "revisada": "2026-12-20T21:04:05Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
    "equipo": "Brooklyn Nets",
    "entrenador": "Jordi Fernández",
-   "revisada": "2026-12-19T12:15:33Z",
+   "revisada": "2026-12-20T20:54:30Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Brooklyn_Nets_roster"
   },
   "CHI": {
    "equipo": "Chicago Bulls",
    "entrenador": "Tiago Splitter",
-   "revisada": "2026-12-16T21:01:30Z",
+   "revisada": "2026-12-20T20:55:45Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Chicago_Bulls_roster"
   },
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-12-19T12:19:06Z",
+   "revisada": "2026-12-20T21:00:09Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
    "equipo": "Cleveland Cavaliers",
    "entrenador": "Kenny Atkinson",
-   "revisada": "2026-12-16T21:02:22Z",
+   "revisada": "2026-12-20T20:56:31Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Cleveland_Cavaliers_roster"
   },
   "WAS": {
    "equipo": "Washington Wizards",
    "entrenador": "Adam Caporn",
-   "revisada": "2026-12-09T16:19:26Z",
+   "revisada": "2026-12-20T21:21:19Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Washington_Wizards_roster"
   }
  },
@@ -3630,7 +3630,7 @@
    "peso": 88,
    "nacimiento": "1992-03-23",
    "procedencia": "Duke",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -4878,7 +4878,7 @@
    "peso": 113,
    "nacimiento": "2003-11-18",
    "procedencia": "Memphis",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5315,7 +5315,7 @@
    "peso": 109,
    "nacimiento": "1990-03-04",
    "procedencia": "Michigan State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6169,7 +6169,7 @@
    "peso": 127,
    "nacimiento": "1993-07-20",
    "procedencia": "Pittsburgh",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Nueva Zelanda",
@@ -6311,6 +6311,38 @@
    "wikidata": "Q100922242",
    "foto": null,
    "slug": "ben-sheppard"
+  },
+  {
+   "nombre": "Blake Wesley",
+   "articulo": "Blake Wesley (basketball)",
+   "equipo": "Indiana Pacers",
+   "abr": "IND",
+   "dorsal": "8",
+   "pos": "G",
+   "posicion": "Base o escolta",
+   "altura": 1.93,
+   "peso": 86,
+   "nacimiento": "2003-03-16",
+   "procedencia": "Notre Dame",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "South Bend, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Blake_Wesley_(basketball)",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Blake_Wesley",
+   "wikidata": "Q110888255",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Blake_Wesley.jpg/500px-Blake_Wesley.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Blake_Wesley.jpg",
+    "autor": "Rodrigo Peña Cortés",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+   },
+   "slug": "blake-wesley"
   },
   {
    "nombre": "Braden Smith",
@@ -6760,7 +6792,7 @@
    "peso": 107,
    "nacimiento": "1995-09-16",
    "procedencia": "Arizona",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -7228,7 +7260,7 @@
    "peso": 110,
    "nacimiento": "2003-03-14",
    "procedencia": "Penn State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Suiza",
@@ -8219,7 +8251,7 @@
    "peso": 108,
    "nacimiento": "2000-03-21",
    "procedencia": "Boston College",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Países Bajos",
@@ -9041,7 +9073,7 @@
    "peso": 93,
    "nacimiento": "1994-08-25",
    "procedencia": "Michigan",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9344,7 +9376,7 @@
    "peso": 94,
    "nacimiento": "2006-12-10",
    "procedencia": "Tennessee",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -12769,7 +12801,7 @@
    "peso": 88,
    "nacimiento": "1999-06-25",
    "procedencia": "Villanova",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -12865,7 +12897,7 @@
    "peso": 102,
    "nacimiento": "1996-01-22",
    "procedencia": "Oregon",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
@@ -13091,7 +13123,7 @@
    "peso": 93,
    "nacimiento": "1996-06-24",
    "procedencia": "Duke",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -13554,7 +13586,7 @@
    "peso": 100,
    "nacimiento": "1990-06-12",
    "procedencia": "UCLA",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14785,7 +14817,7 @@
    "peso": 103,
    "nacimiento": "1992-07-15",
    "procedencia": "Tennessee",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15035,7 +15067,7 @@
    "peso": 115,
    "nacimiento": "1995-10-15",
    "procedencia": "Utah",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Austria",
@@ -15150,38 +15182,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
    "slug": "kawhi-leonard"
-  },
-  {
-   "nombre": "Kevin McCullar Jr.",
-   "articulo": "Kevin McCullar Jr.",
-   "equipo": "Toronto Raptors",
-   "abr": "TOR",
-   "dorsal": "11",
-   "pos": "G",
-   "posicion": "Base o escolta",
-   "altura": 1.98,
-   "peso": 95,
-   "nacimiento": "2001-03-15",
-   "procedencia": "Kansas",
-   "lesionado": false,
-   "doble_via": true,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "San Antonio, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Kevin_McCullar_Jr.",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Kevin_McCullar_Jr.",
-   "wikidata": "Q100881976",
-   "foto": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Kevin_McCullar_Jr.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Kevin_McCullar_Jr.jpg",
-    "autor": "Kevindudes",
-    "licencia": "CC0",
-    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-   },
-   "slug": "kevin-mccullar-jr"
   },
   {
    "nombre": "Kyle Anderson",
@@ -15316,7 +15316,7 @@
    "peso": 108,
    "nacimiento": "2001-08-01",
    "procedencia": "Florida State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15367,6 +15367,32 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
    },
    "slug": "trayce-jackson-davis"
+  },
+  {
+   "nombre": "Tyreke Key",
+   "articulo": "Tyreke Key",
+   "equipo": "Toronto Raptors",
+   "abr": "TOR",
+   "dorsal": "11",
+   "pos": "G",
+   "posicion": "Base o escolta",
+   "altura": 1.85,
+   "peso": 94,
+   "nacimiento": "1998-10-29",
+   "procedencia": "Tennessee",
+   "lesionado": false,
+   "doble_via": true,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Celina, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Tyreke_Key",
+   "wikipedia_es": "",
+   "wikidata": "Q100870181",
+   "foto": null,
+   "slug": "tyreke-key"
   },
   {
    "nombre": "Ace Bailey",
@@ -16390,7 +16416,7 @@
    "peso": 86,
    "nacimiento": "2006-03-07",
    "procedencia": "Texas",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
