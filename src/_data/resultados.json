@@ -77,6 +77,28 @@
    "fecha": "2026-12-20",
    "rl": "8-22",
    "rv": "24-6"
+  },
+  {
+   "local": "Boston Celtics",
+   "al": "BOS",
+   "pl": 118,
+   "visitante": "Detroit Pistons",
+   "av": "DET",
+   "pv": 115,
+   "fecha": "2026-12-20",
+   "rl": "21-8",
+   "rv": "16-12"
+  },
+  {
+   "local": "Milwaukee Bucks",
+   "al": "MIL",
+   "pl": 101,
+   "visitante": "Golden State Warriors",
+   "av": "GSW",
+   "pv": 116,
+   "fecha": "2026-12-20",
+   "rl": "5-25",
+   "rv": "15-13"
   }
  ]
 }
