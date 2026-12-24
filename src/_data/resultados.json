@@ -1,38 +1,104 @@
 {
- "fecha": "Jornada NBA del 22 de diciembre de 2026",
+ "fecha": "Jornada NBA del 23 de diciembre de 2026",
  "partidos": [
+  {
+   "local": "Atlanta Hawks",
+   "al": "ATL",
+   "pl": 129,
+   "visitante": "Detroit Pistons",
+   "av": "DET",
+   "pv": 102,
+   "fecha": "2026-12-23",
+   "rl": "18-11",
+   "rv": "17-13"
+  },
+  {
+   "local": "Orlando Magic",
+   "al": "ORL",
+   "pl": 114,
+   "visitante": "Charlotte Hornets",
+   "av": "CHA",
+   "pv": 129,
+   "fecha": "2026-12-23",
+   "rl": "15-14",
+   "rv": "11-18"
+  },
   {
    "local": "Washington Wizards",
    "al": "WAS",
-   "pl": 109,
-   "visitante": "Toronto Raptors",
-   "av": "TOR",
-   "pv": 102,
-   "fecha": "2026-12-22",
+   "pl": 112,
+   "visitante": "Cleveland Cavaliers",
+   "av": "CLE",
+   "pv": 125,
+   "fecha": "2026-12-23",
+   "rl": "11-20",
+   "rv": "14-17"
+  },
+  {
+   "local": "Boston Celtics",
+   "al": "BOS",
+   "pl": 107,
+   "visitante": "Portland Trail Blazers",
+   "av": "POR",
+   "pv": 104,
+   "fecha": "2026-12-23",
+   "rl": "22-8",
+   "rv": "17-13"
+  },
+  {
+   "local": "Brooklyn Nets",
+   "al": "BKN",
+   "pl": 90,
+   "visitante": "San Antonio Spurs",
+   "av": "SAS",
+   "pv": 94,
+   "fecha": "2026-12-23",
    "rl": "11-19",
-   "rv": "12-17"
+   "rv": "26-6"
   },
   {
-   "local": "Oklahoma City Thunder",
-   "al": "OKC",
-   "pl": 117,
-   "visitante": "Detroit Pistons",
-   "av": "DET",
+   "local": "Miami Heat",
+   "al": "MIA",
+   "pl": 110,
+   "visitante": "Chicago Bulls",
+   "av": "CHI",
+   "pv": 143,
+   "fecha": "2026-12-23",
+   "rl": "20-10",
+   "rv": "13-17"
+  },
+  {
+   "local": "New York Knicks",
+   "al": "NYK",
+   "pl": 114,
+   "visitante": "Utah Jazz",
+   "av": "UTA",
    "pv": 127,
-   "fecha": "2026-12-22",
-   "rl": "15-14",
-   "rv": "17-12"
+   "fecha": "2026-12-23",
+   "rl": "15-15",
+   "rv": "8-23"
   },
   {
-   "local": "Golden State Warriors",
-   "al": "GSW",
-   "pl": 118,
-   "visitante": "Dallas Mavericks",
-   "av": "DAL",
-   "pv": 128,
-   "fecha": "2026-12-22",
-   "rl": "15-14",
-   "rv": "17-11"
+   "local": "Philadelphia 76ers",
+   "al": "PHI",
+   "pl": 97,
+   "visitante": "Houston Rockets",
+   "av": "HOU",
+   "pv": 124,
+   "fecha": "2026-12-23",
+   "rl": "19-11",
+   "rv": "22-8"
+  },
+  {
+   "local": "New Orleans Pelicans",
+   "al": "NOP",
+   "pl": 98,
+   "visitante": "Oklahoma City Thunder",
+   "av": "OKC",
+   "pv": 108,
+   "fecha": "2026-12-23",
+   "rl": "8-24",
+   "rv": "16-14"
   }
  ]
 }
