@@ -154,6 +154,17 @@
    "fecha": "2026-12-23",
    "rl": "4-25",
    "rv": "18-11"
+  },
+  {
+   "local": "Los Angeles Clippers",
+   "al": "LAC",
+   "pl": 114,
+   "visitante": "Golden State Warriors",
+   "av": "GSW",
+   "pv": 109,
+   "fecha": "2026-12-23",
+   "rl": "6-23",
+   "rv": "15-15"
   }
  ]
 }
