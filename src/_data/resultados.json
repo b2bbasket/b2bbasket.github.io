@@ -1,170 +1,27 @@
 {
- "fecha": "Jornada NBA del 23 de diciembre de 2026",
+ "fecha": "Jornada NBA del 25 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Atlanta Hawks",
-   "al": "ATL",
-   "pl": 129,
-   "visitante": "Detroit Pistons",
-   "av": "DET",
-   "pv": 102,
-   "fecha": "2026-12-23",
-   "rl": "18-11",
-   "rv": "17-13"
-  },
-  {
-   "local": "Orlando Magic",
-   "al": "ORL",
-   "pl": 114,
-   "visitante": "Charlotte Hornets",
-   "av": "CHA",
-   "pv": 129,
-   "fecha": "2026-12-23",
-   "rl": "15-14",
-   "rv": "11-18"
-  },
-  {
-   "local": "Washington Wizards",
-   "al": "WAS",
-   "pl": 112,
-   "visitante": "Cleveland Cavaliers",
-   "av": "CLE",
-   "pv": 125,
-   "fecha": "2026-12-23",
-   "rl": "11-20",
-   "rv": "14-17"
+   "local": "New York Knicks",
+   "al": "NYK",
+   "pl": 91,
+   "visitante": "San Antonio Spurs",
+   "av": "SAS",
+   "pv": 93,
+   "fecha": "2026-12-25",
+   "rl": "15-16",
+   "rv": "27-6"
   },
   {
    "local": "Boston Celtics",
    "al": "BOS",
-   "pl": 107,
-   "visitante": "Portland Trail Blazers",
-   "av": "POR",
-   "pv": 104,
-   "fecha": "2026-12-23",
-   "rl": "22-8",
-   "rv": "17-13"
-  },
-  {
-   "local": "Brooklyn Nets",
-   "al": "BKN",
-   "pl": 90,
-   "visitante": "San Antonio Spurs",
-   "av": "SAS",
-   "pv": 94,
-   "fecha": "2026-12-23",
-   "rl": "11-19",
-   "rv": "26-6"
-  },
-  {
-   "local": "Miami Heat",
-   "al": "MIA",
-   "pl": 110,
-   "visitante": "Chicago Bulls",
-   "av": "CHI",
-   "pv": 143,
-   "fecha": "2026-12-23",
-   "rl": "20-10",
-   "rv": "13-17"
-  },
-  {
-   "local": "New York Knicks",
-   "al": "NYK",
-   "pl": 114,
-   "visitante": "Utah Jazz",
-   "av": "UTA",
-   "pv": 127,
-   "fecha": "2026-12-23",
-   "rl": "15-15",
-   "rv": "8-23"
-  },
-  {
-   "local": "Philadelphia 76ers",
-   "al": "PHI",
-   "pl": 97,
-   "visitante": "Houston Rockets",
-   "av": "HOU",
-   "pv": 124,
-   "fecha": "2026-12-23",
-   "rl": "19-11",
-   "rv": "22-8"
-  },
-  {
-   "local": "Memphis Grizzlies",
-   "al": "MEM",
-   "pl": 141,
-   "visitante": "Toronto Raptors",
-   "av": "TOR",
-   "pv": 104,
-   "fecha": "2026-12-23",
-   "rl": "21-11",
-   "rv": "12-18"
-  },
-  {
-   "local": "Milwaukee Bucks",
-   "al": "MIL",
-   "pl": 96,
-   "visitante": "Minnesota Timberwolves",
-   "av": "MIN",
-   "pv": 104,
-   "fecha": "2026-12-23",
-   "rl": "5-27",
-   "rv": "21-10"
-  },
-  {
-   "local": "New Orleans Pelicans",
-   "al": "NOP",
-   "pl": 98,
-   "visitante": "Oklahoma City Thunder",
-   "av": "OKC",
-   "pv": 108,
-   "fecha": "2026-12-23",
-   "rl": "8-24",
-   "rv": "16-14"
-  },
-  {
-   "local": "Phoenix Suns",
-   "al": "PHX",
-   "pl": 82,
-   "visitante": "Indiana Pacers",
-   "av": "IND",
-   "pv": 111,
-   "fecha": "2026-12-23",
-   "rl": "15-15",
-   "rv": "13-17"
-  },
-  {
-   "local": "Los Angeles Lakers",
-   "al": "LAL",
-   "pl": 110,
-   "visitante": "Denver Nuggets",
-   "av": "DEN",
-   "pv": 132,
-   "fecha": "2026-12-23",
-   "rl": "23-7",
-   "rv": "16-12"
-  },
-  {
-   "local": "Sacramento Kings",
-   "al": "SAC",
-   "pl": 111,
-   "visitante": "Dallas Mavericks",
-   "av": "DAL",
-   "pv": 117,
-   "fecha": "2026-12-23",
-   "rl": "4-25",
-   "rv": "18-11"
-  },
-  {
-   "local": "Los Angeles Clippers",
-   "al": "LAC",
-   "pl": 114,
-   "visitante": "Golden State Warriors",
-   "av": "GSW",
-   "pv": 109,
-   "fecha": "2026-12-23",
-   "rl": "6-23",
-   "rv": "15-15"
+   "pl": 131,
+   "visitante": "Miami Heat",
+   "av": "MIA",
+   "pv": 85,
+   "fecha": "2026-12-25",
+   "rl": "23-8",
+   "rv": "20-11"
   }
  ]
 }
