@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-24T07:04:19.957Z",
+ "actualizado": "2026-12-25T07:13:05.281Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -41,7 +41,7 @@
   "CHA": {
    "equipo": "Charlotte Hornets",
    "entrenador": "Charles Lee",
-   "revisada": "2026-12-24T01:25:20Z",
+   "revisada": "2026-12-24T13:51:16Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Charlotte_Hornets_roster"
   },
   "SAC": {
@@ -161,7 +161,7 @@
   "CHI": {
    "equipo": "Chicago Bulls",
    "entrenador": "Tiago Splitter",
-   "revisada": "2026-12-22T18:39:57Z",
+   "revisada": "2026-12-25T02:14:18Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Chicago_Bulls_roster"
   },
   "IND": {
@@ -2127,7 +2127,7 @@
    "procedencia": "UConn",
    "lesionado": false,
    "doble_via": false,
-   "g_league": true,
+   "g_league": false,
    "pais": "Estados Unidos",
    "paises": [
     "Estados Unidos"
@@ -2466,32 +2466,6 @@
    "wikidata": "Q130363048",
    "foto": null,
    "slug": "dailyn-swain"
-  },
-  {
-   "nombre": "Drew Peterson",
-   "articulo": "Drew Peterson (basketball)",
-   "equipo": "Chicago Bulls",
-   "abr": "CHI",
-   "dorsal": "13",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
-   "altura": 2.03,
-   "peso": 93,
-   "nacimiento": "1999-11-09",
-   "procedencia": "USC",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Libertyville, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Drew_Peterson_(basketball)",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Drew_Peterson",
-   "wikidata": "Q100899914",
-   "foto": null,
-   "slug": "drew-peterson"
   },
   {
    "nombre": "Isaac Okoro",
@@ -6120,7 +6094,7 @@
    ],
    "lugar": "Filadelfia, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Quadir_Copeland",
-   "wikipedia_es": "",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Quadir_Copeland",
    "wikidata": "Q123248762",
    "foto": null,
    "slug": "quadir-copeland"
@@ -15397,7 +15371,7 @@
    ],
    "lugar": "Celina, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Tyreke_Key",
-   "wikipedia_es": "",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Tyreke_Key",
    "wikidata": "Q100870181",
    "foto": null,
    "slug": "tyreke-key"
