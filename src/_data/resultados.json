@@ -22,6 +22,28 @@
    "fecha": "2026-12-25",
    "rl": "23-8",
    "rv": "20-11"
+  },
+  {
+   "local": "Los Angeles Lakers",
+   "al": "LAL",
+   "pl": 104,
+   "visitante": "Philadelphia 76ers",
+   "av": "PHI",
+   "pv": 126,
+   "fecha": "2026-12-25",
+   "rl": "23-8",
+   "rv": "20-11"
+  },
+  {
+   "local": "Minnesota Timberwolves",
+   "al": "MIN",
+   "pl": 107,
+   "visitante": "Oklahoma City Thunder",
+   "av": "OKC",
+   "pv": 114,
+   "fecha": "2026-12-25",
+   "rl": "21-11",
+   "rv": "17-14"
   }
  ]
 }
