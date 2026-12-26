@@ -1,60 +1,16 @@
 {
- "fecha": "Jornada NBA del 25 de diciembre de 2026",
+ "fecha": "Jornada NBA del 26 de diciembre de 2026",
  "partidos": [
   {
-   "local": "New York Knicks",
-   "al": "NYK",
-   "pl": 91,
-   "visitante": "San Antonio Spurs",
-   "av": "SAS",
-   "pv": 93,
-   "fecha": "2026-12-25",
-   "rl": "15-16",
-   "rv": "27-6"
-  },
-  {
-   "local": "Boston Celtics",
-   "al": "BOS",
-   "pl": 131,
-   "visitante": "Miami Heat",
-   "av": "MIA",
-   "pv": 85,
-   "fecha": "2026-12-25",
-   "rl": "23-8",
-   "rv": "20-11"
-  },
-  {
-   "local": "Los Angeles Lakers",
-   "al": "LAL",
-   "pl": 104,
-   "visitante": "Philadelphia 76ers",
-   "av": "PHI",
-   "pv": 126,
-   "fecha": "2026-12-25",
-   "rl": "23-8",
-   "rv": "20-11"
-  },
-  {
-   "local": "Minnesota Timberwolves",
-   "al": "MIN",
-   "pl": 107,
-   "visitante": "Oklahoma City Thunder",
-   "av": "OKC",
-   "pv": 114,
-   "fecha": "2026-12-25",
-   "rl": "21-11",
+   "local": "Washington Wizards",
+   "al": "WAS",
+   "pl": 123,
+   "visitante": "Portland Trail Blazers",
+   "av": "POR",
+   "pv": 113,
+   "fecha": "2026-12-26",
+   "rl": "12-20",
    "rv": "17-14"
-  },
-  {
-   "local": "Golden State Warriors",
-   "al": "GSW",
-   "pl": 108,
-   "visitante": "Denver Nuggets",
-   "av": "DEN",
-   "pv": 116,
-   "fecha": "2026-12-25",
-   "rl": "15-16",
-   "rv": "17-12"
   }
  ]
 }
