@@ -44,6 +44,17 @@
    "fecha": "2026-12-25",
    "rl": "21-11",
    "rv": "17-14"
+  },
+  {
+   "local": "Golden State Warriors",
+   "al": "GSW",
+   "pl": 108,
+   "visitante": "Denver Nuggets",
+   "av": "DEN",
+   "pv": 116,
+   "fecha": "2026-12-25",
+   "rl": "15-16",
+   "rv": "17-12"
   }
  ]
 }
