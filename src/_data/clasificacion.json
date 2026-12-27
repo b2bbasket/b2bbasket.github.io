@@ -24,7 +24,7 @@
   {
    "equipo": "Chicago Bulls",
    "v": 13,
-   "d": 17
+   "d": 18
   },
   {
    "equipo": "Cleveland Cavaliers",
@@ -33,7 +33,7 @@
   },
   {
    "equipo": "Detroit Pistons",
-   "v": 17,
+   "v": 18,
    "d": 13
   },
   {
@@ -80,7 +80,7 @@
  "oeste": [
   {
    "equipo": "Dallas Mavericks",
-   "v": 18,
+   "v": 19,
    "d": 11
   },
   {
@@ -101,7 +101,7 @@
   {
    "equipo": "Los Angeles Clippers",
    "v": 6,
-   "d": 23
+   "d": 24
   },
   {
    "equipo": "Los Angeles Lakers",
@@ -110,7 +110,7 @@
   },
   {
    "equipo": "Memphis Grizzlies",
-   "v": 21,
+   "v": 22,
    "d": 11
   },
   {
@@ -131,7 +131,7 @@
   {
    "equipo": "Phoenix Suns",
    "v": 15,
-   "d": 15
+   "d": 16
   },
   {
    "equipo": "Portland Trail Blazers",

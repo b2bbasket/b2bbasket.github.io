@@ -55,6 +55,39 @@
    "fecha": "2026-12-26",
    "rl": "16-14",
    "rv": "12-19"
+  },
+  {
+   "local": "Chicago Bulls",
+   "al": "CHI",
+   "pl": 106,
+   "visitante": "Detroit Pistons",
+   "av": "DET",
+   "pv": 115,
+   "fecha": "2026-12-26",
+   "rl": "13-18",
+   "rv": "18-13"
+  },
+  {
+   "local": "Dallas Mavericks",
+   "al": "DAL",
+   "pl": 117,
+   "visitante": "Phoenix Suns",
+   "av": "PHX",
+   "pv": 109,
+   "fecha": "2026-12-26",
+   "rl": "19-11",
+   "rv": "15-16"
+  },
+  {
+   "local": "Los Angeles Clippers",
+   "al": "LAC",
+   "pl": 100,
+   "visitante": "Memphis Grizzlies",
+   "av": "MEM",
+   "pv": 122,
+   "fecha": "2026-12-26",
+   "rl": "6-24",
+   "rv": "22-11"
   }
  ]
 }
