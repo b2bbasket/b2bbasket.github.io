@@ -44,6 +44,17 @@
    "fecha": "2026-12-26",
    "rl": "12-19",
    "rv": "8-25"
+  },
+  {
+   "local": "Orlando Magic",
+   "al": "ORL",
+   "pl": 94,
+   "visitante": "Toronto Raptors",
+   "av": "TOR",
+   "pv": 84,
+   "fecha": "2026-12-26",
+   "rl": "16-14",
+   "rv": "12-19"
   }
  ]
 }
