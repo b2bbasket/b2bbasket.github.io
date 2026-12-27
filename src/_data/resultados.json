@@ -1,93 +1,16 @@
 {
- "fecha": "Jornada NBA del 26 de diciembre de 2026",
+ "fecha": "Jornada NBA del 27 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Washington Wizards",
-   "al": "WAS",
-   "pl": 123,
-   "visitante": "Portland Trail Blazers",
-   "av": "POR",
-   "pv": 113,
-   "fecha": "2026-12-26",
-   "rl": "12-20",
-   "rv": "17-14"
-  },
-  {
-   "local": "Atlanta Hawks",
-   "al": "ATL",
-   "pl": 107,
-   "visitante": "Charlotte Hornets",
-   "av": "CHA",
-   "pv": 111,
-   "fecha": "2026-12-26",
-   "rl": "18-12",
-   "rv": "12-18"
-  },
-  {
-   "local": "Utah Jazz",
-   "al": "UTA",
-   "pl": 114,
-   "visitante": "Indiana Pacers",
-   "av": "IND",
-   "pv": 118,
-   "fecha": "2026-12-26",
-   "rl": "8-24",
-   "rv": "14-17"
-  },
-  {
-   "local": "Brooklyn Nets",
-   "al": "BKN",
-   "pl": 113,
-   "visitante": "New Orleans Pelicans",
-   "av": "NOP",
-   "pv": 110,
-   "fecha": "2026-12-26",
-   "rl": "12-19",
-   "rv": "8-25"
-  },
-  {
-   "local": "Orlando Magic",
-   "al": "ORL",
-   "pl": 94,
-   "visitante": "Toronto Raptors",
-   "av": "TOR",
-   "pv": 84,
-   "fecha": "2026-12-26",
-   "rl": "16-14",
-   "rv": "12-19"
-  },
-  {
-   "local": "Chicago Bulls",
-   "al": "CHI",
-   "pl": 106,
-   "visitante": "Detroit Pistons",
-   "av": "DET",
-   "pv": 115,
-   "fecha": "2026-12-26",
-   "rl": "13-18",
-   "rv": "18-13"
-  },
-  {
-   "local": "Dallas Mavericks",
-   "al": "DAL",
-   "pl": 117,
-   "visitante": "Phoenix Suns",
-   "av": "PHX",
-   "pv": 109,
-   "fecha": "2026-12-26",
-   "rl": "19-11",
-   "rv": "15-16"
-  },
-  {
-   "local": "Los Angeles Clippers",
-   "al": "LAC",
-   "pl": 100,
-   "visitante": "Memphis Grizzlies",
-   "av": "MEM",
-   "pv": 122,
-   "fecha": "2026-12-26",
-   "rl": "6-24",
-   "rv": "22-11"
+   "local": "Houston Rockets",
+   "al": "HOU",
+   "pl": 102,
+   "visitante": "Oklahoma City Thunder",
+   "av": "OKC",
+   "pv": 119,
+   "fecha": "2026-12-27",
+   "rl": "22-9",
+   "rv": "18-14"
   }
  ]
 }
