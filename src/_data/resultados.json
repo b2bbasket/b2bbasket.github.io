@@ -11,6 +11,127 @@
    "fecha": "2026-12-27",
    "rl": "22-9",
    "rv": "18-14"
+  },
+  {
+   "local": "Cleveland Cavaliers",
+   "al": "CLE",
+   "pl": 123,
+   "visitante": "Washington Wizards",
+   "av": "WAS",
+   "pv": 104,
+   "fecha": "2026-12-27",
+   "rl": "15-17",
+   "rv": "12-21"
+  },
+  {
+   "local": "Miami Heat",
+   "al": "MIA",
+   "pl": 123,
+   "visitante": "Charlotte Hornets",
+   "av": "CHA",
+   "pv": 129,
+   "fecha": "2026-12-27",
+   "rl": "20-12",
+   "rv": "13-18"
+  },
+  {
+   "local": "New York Knicks",
+   "al": "NYK",
+   "pl": 115,
+   "visitante": "Brooklyn Nets",
+   "av": "BKN",
+   "pv": 106,
+   "fecha": "2026-12-27",
+   "rl": "16-16",
+   "rv": "12-20"
+  },
+  {
+   "local": "Orlando Magic",
+   "al": "ORL",
+   "pl": 113,
+   "visitante": "Milwaukee Bucks",
+   "av": "MIL",
+   "pv": 92,
+   "fecha": "2026-12-27",
+   "rl": "17-14",
+   "rv": "5-28"
+  },
+  {
+   "local": "Sacramento Kings",
+   "al": "SAC",
+   "pl": 117,
+   "visitante": "Utah Jazz",
+   "av": "UTA",
+   "pv": 122,
+   "fecha": "2026-12-27",
+   "rl": "4-26",
+   "rv": "9-24"
+  },
+  {
+   "local": "Detroit Pistons",
+   "al": "DET",
+   "pl": 104,
+   "visitante": "Portland Trail Blazers",
+   "av": "POR",
+   "pv": 97,
+   "fecha": "2026-12-27",
+   "rl": "19-13",
+   "rv": "17-15"
+  },
+  {
+   "local": "San Antonio Spurs",
+   "al": "SAS",
+   "pl": 132,
+   "visitante": "Atlanta Hawks",
+   "av": "ATL",
+   "pv": 96,
+   "fecha": "2026-12-27",
+   "rl": "28-6",
+   "rv": "18-13"
+  },
+  {
+   "local": "Denver Nuggets",
+   "al": "DEN",
+   "pl": 125,
+   "visitante": "Indiana Pacers",
+   "av": "IND",
+   "pv": 102,
+   "fecha": "2026-12-27",
+   "rl": "18-12",
+   "rv": "14-18"
+  },
+  {
+   "local": "Golden State Warriors",
+   "al": "GSW",
+   "pl": 105,
+   "visitante": "Minnesota Timberwolves",
+   "av": "MIN",
+   "pv": 104,
+   "fecha": "2026-12-27",
+   "rl": "16-16",
+   "rv": "21-12"
+  },
+  {
+   "local": "Los Angeles Clippers",
+   "al": "LAC",
+   "pl": 117,
+   "visitante": "Philadelphia 76ers",
+   "av": "PHI",
+   "pv": 119,
+   "fecha": "2026-12-27",
+   "rl": "6-25",
+   "rv": "21-11"
+  },
+  {
+   "local": "Los Angeles Lakers",
+   "al": "LAL",
+   "pl": 110,
+   "visitante": "Memphis Grizzlies",
+   "av": "MEM",
+   "pv": 98,
+   "fecha": "2026-12-27",
+   "rl": "24-8",
+   "rv": "22-12"
   }
  ]
 }

@@ -4,7 +4,7 @@
   {
    "equipo": "Atlanta Hawks",
    "v": 18,
-   "d": 12
+   "d": 13
   },
   {
    "equipo": "Boston Celtics",
@@ -14,11 +14,11 @@
   {
    "equipo": "Brooklyn Nets",
    "v": 12,
-   "d": 19
+   "d": 20
   },
   {
    "equipo": "Charlotte Hornets",
-   "v": 12,
+   "v": 13,
    "d": 18
   },
   {
@@ -28,42 +28,42 @@
   },
   {
    "equipo": "Cleveland Cavaliers",
-   "v": 14,
+   "v": 15,
    "d": 17
   },
   {
    "equipo": "Detroit Pistons",
-   "v": 18,
+   "v": 19,
    "d": 13
   },
   {
    "equipo": "Indiana Pacers",
    "v": 14,
-   "d": 17
+   "d": 18
   },
   {
    "equipo": "Miami Heat",
    "v": 20,
-   "d": 11
+   "d": 12
   },
   {
    "equipo": "Milwaukee Bucks",
    "v": 5,
-   "d": 27
+   "d": 28
   },
   {
    "equipo": "New York Knicks",
-   "v": 15,
+   "v": 16,
    "d": 16
   },
   {
    "equipo": "Orlando Magic",
-   "v": 16,
+   "v": 17,
    "d": 14
   },
   {
    "equipo": "Philadelphia 76ers",
-   "v": 20,
+   "v": 21,
    "d": 11
   },
   {
@@ -74,7 +74,7 @@
   {
    "equipo": "Washington Wizards",
    "v": 12,
-   "d": 20
+   "d": 21
   }
  ],
  "oeste": [
@@ -85,12 +85,12 @@
   },
   {
    "equipo": "Denver Nuggets",
-   "v": 17,
+   "v": 18,
    "d": 12
   },
   {
    "equipo": "Golden State Warriors",
-   "v": 15,
+   "v": 16,
    "d": 16
   },
   {
@@ -101,22 +101,22 @@
   {
    "equipo": "Los Angeles Clippers",
    "v": 6,
-   "d": 24
+   "d": 25
   },
   {
    "equipo": "Los Angeles Lakers",
-   "v": 23,
+   "v": 24,
    "d": 8
   },
   {
    "equipo": "Memphis Grizzlies",
    "v": 22,
-   "d": 11
+   "d": 12
   },
   {
    "equipo": "Minnesota Timberwolves",
    "v": 21,
-   "d": 11
+   "d": 12
   },
   {
    "equipo": "New Orleans Pelicans",
@@ -136,21 +136,21 @@
   {
    "equipo": "Portland Trail Blazers",
    "v": 17,
-   "d": 14
+   "d": 15
   },
   {
    "equipo": "Sacramento Kings",
    "v": 4,
-   "d": 25
+   "d": 26
   },
   {
    "equipo": "San Antonio Spurs",
-   "v": 27,
+   "v": 28,
    "d": 6
   },
   {
    "equipo": "Utah Jazz",
-   "v": 8,
+   "v": 9,
    "d": 24
   }
  ]
