@@ -11,6 +11,28 @@
    "fecha": "2026-12-28",
    "rl": "13-19",
    "rv": "8-26"
+  },
+  {
+   "local": "Boston Celtics",
+   "al": "BOS",
+   "pl": 134,
+   "visitante": "Cleveland Cavaliers",
+   "av": "CLE",
+   "pv": 120,
+   "fecha": "2026-12-28",
+   "rl": "24-8",
+   "rv": "15-18"
+  },
+  {
+   "local": "Phoenix Suns",
+   "al": "PHX",
+   "pl": 110,
+   "visitante": "Golden State Warriors",
+   "av": "GSW",
+   "pv": 107,
+   "fecha": "2026-12-28",
+   "rl": "16-16",
+   "rv": "16-17"
   }
  ]
 }
