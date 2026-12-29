@@ -1,11 +1,11 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-28T07:06:39.237Z",
+ "actualizado": "2026-12-29T07:04:46.758Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
    "entrenador": "Micah Nori",
-   "revisada": "2026-12-27T22:01:30Z",
+   "revisada": "2026-12-28T22:17:35Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Portland_Trail_Blazers_roster"
   },
   "TOR": {
@@ -17,19 +17,19 @@
   "BOS": {
    "equipo": "Boston Celtics",
    "entrenador": "Joe Mazzulla",
-   "revisada": "2026-12-27T21:48:16Z",
+   "revisada": "2026-12-28T22:07:37Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Boston_Celtics_roster"
   },
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-12-27T21:59:31Z",
+   "revisada": "2026-12-28T22:19:16Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
    "equipo": "Minnesota Timberwolves",
    "entrenador": "Chris Finch",
-   "revisada": "2026-12-27T22:04:09Z",
+   "revisada": "2026-12-28T22:14:57Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Minnesota_Timberwolves_roster"
   },
   "HOU": {
@@ -41,19 +41,19 @@
   "CHA": {
    "equipo": "Charlotte Hornets",
    "entrenador": "Charles Lee",
-   "revisada": "2026-12-27T21:48:50Z",
+   "revisada": "2026-12-28T22:08:17Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Charlotte_Hornets_roster"
   },
   "SAC": {
    "equipo": "Sacramento Kings",
    "entrenador": "Mike Woodson",
-   "revisada": "2026-12-26T15:33:58Z",
+   "revisada": "2026-12-28T22:18:41Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Sacramento_Kings_roster"
   },
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-12-27T21:46:49Z",
+   "revisada": "2026-12-28T22:06:29Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
@@ -65,7 +65,7 @@
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-12-27T22:00:42Z",
+   "revisada": "2026-12-28T22:19:50Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
@@ -77,7 +77,7 @@
   "GSW": {
    "equipo": "Golden State Warriors",
    "entrenador": "Steve Kerr",
-   "revisada": "2026-12-26T15:31:56Z",
+   "revisada": "2026-12-28T22:11:35Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Golden_State_Warriors_roster"
   },
   "LAL": {
@@ -101,7 +101,7 @@
   "MIA": {
    "equipo": "Miami Heat",
    "entrenador": "Erik Spoelstra",
-   "revisada": "2026-12-20T21:03:17Z",
+   "revisada": "2026-12-28T22:15:33Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Miami_Heat_roster"
   },
   "MEM": {
@@ -113,19 +113,19 @@
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-12-27T21:53:28Z",
+   "revisada": "2026-12-28T22:13:11Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
    "equipo": "Detroit Pistons",
    "entrenador": "J. B. Bickerstaff",
-   "revisada": "2026-12-27T21:51:40Z",
+   "revisada": "2026-12-28T22:10:37Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Detroit_Pistons_roster"
   },
   "PHI": {
    "equipo": "Philadelphia 76ers",
    "entrenador": "Nick Nurse",
-   "revisada": "2026-12-27T21:55:43Z",
+   "revisada": "2026-12-29T02:06:15Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Philadelphia_76ers_roster"
   },
   "PHX": {
@@ -137,19 +137,19 @@
   "DEN": {
    "equipo": "Denver Nuggets",
    "entrenador": "David Adelman",
-   "revisada": "2026-12-26T15:30:59Z",
+   "revisada": "2026-12-29T01:41:48Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Denver_Nuggets_roster"
   },
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-12-27T21:54:46Z",
+   "revisada": "2026-12-28T22:16:08Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-27T22:03:12Z",
+   "revisada": "2026-12-28T22:14:08Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
@@ -167,7 +167,7 @@
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-12-27T21:52:35Z",
+   "revisada": "2026-12-28T22:12:21Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
@@ -292,7 +292,7 @@
    "peso": 102,
    "nacimiento": "1999-03-03",
    "procedencia": "Gonzaga",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -668,7 +668,7 @@
    ],
    "lugar": "Dover, Estados Unidos",
    "wikipedia": "https://en.wikipedia.org/wiki/Rafael_Castro",
-   "wikipedia_es": "",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Rafael_Castro_(baloncestista)",
    "wikidata": "Q135360243",
    "foto": null,
    "slug": "rafael-castro"
@@ -1913,7 +1913,7 @@
    "peso": 95,
    "nacimiento": null,
    "procedencia": "North Carolina",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -2209,7 +2209,7 @@
    "peso": 120,
    "nacimiento": "1999-08-26",
    "procedencia": "Louisiana State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -3906,8 +3906,8 @@
    "wikipedia_es": "https://es.wikipedia.org/wiki/Tarik_Biberovi%C4%87",
    "wikidata": "Q64090032",
    "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Tarik_Biberovic_13_Fenerbah%C3%A7e_Basketbol_Euroleague_20260409_%284%29_%28cropped%29.jpg/500px-Tarik_Biberovic_13_Fenerbah%C3%A7e_Basketbol_Euroleague_20260409_%284%29_%28cropped%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Tarik_Biberovic_13_Fenerbah%C3%A7e_Basketbol_Euroleague_20260409_(4)_(cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Tar%C4%B1k_Biberovic_8_T%C3%BCrkiye_20260302_%286%29.jpg/500px-Tar%C4%B1k_Biberovic_8_T%C3%BCrkiye_20260302_%286%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Tar%C4%B1k_Biberovic_8_T%C3%BCrkiye_20260302_(6).jpg",
     "autor": "Zafer",
     "licencia": "CC BY 4.0",
     "licencia_url": "https://creativecommons.org/licenses/by/4.0"
@@ -4192,38 +4192,6 @@
    "slug": "daron-holmes-ii"
   },
   {
-   "nombre": "DeMar DeRozan",
-   "articulo": "DeMar DeRozan",
-   "equipo": "Denver Nuggets",
-   "abr": "DEN",
-   "dorsal": "10",
-   "pos": "GF",
-   "posicion": "Escolta o alero",
-   "altura": 1.98,
-   "peso": 100,
-   "nacimiento": "1989-08-07",
-   "procedencia": "USC",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Compton, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/DeMar_DeRozan",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/DeMar_DeRozan",
-   "wikidata": "Q456374",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DeMar_DeRozan_2022.jpg/500px-DeMar_DeRozan_2022.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:DeMar_DeRozan_2022.jpg",
-    "autor": "Erik Drost",
-    "licencia": "CC BY 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/2.0"
-   },
-   "slug": "demar-derozan"
-  },
-  {
    "nombre": "Derrick Jones Jr.",
    "articulo": "Derrick Jones Jr.",
    "equipo": "Denver Nuggets",
@@ -4428,7 +4396,7 @@
    "peso": 104,
    "nacimiento": "1998-02-08",
    "procedencia": "Gonzaga",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Japón",
@@ -4917,7 +4885,7 @@
    "peso": 103,
    "nacimiento": "1997-09-23",
    "procedencia": "Wake Forest",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5135,7 +5103,7 @@
    "peso": 118,
    "nacimiento": "1986-06-03",
    "procedencia": "Florida",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "República Dominicana",
@@ -5289,7 +5257,7 @@
    "peso": 109,
    "nacimiento": "1990-03-04",
    "procedencia": "Michigan State",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5593,7 +5561,7 @@
    "peso": 93,
    "nacimiento": "1988-03-14",
    "procedencia": "Davidson",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6208,7 +6176,7 @@
    "peso": 98,
    "nacimiento": "1999-10-16",
    "procedencia": "Vanderbilt",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6862,7 +6830,7 @@
    "peso": 86,
    "nacimiento": "1997-09-02",
    "procedencia": "Duke",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6952,7 +6920,7 @@
    "peso": 87,
    "nacimiento": "2000-01-26",
    "procedencia": "Vanderbilt",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9047,7 +9015,7 @@
    "peso": 93,
    "nacimiento": "1994-08-25",
    "procedencia": "Michigan",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9254,7 +9222,7 @@
    "peso": 100,
    "nacimiento": "1995-07-24",
    "procedencia": "Utah",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9350,7 +9318,7 @@
    "peso": 84,
    "nacimiento": "2003-05-21",
    "procedencia": "",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Francia",
@@ -9606,7 +9574,7 @@
    "peso": 92,
    "nacimiento": "1997-01-31",
    "procedencia": "Villanova",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9793,7 +9761,7 @@
    "peso": 102,
    "nacimiento": "2002-10-06",
    "procedencia": "[[The Patrick School",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "República Democrática del Congo",
@@ -11178,7 +11146,7 @@
    "peso": 84,
    "nacimiento": "1994-02-28",
    "procedencia": "Texas A&M",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -11332,7 +11300,7 @@
    "peso": 113,
    "nacimiento": "1998-05-05",
    "procedencia": "",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Alemania",
@@ -11597,7 +11565,7 @@
    "peso": 88,
    "nacimiento": "1998-07-12",
    "procedencia": "Kentucky",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
@@ -12372,7 +12340,7 @@
    "altura": 2.06,
    "peso": 102,
    "nacimiento": "2003-05-26",
-   "procedencia": "St. Joseph's",
+   "procedencia": "[[Dumont High School",
    "lesionado": false,
    "doble_via": false,
    "g_league": false,
@@ -12463,7 +12431,7 @@
    "peso": 122,
    "nacimiento": "1994-03-16",
    "procedencia": "Kansas",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -12587,7 +12555,7 @@
    "peso": 113,
    "nacimiento": "1984-12-30",
    "procedencia": "[[St. Vincent–St. Mary High School",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -13624,7 +13592,7 @@
    "peso": 113,
    "nacimiento": "1997-10-17",
    "procedencia": "Texas A&M",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14137,7 +14105,7 @@
    "peso": 95,
    "nacimiento": "1999-06-14",
    "procedencia": "North Carolina",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": true,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14573,7 +14541,7 @@
    "peso": 84,
    "nacimiento": "1996-04-09",
    "procedencia": "Southern California",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14829,7 +14797,7 @@
    "peso": 107,
    "nacimiento": "2004-01-04",
    "procedencia": "",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Francia",
@@ -15730,7 +15698,7 @@
    "peso": 132,
    "nacimiento": "1994-08-23",
    "procedencia": "",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Bosnia y Herzegovina",
