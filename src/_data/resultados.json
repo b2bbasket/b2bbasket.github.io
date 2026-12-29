@@ -33,6 +33,17 @@
    "fecha": "2026-12-28",
    "rl": "16-16",
    "rv": "16-17"
+  },
+  {
+   "local": "Denver Nuggets",
+   "al": "DEN",
+   "pl": 101,
+   "visitante": "Minnesota Timberwolves",
+   "av": "MIN",
+   "pv": 113,
+   "fecha": "2026-12-28",
+   "rl": "18-13",
+   "rv": "22-12"
   }
  ]
 }
