@@ -88,6 +88,17 @@
    "fecha": "2026-12-29",
    "rl": "4-27",
    "rv": "22-11"
+  },
+  {
+   "local": "Los Angeles Lakers",
+   "al": "LAL",
+   "pl": 131,
+   "visitante": "Houston Rockets",
+   "av": "HOU",
+   "pv": 113,
+   "fecha": "2026-12-29",
+   "rl": "25-8",
+   "rv": "22-10"
   }
  ]
 }
