@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-29T07:04:46.758Z",
+ "actualizado": "2026-12-30T07:07:05.966Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -41,7 +41,7 @@
   "CHA": {
    "equipo": "Charlotte Hornets",
    "entrenador": "Charles Lee",
-   "revisada": "2026-12-28T22:08:17Z",
+   "revisada": "2026-12-30T04:32:52Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Charlotte_Hornets_roster"
   },
   "SAC": {
@@ -65,7 +65,7 @@
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-12-28T22:19:50Z",
+   "revisada": "2026-12-30T01:13:21Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
@@ -2177,7 +2177,7 @@
    "peso": 95,
    "nacimiento": "2002-01-21",
    "procedencia": "Michigan",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Francia",
@@ -15435,6 +15435,38 @@
    "slug": "cam-thomas"
   },
   {
+   "nombre": "Chucky Hepburn",
+   "articulo": "Chucky Hepburn",
+   "equipo": "Utah Jazz",
+   "abr": "UTA",
+   "dorsal": "0",
+   "pos": "G",
+   "posicion": "Base o escolta",
+   "altura": 1.83,
+   "peso": 86,
+   "nacimiento": "2003-02-09",
+   "procedencia": "Louisville",
+   "lesionado": false,
+   "doble_via": true,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Omaha, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Chucky_Hepburn",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Chucky_Hepburn",
+   "wikidata": "Q124176238",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Chucky_Hepburn_2022.jpg/500px-Chucky_Hepburn_2022.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Chucky_Hepburn_2022.jpg",
+    "autor": "Alexander Jonesi",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "slug": "chucky-hepburn"
+  },
+  {
    "nombre": "Darryn Peterson",
    "articulo": "Darryn Peterson",
    "equipo": "Utah Jazz",
@@ -15749,38 +15781,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
    "slug": "keyonte-george"
-  },
-  {
-   "nombre": "Kobe Bufkin",
-   "articulo": "Kobe Bufkin",
-   "equipo": "Utah Jazz",
-   "abr": "UTA",
-   "dorsal": "0",
-   "pos": "G",
-   "posicion": "Base o escolta",
-   "altura": 1.93,
-   "peso": 88,
-   "nacimiento": "2003-09-21",
-   "procedencia": "Michigan",
-   "lesionado": false,
-   "doble_via": true,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Grand Rapids, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Kobe_Bufkin",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Kobe_Bufkin",
-   "wikidata": "Q108073086",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kobe_Bufkin_%28cropped%29.jpg/500px-Kobe_Bufkin_%28cropped%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Kobe_Bufkin_(cropped).jpg",
-    "autor": "MGoBlog",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
-   },
-   "slug": "kobe-bufkin"
   },
   {
    "nombre": "Kyle Filipowski",
