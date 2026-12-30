@@ -1,49 +1,38 @@
 {
- "fecha": "Jornada NBA del 28 de diciembre de 2026",
+ "fecha": "Jornada NBA del 29 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Toronto Raptors",
-   "al": "TOR",
-   "pl": 108,
-   "visitante": "New Orleans Pelicans",
-   "av": "NOP",
-   "pv": 95,
-   "fecha": "2026-12-28",
-   "rl": "13-19",
-   "rv": "8-26"
+   "local": "Atlanta Hawks",
+   "al": "ATL",
+   "pl": 112,
+   "visitante": "Chicago Bulls",
+   "av": "CHI",
+   "pv": 111,
+   "fecha": "2026-12-29",
+   "rl": "19-13",
+   "rv": "13-19"
   },
   {
-   "local": "Boston Celtics",
-   "al": "BOS",
-   "pl": 134,
-   "visitante": "Cleveland Cavaliers",
-   "av": "CLE",
-   "pv": 120,
-   "fecha": "2026-12-28",
-   "rl": "24-8",
-   "rv": "15-18"
+   "local": "Charlotte Hornets",
+   "al": "CHA",
+   "pl": 102,
+   "visitante": "Orlando Magic",
+   "av": "ORL",
+   "pv": 79,
+   "fecha": "2026-12-29",
+   "rl": "14-18",
+   "rv": "17-15"
   },
   {
-   "local": "Phoenix Suns",
-   "al": "PHX",
-   "pl": 110,
-   "visitante": "Golden State Warriors",
-   "av": "GSW",
-   "pv": 107,
-   "fecha": "2026-12-28",
-   "rl": "16-16",
-   "rv": "16-17"
-  },
-  {
-   "local": "Denver Nuggets",
-   "al": "DEN",
-   "pl": 101,
-   "visitante": "Minnesota Timberwolves",
-   "av": "MIN",
-   "pv": 113,
-   "fecha": "2026-12-28",
-   "rl": "18-13",
-   "rv": "22-12"
+   "local": "Indiana Pacers",
+   "al": "IND",
+   "pl": 120,
+   "visitante": "Los Angeles Clippers",
+   "av": "LAC",
+   "pv": 118,
+   "fecha": "2026-12-29",
+   "rl": "15-18",
+   "rv": "6-26"
   }
  ]
 }
