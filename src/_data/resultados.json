@@ -1,71 +1,16 @@
 {
- "fecha": "Jornada NBA del 30 de diciembre de 2026",
+ "fecha": "Jornada NBA del 31 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Detroit Pistons",
-   "al": "DET",
-   "pl": 115,
-   "visitante": "New Orleans Pelicans",
-   "av": "NOP",
-   "pv": 97,
-   "fecha": "2026-12-30",
-   "rl": "20-13",
-   "rv": "8-27"
-  },
-  {
-   "local": "Toronto Raptors",
-   "al": "TOR",
-   "pl": 113,
-   "visitante": "Washington Wizards",
-   "av": "WAS",
-   "pv": 100,
-   "fecha": "2026-12-30",
+   "local": "Charlotte Hornets",
+   "al": "CHA",
+   "pl": 93,
+   "visitante": "San Antonio Spurs",
+   "av": "SAS",
+   "pv": 115,
+   "fecha": "2026-12-31",
    "rl": "14-19",
-   "rv": "12-22"
-  },
-  {
-   "local": "Chicago Bulls",
-   "al": "CHI",
-   "pl": 100,
-   "visitante": "Boston Celtics",
-   "av": "BOS",
-   "pv": 115,
-   "fecha": "2026-12-30",
-   "rl": "13-20",
-   "rv": "25-8"
-  },
-  {
-   "local": "Phoenix Suns",
-   "al": "PHX",
-   "pl": 123,
-   "visitante": "Philadelphia 76ers",
-   "av": "PHI",
-   "pv": 117,
-   "fecha": "2026-12-30",
-   "rl": "17-16",
-   "rv": "22-12"
-  },
-  {
-   "local": "Utah Jazz",
-   "al": "UTA",
-   "pl": 111,
-   "visitante": "New York Knicks",
-   "av": "NYK",
-   "pv": 115,
-   "fecha": "2026-12-30",
-   "rl": "9-25",
-   "rv": "17-16"
-  },
-  {
-   "local": "Golden State Warriors",
-   "al": "GSW",
-   "pl": 106,
-   "visitante": "Houston Rockets",
-   "av": "HOU",
-   "pv": 105,
-   "fecha": "2026-12-30",
-   "rl": "17-17",
-   "rv": "22-11"
+   "rv": "30-6"
   }
  ]
 }
