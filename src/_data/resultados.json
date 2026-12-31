@@ -44,6 +44,28 @@
    "fecha": "2026-12-30",
    "rl": "17-16",
    "rv": "22-12"
+  },
+  {
+   "local": "Utah Jazz",
+   "al": "UTA",
+   "pl": 111,
+   "visitante": "New York Knicks",
+   "av": "NYK",
+   "pv": 115,
+   "fecha": "2026-12-30",
+   "rl": "9-25",
+   "rv": "17-16"
+  },
+  {
+   "local": "Golden State Warriors",
+   "al": "GSW",
+   "pl": 106,
+   "visitante": "Houston Rockets",
+   "av": "HOU",
+   "pv": 105,
+   "fecha": "2026-12-30",
+   "rl": "17-17",
+   "rv": "22-11"
   }
  ]
 }
