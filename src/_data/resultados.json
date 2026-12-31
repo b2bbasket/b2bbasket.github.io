@@ -1,104 +1,49 @@
 {
- "fecha": "Jornada NBA del 29 de diciembre de 2026",
+ "fecha": "Jornada NBA del 30 de diciembre de 2026",
  "partidos": [
   {
-   "local": "Atlanta Hawks",
-   "al": "ATL",
-   "pl": 112,
-   "visitante": "Chicago Bulls",
-   "av": "CHI",
-   "pv": 111,
-   "fecha": "2026-12-29",
-   "rl": "19-13",
-   "rv": "13-19"
-  },
-  {
-   "local": "Charlotte Hornets",
-   "al": "CHA",
-   "pl": 102,
-   "visitante": "Orlando Magic",
-   "av": "ORL",
-   "pv": 79,
-   "fecha": "2026-12-29",
-   "rl": "14-18",
-   "rv": "17-15"
-  },
-  {
-   "local": "Indiana Pacers",
-   "al": "IND",
-   "pl": 120,
-   "visitante": "Los Angeles Clippers",
-   "av": "LAC",
-   "pv": 118,
-   "fecha": "2026-12-29",
-   "rl": "15-18",
-   "rv": "6-26"
-  },
-  {
-   "local": "Dallas Mavericks",
-   "al": "DAL",
+   "local": "Detroit Pistons",
+   "al": "DET",
    "pl": 115,
-   "visitante": "Miami Heat",
-   "av": "MIA",
-   "pv": 99,
-   "fecha": "2026-12-29",
-   "rl": "20-11",
-   "rv": "20-13"
+   "visitante": "New Orleans Pelicans",
+   "av": "NOP",
+   "pv": 97,
+   "fecha": "2026-12-30",
+   "rl": "20-13",
+   "rv": "8-27"
   },
   {
-   "local": "Memphis Grizzlies",
-   "al": "MEM",
-   "pl": 104,
-   "visitante": "San Antonio Spurs",
-   "av": "SAS",
-   "pv": 123,
-   "fecha": "2026-12-29",
-   "rl": "22-13",
-   "rv": "29-6"
+   "local": "Toronto Raptors",
+   "al": "TOR",
+   "pl": 113,
+   "visitante": "Washington Wizards",
+   "av": "WAS",
+   "pv": 100,
+   "fecha": "2026-12-30",
+   "rl": "14-19",
+   "rv": "12-22"
   },
   {
-   "local": "Oklahoma City Thunder",
-   "al": "OKC",
-   "pl": 116,
-   "visitante": "Milwaukee Bucks",
-   "av": "MIL",
-   "pv": 104,
-   "fecha": "2026-12-29",
-   "rl": "19-14",
-   "rv": "5-29"
+   "local": "Chicago Bulls",
+   "al": "CHI",
+   "pl": 100,
+   "visitante": "Boston Celtics",
+   "av": "BOS",
+   "pv": 115,
+   "fecha": "2026-12-30",
+   "rl": "13-20",
+   "rv": "25-8"
   },
   {
-   "local": "Portland Trail Blazers",
-   "al": "POR",
-   "pl": 132,
-   "visitante": "Brooklyn Nets",
-   "av": "BKN",
-   "pv": 118,
-   "fecha": "2026-12-29",
-   "rl": "18-15",
-   "rv": "12-21"
-  },
-  {
-   "local": "Sacramento Kings",
-   "al": "SAC",
-   "pl": 85,
+   "local": "Phoenix Suns",
+   "al": "PHX",
+   "pl": 123,
    "visitante": "Philadelphia 76ers",
    "av": "PHI",
-   "pv": 128,
-   "fecha": "2026-12-29",
-   "rl": "4-27",
-   "rv": "22-11"
-  },
-  {
-   "local": "Los Angeles Lakers",
-   "al": "LAL",
-   "pl": 131,
-   "visitante": "Houston Rockets",
-   "av": "HOU",
-   "pv": 113,
-   "fecha": "2026-12-29",
-   "rl": "25-8",
-   "rv": "22-10"
+   "pv": 117,
+   "fecha": "2026-12-30",
+   "rl": "17-16",
+   "rv": "22-12"
   }
  ]
 }

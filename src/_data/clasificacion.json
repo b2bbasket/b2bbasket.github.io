@@ -8,7 +8,7 @@
   },
   {
    "equipo": "Boston Celtics",
-   "v": 24,
+   "v": 25,
    "d": 8
   },
   {
@@ -24,7 +24,7 @@
   {
    "equipo": "Chicago Bulls",
    "v": 13,
-   "d": 19
+   "d": 20
   },
   {
    "equipo": "Cleveland Cavaliers",
@@ -33,7 +33,7 @@
   },
   {
    "equipo": "Detroit Pistons",
-   "v": 19,
+   "v": 20,
    "d": 13
   },
   {
@@ -64,17 +64,17 @@
   {
    "equipo": "Philadelphia 76ers",
    "v": 22,
-   "d": 11
+   "d": 12
   },
   {
    "equipo": "Toronto Raptors",
-   "v": 13,
+   "v": 14,
    "d": 19
   },
   {
    "equipo": "Washington Wizards",
    "v": 12,
-   "d": 21
+   "d": 22
   }
  ],
  "oeste": [
@@ -121,7 +121,7 @@
   {
    "equipo": "New Orleans Pelicans",
    "v": 8,
-   "d": 26
+   "d": 27
   },
   {
    "equipo": "Oklahoma City Thunder",
@@ -130,7 +130,7 @@
   },
   {
    "equipo": "Phoenix Suns",
-   "v": 16,
+   "v": 17,
    "d": 16
   },
   {
