@@ -11,6 +11,39 @@
    "fecha": "2026-12-31",
    "rl": "14-19",
    "rv": "30-6"
+  },
+  {
+   "local": "Atlanta Hawks",
+   "al": "ATL",
+   "pl": 128,
+   "visitante": "Milwaukee Bucks",
+   "av": "MIL",
+   "pv": 111,
+   "fecha": "2026-12-31",
+   "rl": "20-13",
+   "rv": "5-30"
+  },
+  {
+   "local": "Cleveland Cavaliers",
+   "al": "CLE",
+   "pl": 135,
+   "visitante": "Los Angeles Clippers",
+   "av": "LAC",
+   "pv": 123,
+   "fecha": "2026-12-31",
+   "rl": "16-18",
+   "rv": "6-27"
+  },
+  {
+   "local": "Indiana Pacers",
+   "al": "IND",
+   "pl": 110,
+   "visitante": "Orlando Magic",
+   "av": "ORL",
+   "pv": 135,
+   "fecha": "2026-12-31",
+   "rl": "15-19",
+   "rv": "18-15"
   }
  ]
 }
