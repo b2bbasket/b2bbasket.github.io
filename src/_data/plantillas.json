@@ -1,11 +1,11 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-30T07:07:05.966Z",
+ "actualizado": "2026-12-31T07:00:56.715Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
    "entrenador": "Micah Nori",
-   "revisada": "2026-12-28T22:17:35Z",
+   "revisada": "2026-12-30T19:25:11Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Portland_Trail_Blazers_roster"
   },
   "TOR": {
@@ -17,7 +17,7 @@
   "BOS": {
    "equipo": "Boston Celtics",
    "entrenador": "Joe Mazzulla",
-   "revisada": "2026-12-28T22:07:37Z",
+   "revisada": "2026-12-30T19:08:26Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Boston_Celtics_roster"
   },
   "SAS": {
@@ -35,31 +35,31 @@
   "HOU": {
    "equipo": "Houston Rockets",
    "entrenador": "Ime Udoka",
-   "revisada": "2026-12-23T21:39:16Z",
+   "revisada": "2026-12-31T01:36:15Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Houston_Rockets_roster"
   },
   "CHA": {
    "equipo": "Charlotte Hornets",
    "entrenador": "Charles Lee",
-   "revisada": "2026-12-30T04:32:52Z",
+   "revisada": "2026-12-30T19:10:03Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Charlotte_Hornets_roster"
   },
   "SAC": {
    "equipo": "Sacramento Kings",
    "entrenador": "Mike Woodson",
-   "revisada": "2026-12-28T22:18:41Z",
+   "revisada": "2026-12-30T19:26:01Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Sacramento_Kings_roster"
   },
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-12-28T22:06:29Z",
+   "revisada": "2026-12-30T19:07:34Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
    "equipo": "New Orleans Pelicans",
    "entrenador": "Jamahl Mosley",
-   "revisada": "2026-12-20T21:05:50Z",
+   "revisada": "2026-12-30T19:21:27Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_Orleans_Pelicans_roster"
   },
   "UTA": {
@@ -77,25 +77,25 @@
   "GSW": {
    "equipo": "Golden State Warriors",
    "entrenador": "Steve Kerr",
-   "revisada": "2026-12-28T22:11:35Z",
+   "revisada": "2026-12-30T19:17:22Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Golden_State_Warriors_roster"
   },
   "LAL": {
    "equipo": "Los Angeles Lakers",
    "entrenador": "JJ Redick",
-   "revisada": "2026-12-22T18:33:43Z",
+   "revisada": "2026-12-30T22:12:28Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Lakers_roster"
   },
   "DAL": {
    "equipo": "Dallas Mavericks",
    "entrenador": "Dusty May",
-   "revisada": "2026-12-27T21:50:39Z",
+   "revisada": "2026-12-30T19:11:22Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Dallas_Mavericks_roster"
   },
   "ORL": {
    "equipo": "Orlando Magic",
    "entrenador": "Sean Sweeney",
-   "revisada": "2026-12-23T21:46:22Z",
+   "revisada": "2026-12-30T19:24:07Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Orlando_Magic_roster"
   },
   "MIA": {
@@ -113,13 +113,13 @@
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-12-28T22:13:11Z",
+   "revisada": "2026-12-30T19:19:03Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
    "equipo": "Detroit Pistons",
    "entrenador": "J. B. Bickerstaff",
-   "revisada": "2026-12-28T22:10:37Z",
+   "revisada": "2026-12-30T19:12:37Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Detroit_Pistons_roster"
   },
   "PHI": {
@@ -137,7 +137,7 @@
   "DEN": {
    "equipo": "Denver Nuggets",
    "entrenador": "David Adelman",
-   "revisada": "2026-12-29T01:41:48Z",
+   "revisada": "2026-12-30T19:11:59Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Denver_Nuggets_roster"
   },
   "OKC": {
@@ -149,7 +149,7 @@
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-28T22:14:08Z",
+   "revisada": "2026-12-30T19:20:05Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
@@ -179,7 +179,7 @@
   "WAS": {
    "equipo": "Washington Wizards",
    "entrenador": "Adam Caporn",
-   "revisada": "2026-12-27T22:01:38Z",
+   "revisada": "2026-12-30T19:16:39Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Washington_Wizards_roster"
   }
  },
@@ -260,7 +260,7 @@
    "peso": 86,
    "nacimiento": "1991-09-19",
    "procedencia": "Lehigh",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -871,7 +871,7 @@
    "peso": 90,
    "nacimiento": "2002-03-18",
    "procedencia": "Providence",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": true,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -1913,7 +1913,7 @@
    "peso": 95,
    "nacimiento": null,
    "procedencia": "North Carolina",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -3926,7 +3926,7 @@
    "peso": 98,
    "nacimiento": "2003-05-01",
    "procedencia": "Virginia Tech",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": true,
    "g_league": false,
    "pais": "Reino Unido",
@@ -4396,7 +4396,7 @@
    "peso": 104,
    "nacimiento": "1998-02-08",
    "procedencia": "Gonzaga",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Japón",
@@ -4885,7 +4885,7 @@
    "peso": 103,
    "nacimiento": "1997-09-23",
    "procedencia": "Wake Forest",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5103,7 +5103,7 @@
    "peso": 118,
    "nacimiento": "1986-06-03",
    "procedencia": "Florida",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "República Dominicana",
@@ -5122,6 +5122,38 @@
     "licencia_url": ""
    },
    "slug": "al-horford"
+  },
+  {
+   "nombre": "Anthony Davis",
+   "articulo": "Anthony Davis",
+   "equipo": "Golden State Warriors",
+   "abr": "GSW",
+   "dorsal": "",
+   "pos": "FC",
+   "posicion": "Ala-pívot o pívot",
+   "altura": 2.08,
+   "peso": 115,
+   "nacimiento": "1993-03-11",
+   "procedencia": "Kentucky",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Chicago, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Davis",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Anthony_Davis_(baloncestista)",
+   "wikidata": "Q317008",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Anthony_Davis_pre-game_%28cropped%29.jpg/500px-Anthony_Davis_pre-game_%28cropped%29.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Anthony_Davis_pre-game_(cropped).jpg",
+    "autor": "Erik Drost",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "slug": "anthony-davis"
   },
   {
    "nombre": "Brandin Podziemski",
@@ -5244,38 +5276,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
    "slug": "de-anthony-melton"
-  },
-  {
-   "nombre": "Draymond Green",
-   "articulo": "Draymond Green",
-   "equipo": "Golden State Warriors",
-   "abr": "GSW",
-   "dorsal": "23",
-   "pos": "FC",
-   "posicion": "Ala-pívot o pívot",
-   "altura": 1.98,
-   "peso": 109,
-   "nacimiento": "1990-03-04",
-   "procedencia": "Michigan State",
-   "lesionado": true,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Saginaw, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Draymond_Green",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Draymond_Green",
-   "wikidata": "Q2614593",
-   "foto": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Draymond_Green_2019.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Draymond_Green_2019.jpg",
-    "autor": "Chensiyuan",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
-   },
-   "slug": "draymond-green"
   },
   {
    "nombre": "Gary Payton II",
@@ -5433,38 +5433,6 @@
    "slug": "jimmy-butler"
   },
   {
-   "nombre": "Kristaps Porziņģis",
-   "articulo": "Kristaps Porziņģis",
-   "equipo": "Golden State Warriors",
-   "abr": "GSW",
-   "dorsal": "7",
-   "pos": "FC",
-   "posicion": "Ala-pívot o pívot",
-   "altura": 2.18,
-   "peso": 109,
-   "nacimiento": "1995-08-02",
-   "procedencia": "",
-   "lesionado": true,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Letonia",
-   "paises": [
-    "Letonia"
-   ],
-   "lugar": "Liepāja, Letonia",
-   "wikipedia": "https://en.wikipedia.org/wiki/Kristaps_Porzi%C5%86%C4%A3is",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Kristaps_Porzi%C5%86%C4%A3is",
-   "wikidata": "Q14834367",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kristaps_Porzi%C5%86%C4%A3is_2022.jpg/500px-Kristaps_Porzi%C5%86%C4%A3is_2022.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Kristaps_Porzi%C5%86%C4%A3is_2022.jpg",
-    "autor": "All-Pro Reels",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
-   },
-   "slug": "kristaps-porzingis"
-  },
-  {
    "nombre": "LJ Cryer",
    "articulo": "LJ Cryer",
    "equipo": "Golden State Warriors",
@@ -5516,38 +5484,6 @@
    "wikidata": "Q56681917",
    "foto": null,
    "slug": "malevy-leons"
-  },
-  {
-   "nombre": "Moses Moody",
-   "articulo": "Moses Moody",
-   "equipo": "Golden State Warriors",
-   "abr": "GSW",
-   "dorsal": "4",
-   "pos": "G",
-   "posicion": "Base o escolta",
-   "altura": 1.96,
-   "peso": 98,
-   "nacimiento": "2002-05-31",
-   "procedencia": "Arkansas",
-   "lesionado": true,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Little Rock, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Moses_Moody",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Moses_Moody",
-   "wikidata": "Q97154115",
-   "foto": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Moses_Moody_White_House_2023.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Moses_Moody_White_House_2023.jpg",
-    "autor": "The White House",
-    "licencia": "Public domain",
-    "licencia_url": ""
-   },
-   "slug": "moses-moody"
   },
   {
    "nombre": "Stephen Curry",
@@ -5752,7 +5688,7 @@
    "procedencia": "Ohio State",
    "lesionado": false,
    "doble_via": false,
-   "g_league": true,
+   "g_league": false,
    "pais": "Estados Unidos",
    "paises": [
     "Estados Unidos"
@@ -5867,7 +5803,7 @@
    "peso": 105,
    "nacimiento": "2003-05-13",
    "procedencia": "Auburn",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6144,7 +6080,7 @@
    "peso": 104,
    "nacimiento": "2001-05-10",
    "procedencia": "LSU",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6920,7 +6856,7 @@
    "peso": 87,
    "nacimiento": "2000-01-26",
    "procedencia": "Vanderbilt",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -6978,7 +6914,7 @@
    "peso": 93,
    "nacimiento": "2002-01-10",
    "procedencia": "Kentucky",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -7383,8 +7319,8 @@
    "equipo": "Los Angeles Lakers",
    "abr": "LAL",
    "dorsal": "43",
-   "pos": "G",
-   "posicion": "Base o escolta",
+   "pos": "GF",
+   "posicion": "Escolta o alero",
    "altura": 1.96,
    "peso": 83,
    "nacimiento": "2004-11-21",
@@ -7409,8 +7345,8 @@
    "equipo": "Los Angeles Lakers",
    "abr": "LAL",
    "dorsal": "20",
-   "pos": "C",
-   "posicion": "Pívot",
+   "pos": "FC",
+   "posicion": "Ala-pívot o pívot",
    "altura": 2.08,
    "peso": 111,
    "nacimiento": "2004-04-09",
@@ -7589,8 +7525,8 @@
    "equipo": "Los Angeles Lakers",
    "abr": "LAL",
    "dorsal": "55",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
+   "pos": "C",
+   "posicion": "Pívot",
    "altura": 2.06,
    "peso": 101,
    "nacimiento": "1996-02-06",
@@ -9222,7 +9158,7 @@
    "peso": 100,
    "nacimiento": "1995-07-24",
    "procedencia": "Utah",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -10018,7 +9954,7 @@
    "peso": 101,
    "nacimiento": "2002-06-19",
    "procedencia": "Arizona",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
@@ -10301,7 +10237,7 @@
    "peso": 116,
    "nacimiento": "2001-03-30",
    "procedencia": "",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Croacia",
@@ -10392,7 +10328,7 @@
    "peso": 109,
    "nacimiento": "1999-04-09",
    "procedencia": "Villanova",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -11894,7 +11830,7 @@
    "peso": 84,
    "nacimiento": "2005-10-16",
    "procedencia": "Michigan State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -13309,7 +13245,7 @@
    "peso": 91,
    "nacimiento": "1990-07-15",
    "procedencia": "Weber State",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14105,7 +14041,7 @@
    "peso": 95,
    "nacimiento": "1999-06-14",
    "procedencia": "North Carolina",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": true,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15976,38 +15912,6 @@
    "slug": "alex-sarr"
   },
   {
-   "nombre": "Anthony Davis",
-   "articulo": "Anthony Davis",
-   "equipo": "Washington Wizards",
-   "abr": "WAS",
-   "dorsal": "23",
-   "pos": "FC",
-   "posicion": "Ala-pívot o pívot",
-   "altura": 2.08,
-   "peso": 115,
-   "nacimiento": "1993-03-11",
-   "procedencia": "Kentucky",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Chicago, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Davis",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Anthony_Davis_(baloncestista)",
-   "wikidata": "Q317008",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Anthony_Davis_pre-game_%28cropped%29.jpg/500px-Anthony_Davis_pre-game_%28cropped%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Anthony_Davis_pre-game_(cropped).jpg",
-    "autor": "Erik Drost",
-    "licencia": "CC BY 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/2.0"
-   },
-   "slug": "anthony-davis"
-  },
-  {
    "nombre": "Anthony Gill",
    "articulo": "Anthony Gill (basketball)",
    "equipo": "Washington Wizards",
@@ -16134,6 +16038,38 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
    "slug": "deandre-ayton"
+  },
+  {
+   "nombre": "Draymond Green",
+   "articulo": "Draymond Green",
+   "equipo": "Washington Wizards",
+   "abr": "WAS",
+   "dorsal": "",
+   "pos": "FC",
+   "posicion": "Ala-pívot o pívot",
+   "altura": 1.98,
+   "peso": 109,
+   "nacimiento": "1990-03-04",
+   "procedencia": "Michigan State",
+   "lesionado": false,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Saginaw, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Draymond_Green",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Draymond_Green",
+   "wikidata": "Q2614593",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Draymond_Green_2019.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Draymond_Green_2019.jpg",
+    "autor": "Chensiyuan",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "slug": "draymond-green"
   },
   {
    "nombre": "Felix Okpara",
@@ -16290,6 +16226,38 @@
    "slug": "khris-middleton"
   },
   {
+   "nombre": "Kristaps Porziņģis",
+   "articulo": "Kristaps Porziņģis",
+   "equipo": "Washington Wizards",
+   "abr": "WAS",
+   "dorsal": "",
+   "pos": "FC",
+   "posicion": "Ala-pívot o pívot",
+   "altura": 2.18,
+   "peso": 109,
+   "nacimiento": "1995-08-02",
+   "procedencia": "",
+   "lesionado": true,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Letonia",
+   "paises": [
+    "Letonia"
+   ],
+   "lugar": "Liepāja, Letonia",
+   "wikipedia": "https://en.wikipedia.org/wiki/Kristaps_Porzi%C5%86%C4%A3is",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Kristaps_Porzi%C5%86%C4%A3is",
+   "wikidata": "Q14834367",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kristaps_Porzi%C5%86%C4%A3is_2022.jpg/500px-Kristaps_Porzi%C5%86%C4%A3is_2022.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kristaps_Porzi%C5%86%C4%A3is_2022.jpg",
+    "autor": "All-Pro Reels",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "slug": "kristaps-porzingis"
+  },
+  {
    "nombre": "Kyshawn George",
    "articulo": "Kyshawn George",
    "equipo": "Washington Wizards",
@@ -16321,6 +16289,38 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
    },
    "slug": "kyshawn-george"
+  },
+  {
+   "nombre": "Moses Moody",
+   "articulo": "Moses Moody",
+   "equipo": "Washington Wizards",
+   "abr": "WAS",
+   "dorsal": "",
+   "pos": "G",
+   "posicion": "Base o escolta",
+   "altura": 1.96,
+   "peso": 98,
+   "nacimiento": "2002-05-31",
+   "procedencia": "Arkansas",
+   "lesionado": true,
+   "doble_via": false,
+   "g_league": false,
+   "pais": "Estados Unidos",
+   "paises": [
+    "Estados Unidos"
+   ],
+   "lugar": "Little Rock, Estados Unidos",
+   "wikipedia": "https://en.wikipedia.org/wiki/Moses_Moody",
+   "wikipedia_es": "https://es.wikipedia.org/wiki/Moses_Moody",
+   "wikidata": "Q97154115",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Moses_Moody_White_House_2023.jpg",
+    "origen": "https://commons.wikimedia.org/wiki/File:Moses_Moody_White_House_2023.jpg",
+    "autor": "The White House",
+    "licencia": "Public domain",
+    "licencia_url": ""
+   },
+   "slug": "moses-moody"
   },
   {
    "nombre": "Trae Young",
@@ -16464,7 +16464,7 @@
    "peso": 82,
    "nacimiento": "2006-02-10",
    "procedencia": "Illinois",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
