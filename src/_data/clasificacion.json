@@ -1,5 +1,5 @@
 {
- "actualizado": "31 de diciembre de 2026 (automático)",
+ "actualizado": "1 de enero de 2027 (automático)",
  "este": [
   {
    "equipo": "Atlanta Hawks",
@@ -13,7 +13,7 @@
   },
   {
    "equipo": "Brooklyn Nets",
-   "v": 12,
+   "v": 13,
    "d": 21
   },
   {
@@ -85,7 +85,7 @@
   },
   {
    "equipo": "Denver Nuggets",
-   "v": 18,
+   "v": 19,
    "d": 13
   },
   {
@@ -116,7 +116,7 @@
   {
    "equipo": "Minnesota Timberwolves",
    "v": 22,
-   "d": 12
+   "d": 13
   },
   {
    "equipo": "New Orleans Pelicans",
@@ -141,7 +141,7 @@
   {
    "equipo": "Sacramento Kings",
    "v": 4,
-   "d": 27
+   "d": 28
   },
   {
    "equipo": "San Antonio Spurs",

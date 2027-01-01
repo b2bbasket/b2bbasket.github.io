@@ -44,6 +44,28 @@
    "fecha": "2026-12-31",
    "rl": "15-19",
    "rv": "18-15"
+  },
+  {
+   "local": "Minnesota Timberwolves",
+   "al": "MIN",
+   "pl": 114,
+   "visitante": "Denver Nuggets",
+   "av": "DEN",
+   "pv": 123,
+   "fecha": "2026-12-31",
+   "rl": "22-13",
+   "rv": "19-13"
+  },
+  {
+   "local": "Sacramento Kings",
+   "al": "SAC",
+   "pl": 105,
+   "visitante": "Brooklyn Nets",
+   "av": "BKN",
+   "pv": 129,
+   "fecha": "2026-12-31",
+   "rl": "4-28",
+   "rv": "13-21"
   }
  ]
 }
