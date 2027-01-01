@@ -88,6 +88,17 @@
    "fecha": "2026-12-31",
    "rl": "20-14",
    "rv": "20-14"
+  },
+  {
+   "local": "Phoenix Suns",
+   "al": "PHX",
+   "pl": 121,
+   "visitante": "New York Knicks",
+   "av": "NYK",
+   "pv": 102,
+   "fecha": "2026-12-31",
+   "rl": "18-16",
+   "rv": "17-17"
   }
  ]
 }
