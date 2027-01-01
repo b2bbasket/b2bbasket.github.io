@@ -66,6 +66,28 @@
    "fecha": "2026-12-31",
    "rl": "4-28",
    "rv": "13-21"
+  },
+  {
+   "local": "New Orleans Pelicans",
+   "al": "NOP",
+   "pl": 111,
+   "visitante": "Los Angeles Lakers",
+   "av": "LAL",
+   "pv": 116,
+   "fecha": "2026-12-31",
+   "rl": "8-28",
+   "rv": "26-8"
+  },
+  {
+   "local": "Oklahoma City Thunder",
+   "al": "OKC",
+   "pl": 114,
+   "visitante": "Miami Heat",
+   "av": "MIA",
+   "pv": 109,
+   "fecha": "2026-12-31",
+   "rl": "20-14",
+   "rv": "20-14"
   }
  ]
 }
