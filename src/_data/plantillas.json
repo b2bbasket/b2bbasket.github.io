@@ -1,185 +1,185 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2026-12-31T07:00:56.715Z",
+ "actualizado": "2027-01-01T07:07:33.419Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
    "entrenador": "Micah Nori",
-   "revisada": "2026-12-30T19:25:11Z",
+   "revisada": "2026-12-31T19:42:29Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Portland_Trail_Blazers_roster"
   },
   "TOR": {
    "equipo": "Toronto Raptors",
    "entrenador": "Darko Rajaković",
-   "revisada": "2026-12-21T17:59:43Z",
+   "revisada": "2026-12-31T19:08:41Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Toronto_Raptors_roster"
   },
   "BOS": {
    "equipo": "Boston Celtics",
    "entrenador": "Joe Mazzulla",
-   "revisada": "2026-12-30T19:08:26Z",
+   "revisada": "2026-12-31T18:57:18Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Boston_Celtics_roster"
   },
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-12-28T22:19:16Z",
+   "revisada": "2026-12-31T22:58:45Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
    "equipo": "Minnesota Timberwolves",
    "entrenador": "Chris Finch",
-   "revisada": "2026-12-28T22:14:57Z",
+   "revisada": "2026-12-31T19:39:29Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Minnesota_Timberwolves_roster"
   },
   "HOU": {
    "equipo": "Houston Rockets",
    "entrenador": "Ime Udoka",
-   "revisada": "2026-12-31T01:36:15Z",
+   "revisada": "2026-12-31T20:23:34Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Houston_Rockets_roster"
   },
   "CHA": {
    "equipo": "Charlotte Hornets",
    "entrenador": "Charles Lee",
-   "revisada": "2026-12-30T19:10:03Z",
+   "revisada": "2026-12-31T19:34:35Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Charlotte_Hornets_roster"
   },
   "SAC": {
    "equipo": "Sacramento Kings",
    "entrenador": "Mike Woodson",
-   "revisada": "2026-12-30T19:26:01Z",
+   "revisada": "2026-12-31T19:51:33Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Sacramento_Kings_roster"
   },
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-12-30T19:07:34Z",
+   "revisada": "2026-12-31T19:32:43Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
    "equipo": "New Orleans Pelicans",
    "entrenador": "Jamahl Mosley",
-   "revisada": "2026-12-30T19:21:27Z",
+   "revisada": "2027-01-01T00:46:59Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_Orleans_Pelicans_roster"
   },
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-12-30T01:13:21Z",
+   "revisada": "2026-12-31T22:11:52Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
    "equipo": "New York Knicks",
    "entrenador": "Mike Brown",
-   "revisada": "2026-12-27T21:56:37Z",
+   "revisada": "2026-12-31T19:01:41Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:New_York_Knicks_roster"
   },
   "GSW": {
    "equipo": "Golden State Warriors",
    "entrenador": "Steve Kerr",
-   "revisada": "2026-12-30T19:17:22Z",
+   "revisada": "2026-12-31T23:57:27Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Golden_State_Warriors_roster"
   },
   "LAL": {
    "equipo": "Los Angeles Lakers",
    "entrenador": "JJ Redick",
-   "revisada": "2026-12-30T22:12:28Z",
+   "revisada": "2026-12-31T18:20:47Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Lakers_roster"
   },
   "DAL": {
    "equipo": "Dallas Mavericks",
    "entrenador": "Dusty May",
-   "revisada": "2026-12-30T19:11:22Z",
+   "revisada": "2026-12-31T20:21:05Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Dallas_Mavericks_roster"
   },
   "ORL": {
    "equipo": "Orlando Magic",
    "entrenador": "Sean Sweeney",
-   "revisada": "2026-12-30T19:24:07Z",
+   "revisada": "2026-12-31T19:36:36Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Orlando_Magic_roster"
   },
   "MIA": {
    "equipo": "Miami Heat",
    "entrenador": "Erik Spoelstra",
-   "revisada": "2026-12-28T22:15:33Z",
+   "revisada": "2026-12-31T19:35:39Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Miami_Heat_roster"
   },
   "MEM": {
    "equipo": "Memphis Grizzlies",
    "entrenador": "Tuomas Iisalo",
-   "revisada": "2026-12-23T21:42:00Z",
+   "revisada": "2026-12-31T22:24:22Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Memphis_Grizzlies_roster"
   },
   "LAC": {
    "equipo": "Los Angeles Clippers",
    "entrenador": "Tyronn Lue",
-   "revisada": "2026-12-30T19:19:03Z",
+   "revisada": "2026-12-31T19:47:46Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Clippers_roster"
   },
   "DET": {
    "equipo": "Detroit Pistons",
    "entrenador": "J. B. Bickerstaff",
-   "revisada": "2026-12-30T19:12:37Z",
+   "revisada": "2026-12-31T19:12:29Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Detroit_Pistons_roster"
   },
   "PHI": {
    "equipo": "Philadelphia 76ers",
    "entrenador": "Nick Nurse",
-   "revisada": "2026-12-29T02:06:15Z",
+   "revisada": "2026-12-31T19:02:48Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Philadelphia_76ers_roster"
   },
   "PHX": {
    "equipo": "Phoenix Suns",
    "entrenador": "Jordan Ott",
-   "revisada": "2026-12-27T21:57:20Z",
+   "revisada": "2026-12-31T19:50:03Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Phoenix_Suns_roster"
   },
   "DEN": {
    "equipo": "Denver Nuggets",
    "entrenador": "David Adelman",
-   "revisada": "2026-12-30T19:11:59Z",
+   "revisada": "2026-12-31T19:38:36Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Denver_Nuggets_roster"
   },
   "OKC": {
    "equipo": "Oklahoma City Thunder",
    "entrenador": "Mark Daigneault",
-   "revisada": "2026-12-28T22:16:08Z",
+   "revisada": "2026-12-31T19:41:35Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Oklahoma_City_Thunder_roster"
   },
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-30T19:20:05Z",
+   "revisada": "2026-12-31T19:31:43Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
    "equipo": "Brooklyn Nets",
    "entrenador": "Jordi Fernández",
-   "revisada": "2026-12-26T15:28:04Z",
+   "revisada": "2026-12-31T18:59:45Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Brooklyn_Nets_roster"
   },
   "CHI": {
    "equipo": "Chicago Bulls",
    "entrenador": "Tiago Splitter",
-   "revisada": "2026-12-27T21:49:28Z",
+   "revisada": "2026-12-31T19:09:48Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Chicago_Bulls_roster"
   },
   "IND": {
    "equipo": "Indiana Pacers",
    "entrenador": "Rick Carlisle",
-   "revisada": "2026-12-28T22:12:21Z",
+   "revisada": "2026-12-31T19:13:29Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster"
   },
   "CLE": {
    "equipo": "Cleveland Cavaliers",
    "entrenador": "Kenny Atkinson",
-   "revisada": "2026-12-23T21:31:47Z",
+   "revisada": "2026-12-31T19:11:30Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Cleveland_Cavaliers_roster"
   },
   "WAS": {
    "equipo": "Washington Wizards",
    "entrenador": "Adam Caporn",
-   "revisada": "2026-12-30T19:16:39Z",
+   "revisada": "2026-12-31T23:58:28Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Washington_Wizards_roster"
   }
  },
@@ -871,7 +871,7 @@
    "peso": 90,
    "nacimiento": "2002-03-18",
    "procedencia": "Providence",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": true,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -4203,7 +4203,7 @@
    "peso": 95,
    "nacimiento": "1997-02-15",
    "procedencia": "UNLV",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -4820,7 +4820,7 @@
    "peso": 113,
    "nacimiento": "2003-11-18",
    "procedencia": "Memphis",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5128,7 +5128,7 @@
    "articulo": "Anthony Davis",
    "equipo": "Golden State Warriors",
    "abr": "GSW",
-   "dorsal": "",
+   "dorsal": "3",
    "pos": "FC",
    "posicion": "Ala-pívot o pívot",
    "altura": 2.08,
@@ -5497,7 +5497,7 @@
    "peso": 93,
    "nacimiento": "1988-03-14",
    "procedencia": "Davidson",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5522,7 +5522,7 @@
    "articulo": "Will Richard",
    "equipo": "Golden State Warriors",
    "abr": "GSW",
-   "dorsal": "3",
+   "dorsal": "7",
    "pos": "G",
    "posicion": "Base o escolta",
    "altura": 1.91,
@@ -7319,8 +7319,8 @@
    "equipo": "Los Angeles Lakers",
    "abr": "LAL",
    "dorsal": "43",
-   "pos": "GF",
-   "posicion": "Escolta o alero",
+   "pos": "G",
+   "posicion": "Base o escolta",
    "altura": 1.96,
    "peso": 83,
    "nacimiento": "2004-11-21",
@@ -7345,8 +7345,8 @@
    "equipo": "Los Angeles Lakers",
    "abr": "LAL",
    "dorsal": "20",
-   "pos": "FC",
-   "posicion": "Ala-pívot o pívot",
+   "pos": "C",
+   "posicion": "Pívot",
    "altura": 2.08,
    "peso": 111,
    "nacimiento": "2004-04-09",
@@ -7525,8 +7525,8 @@
    "equipo": "Los Angeles Lakers",
    "abr": "LAL",
    "dorsal": "55",
-   "pos": "C",
-   "posicion": "Pívot",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
    "altura": 2.06,
    "peso": 101,
    "nacimiento": "1996-02-06",
@@ -9158,7 +9158,7 @@
    "peso": 100,
    "nacimiento": "1995-07-24",
    "procedencia": "Utah",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9318,7 +9318,7 @@
    "peso": 82,
    "nacimiento": "2002-07-03",
    "procedencia": "Toledo",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -11333,7 +11333,7 @@
    "peso": 109,
    "nacimiento": "2002-06-29",
    "procedencia": "Arkansas",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -13950,7 +13950,7 @@
    "peso": 91,
    "nacimiento": "1996-06-14",
    "procedencia": "UC Santa Barbara",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Nigeria",
@@ -15756,8 +15756,8 @@
    "equipo": "Utah Jazz",
    "abr": "UTA",
    "dorsal": "23",
-   "pos": "FC",
-   "posicion": "Ala-pívot o pívot",
+   "pos": "F",
+   "posicion": "Alero o ala-pívot",
    "altura": 2.16,
    "peso": 109,
    "nacimiento": "1997-05-22",
@@ -15912,38 +15912,6 @@
    "slug": "alex-sarr"
   },
   {
-   "nombre": "Anthony Gill",
-   "articulo": "Anthony Gill (basketball)",
-   "equipo": "Washington Wizards",
-   "abr": "WAS",
-   "dorsal": "16",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
-   "altura": 2.03,
-   "peso": 104,
-   "nacimiento": "1992-10-17",
-   "procedencia": "Virginia",
-   "lesionado": false,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Estados Unidos",
-   "paises": [
-    "Estados Unidos"
-   ],
-   "lugar": "Charlotte, Estados Unidos",
-   "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Gill_(basketball)",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Anthony_Gill",
-   "wikidata": "Q21621362",
-   "foto": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Anthony_Gill_%28basketball%29_13_BC_Khimki_EuroLeague_20180321_%283%29.jpg/500px-Anthony_Gill_%28basketball%29_13_BC_Khimki_EuroLeague_20180321_%283%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Anthony_Gill_(basketball)_13_BC_Khimki_EuroLeague_20180321_(3).jpg",
-    "autor": "Sakhalinio",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
-   },
-   "slug": "anthony-gill"
-  },
-  {
    "nombre": "Bilal Coulibaly",
    "articulo": "Bilal Coulibaly",
    "equipo": "Washington Wizards",
@@ -16044,7 +16012,7 @@
    "articulo": "Draymond Green",
    "equipo": "Washington Wizards",
    "abr": "WAS",
-   "dorsal": "",
+   "dorsal": "—",
    "pos": "FC",
    "posicion": "Ala-pívot o pívot",
    "altura": 1.98,
@@ -16230,7 +16198,7 @@
    "articulo": "Kristaps Porziņģis",
    "equipo": "Washington Wizards",
    "abr": "WAS",
-   "dorsal": "",
+   "dorsal": "—",
    "pos": "FC",
    "posicion": "Ala-pívot o pívot",
    "altura": 2.18,
@@ -16295,7 +16263,7 @@
    "articulo": "Moses Moody",
    "equipo": "Washington Wizards",
    "abr": "WAS",
-   "dorsal": "",
+   "dorsal": "—",
    "pos": "G",
    "posicion": "Base o escolta",
    "altura": 1.96,
@@ -16417,40 +16385,6 @@
     "licencia_url": "https://creativecommons.org/licenses/by/2.0"
    },
    "slug": "tre-mann"
-  },
-  {
-   "nombre": "Tristan Vukčević",
-   "articulo": "Tristan Vukčević",
-   "equipo": "Washington Wizards",
-   "abr": "WAS",
-   "dorsal": "00",
-   "pos": "F",
-   "posicion": "Alero o ala-pívot",
-   "altura": 2.13,
-   "peso": 100,
-   "nacimiento": "2003-03-11",
-   "procedencia": "",
-   "lesionado": true,
-   "doble_via": false,
-   "g_league": false,
-   "pais": "Suecia",
-   "paises": [
-    "Suecia",
-    "Grecia",
-    "Serbia"
-   ],
-   "lugar": "Siena, Italia",
-   "wikipedia": "https://en.wikipedia.org/wiki/Tristan_Vuk%C4%8Devi%C4%87",
-   "wikipedia_es": "https://es.wikipedia.org/wiki/Tristan_Vuk%C4%8Devi%C4%87",
-   "wikidata": "Q98841297",
-   "foto": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Tristan_Vuk%C4%8Devi%C4%87_na_utakmici_izme%C4%91u_KK_Budu%C4%87nost_i_KK_Partizan%2C_21._4._2023._2_%28cropped%29.jpg",
-    "origen": "https://commons.wikimedia.org/wiki/File:Tristan_Vuk%C4%8Devi%C4%87_na_utakmici_izme%C4%91u_KK_Budu%C4%87nost_i_KK_Partizan,_21._4._2023._2_(cropped).jpg",
-    "autor": "Vux33",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
-   },
-   "slug": "tristan-vukcevic"
   },
   {
    "nombre": "Will Riley",
