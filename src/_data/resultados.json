@@ -11,6 +11,61 @@
    "fecha": "2027-01-01",
    "rl": "12-23",
    "rv": "31-6"
+  },
+  {
+   "local": "Detroit Pistons",
+   "al": "DET",
+   "pl": 119,
+   "visitante": "Orlando Magic",
+   "av": "ORL",
+   "pv": 104,
+   "fecha": "2027-01-01",
+   "rl": "21-13",
+   "rv": "18-16"
+  },
+  {
+   "local": "Toronto Raptors",
+   "al": "TOR",
+   "pl": 130,
+   "visitante": "Los Angeles Clippers",
+   "av": "LAC",
+   "pv": 95,
+   "fecha": "2027-01-01",
+   "rl": "15-19",
+   "rv": "6-28"
+  },
+  {
+   "local": "Milwaukee Bucks",
+   "al": "MIL",
+   "pl": 101,
+   "visitante": "Philadelphia 76ers",
+   "av": "PHI",
+   "pv": 113,
+   "fecha": "2027-01-01",
+   "rl": "5-31",
+   "rv": "23-12"
+  },
+  {
+   "local": "Houston Rockets",
+   "al": "HOU",
+   "pl": 104,
+   "visitante": "Dallas Mavericks",
+   "av": "DAL",
+   "pv": 114,
+   "fecha": "2027-01-01",
+   "rl": "22-12",
+   "rv": "21-11"
+  },
+  {
+   "local": "Utah Jazz",
+   "al": "UTA",
+   "pl": 107,
+   "visitante": "Boston Celtics",
+   "av": "BOS",
+   "pv": 121,
+   "fecha": "2027-01-01",
+   "rl": "9-26",
+   "rv": "26-8"
   }
  ]
 }
