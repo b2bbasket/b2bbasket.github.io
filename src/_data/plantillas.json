@@ -1,6 +1,6 @@
 {
  "_nota": "Generado por scripts/plantillas.mjs a partir de las plantillas de Wikipedia, Wikidata y Wikimedia Commons. No editar a mano.",
- "actualizado": "2027-01-01T07:07:33.419Z",
+ "actualizado": "2027-01-02T07:02:27.524Z",
  "equipos": {
   "POR": {
    "equipo": "Portland Trail Blazers",
@@ -23,7 +23,7 @@
   "SAS": {
    "equipo": "San Antonio Spurs",
    "entrenador": "Mitch Johnson",
-   "revisada": "2026-12-31T22:58:45Z",
+   "revisada": "2027-01-01T18:39:23Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:San_Antonio_Spurs_roster"
   },
   "MIN": {
@@ -53,7 +53,7 @@
   "ATL": {
    "equipo": "Atlanta Hawks",
    "entrenador": "Quin Snyder",
-   "revisada": "2026-12-31T19:32:43Z",
+   "revisada": "2027-01-01T18:30:42Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Atlanta_Hawks_roster"
   },
   "NOP": {
@@ -65,7 +65,7 @@
   "UTA": {
    "equipo": "Utah Jazz",
    "entrenador": "Will Hardy",
-   "revisada": "2026-12-31T22:11:52Z",
+   "revisada": "2027-01-01T18:40:29Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Utah_Jazz_roster"
   },
   "NYK": {
@@ -77,13 +77,13 @@
   "GSW": {
    "equipo": "Golden State Warriors",
    "entrenador": "Steve Kerr",
-   "revisada": "2026-12-31T23:57:27Z",
+   "revisada": "2027-01-01T18:33:08Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Golden_State_Warriors_roster"
   },
   "LAL": {
    "equipo": "Los Angeles Lakers",
    "entrenador": "JJ Redick",
-   "revisada": "2026-12-31T18:20:47Z",
+   "revisada": "2027-01-01T18:36:02Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Los_Angeles_Lakers_roster"
   },
   "DAL": {
@@ -137,7 +137,7 @@
   "DEN": {
    "equipo": "Denver Nuggets",
    "entrenador": "David Adelman",
-   "revisada": "2026-12-31T19:38:36Z",
+   "revisada": "2027-01-01T18:44:43Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Denver_Nuggets_roster"
   },
   "OKC": {
@@ -149,7 +149,7 @@
   "MIL": {
    "equipo": "Milwaukee Bucks",
    "entrenador": "Taylor Jenkins",
-   "revisada": "2026-12-31T19:31:43Z",
+   "revisada": "2027-01-01T18:37:55Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Milwaukee_Bucks_roster"
   },
   "BKN": {
@@ -179,7 +179,7 @@
   "WAS": {
    "equipo": "Washington Wizards",
    "entrenador": "Adam Caporn",
-   "revisada": "2026-12-31T23:58:28Z",
+   "revisada": "2027-01-01T20:47:49Z",
    "fuente": "https://en.wikipedia.org/wiki/Template:Washington_Wizards_roster"
   }
  },
@@ -4203,7 +4203,7 @@
    "peso": 95,
    "nacimiento": "1997-02-15",
    "procedencia": "UNLV",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -5167,7 +5167,7 @@
    "peso": 94,
    "nacimiento": "2003-02-25",
    "procedencia": "Santa Clara",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -7693,7 +7693,7 @@
    "peso": 111,
    "nacimiento": "2001-07-26",
    "procedencia": "Auburn",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -9318,7 +9318,7 @@
    "peso": 82,
    "nacimiento": "2002-07-03",
    "procedencia": "Toledo",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14509,7 +14509,7 @@
    "peso": 98,
    "nacimiento": "2001-06-29",
    "procedencia": "St. John's",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -14637,7 +14637,7 @@
    "peso": 98,
    "nacimiento": "2004-11-01",
    "procedencia": "Connecticut",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15292,7 +15292,7 @@
    "peso": 91,
    "nacimiento": "2006-08-13",
    "procedencia": "Rutgers",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15536,7 +15536,7 @@
    "peso": 100,
    "nacimiento": "2000-05-23",
    "procedencia": "Texas",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Estados Unidos",
@@ -15666,7 +15666,7 @@
    "peso": 132,
    "nacimiento": "1994-08-23",
    "procedencia": "",
-   "lesionado": false,
+   "lesionado": true,
    "doble_via": false,
    "g_league": false,
    "pais": "Bosnia y Herzegovina",
@@ -16263,7 +16263,7 @@
    "articulo": "Moses Moody",
    "equipo": "Washington Wizards",
    "abr": "WAS",
-   "dorsal": "—",
+   "dorsal": "24",
    "pos": "G",
    "posicion": "Base o escolta",
    "altura": 1.96,
@@ -16398,7 +16398,7 @@
    "peso": 82,
    "nacimiento": "2006-02-10",
    "procedencia": "Illinois",
-   "lesionado": true,
+   "lesionado": false,
    "doble_via": false,
    "g_league": false,
    "pais": "Canadá",
