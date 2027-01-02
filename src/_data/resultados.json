@@ -1,104 +1,16 @@
 {
- "fecha": "Jornada NBA del 31 de diciembre de 2026",
+ "fecha": "Jornada NBA del 1 de enero de 2027",
  "partidos": [
   {
-   "local": "Charlotte Hornets",
-   "al": "CHA",
-   "pl": 93,
+   "local": "Washington Wizards",
+   "al": "WAS",
+   "pl": 101,
    "visitante": "San Antonio Spurs",
    "av": "SAS",
-   "pv": 115,
-   "fecha": "2026-12-31",
-   "rl": "14-19",
-   "rv": "30-6"
-  },
-  {
-   "local": "Atlanta Hawks",
-   "al": "ATL",
-   "pl": 128,
-   "visitante": "Milwaukee Bucks",
-   "av": "MIL",
-   "pv": 111,
-   "fecha": "2026-12-31",
-   "rl": "20-13",
-   "rv": "5-30"
-  },
-  {
-   "local": "Cleveland Cavaliers",
-   "al": "CLE",
-   "pl": 135,
-   "visitante": "Los Angeles Clippers",
-   "av": "LAC",
-   "pv": 123,
-   "fecha": "2026-12-31",
-   "rl": "16-18",
-   "rv": "6-27"
-  },
-  {
-   "local": "Indiana Pacers",
-   "al": "IND",
-   "pl": 110,
-   "visitante": "Orlando Magic",
-   "av": "ORL",
-   "pv": 135,
-   "fecha": "2026-12-31",
-   "rl": "15-19",
-   "rv": "18-15"
-  },
-  {
-   "local": "Minnesota Timberwolves",
-   "al": "MIN",
-   "pl": 114,
-   "visitante": "Denver Nuggets",
-   "av": "DEN",
-   "pv": 123,
-   "fecha": "2026-12-31",
-   "rl": "22-13",
-   "rv": "19-13"
-  },
-  {
-   "local": "Sacramento Kings",
-   "al": "SAC",
-   "pl": 105,
-   "visitante": "Brooklyn Nets",
-   "av": "BKN",
-   "pv": 129,
-   "fecha": "2026-12-31",
-   "rl": "4-28",
-   "rv": "13-21"
-  },
-  {
-   "local": "New Orleans Pelicans",
-   "al": "NOP",
-   "pl": 111,
-   "visitante": "Los Angeles Lakers",
-   "av": "LAL",
-   "pv": 116,
-   "fecha": "2026-12-31",
-   "rl": "8-28",
-   "rv": "26-8"
-  },
-  {
-   "local": "Oklahoma City Thunder",
-   "al": "OKC",
-   "pl": 114,
-   "visitante": "Miami Heat",
-   "av": "MIA",
-   "pv": 109,
-   "fecha": "2026-12-31",
-   "rl": "20-14",
-   "rv": "20-14"
-  },
-  {
-   "local": "Phoenix Suns",
-   "al": "PHX",
-   "pl": 121,
-   "visitante": "New York Knicks",
-   "av": "NYK",
-   "pv": 102,
-   "fecha": "2026-12-31",
-   "rl": "18-16",
-   "rv": "17-17"
+   "pv": 120,
+   "fecha": "2027-01-01",
+   "rl": "12-23",
+   "rv": "31-6"
   }
  ]
 }

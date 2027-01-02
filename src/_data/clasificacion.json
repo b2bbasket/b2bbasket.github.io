@@ -1,5 +1,5 @@
 {
- "actualizado": "1 de enero de 2027 (automático)",
+ "actualizado": "2 de enero de 2027 (automático)",
  "este": [
   {
    "equipo": "Atlanta Hawks",
@@ -74,7 +74,7 @@
   {
    "equipo": "Washington Wizards",
    "v": 12,
-   "d": 22
+   "d": 23
   }
  ],
  "oeste": [
@@ -145,7 +145,7 @@
   },
   {
    "equipo": "San Antonio Spurs",
-   "v": 30,
+   "v": 31,
    "d": 6
   },
   {
